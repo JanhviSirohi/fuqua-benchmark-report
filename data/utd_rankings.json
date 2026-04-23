@@ -1,0 +1,3238 @@
+{
+  "methodology": {
+    "journals": [
+      "Accounting Review",
+      "Journal of Accounting and Economics",
+      "Journal of Accounting Research",
+      "Journal of Finance",
+      "Journal of Financial Economics",
+      "Review of Financial Studies",
+      "Information Systems Research",
+      "INFORMS Journal on Computing",
+      "MIS Quarterly",
+      "Journal of International Business Studies",
+      "Journal of Consumer Research",
+      "Journal of Marketing",
+      "Journal of Marketing Research",
+      "Marketing Science",
+      "Academy of Management Journal",
+      "Academy of Management Review",
+      "Administrative Science Quarterly",
+      "Management Science",
+      "Strategic Management Journal",
+      "Journal of Operations Management",
+      "Manufacturing & Service Operations Management",
+      "Operations Research",
+      "Production and Operations Management",
+      "Organization Science"
+    ],
+    "counting_rules": "UTD's database tracks research articles/notes in the 24 journals since 1990. Author affiliations are recorded at time of publication. Scoring rule (verbatim from UTD): a single-authored article gives the author's school a score of 1; if n authors come from different schools, each school with p authors on the paper gets a score of p/n (so the paper's contributions sum to 1 across schools); if one of those n authors lists m affiliations, each affiliation school gets 1/(n*m). The published 'Articles' column in the ranking table is the raw article count (papers with at least one author at the school); the 'Score' column is the fractional-credit sum. The ranking covers the most recent 5-year rolling window (e.g., 2021-2025 for the 2026 ranking). Rankings are published for Worldwide and North American separately. A 15 June 2017 update changed how NBER/CEPR affiliations are treated (full credit now goes to the author's university affiliation instead of splitting credit with NBER/CEPR). Another methodology revision was posted 18 March 2020.",
+    "source_url": "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings",
+    "journals_reference_url": "https://ceibs.libguides.com/c.php?g=963339&p=7006250",
+    "num_journals": 24,
+    "window_length_years": 5,
+    "notes": [
+      "UTD's methodology was updated on 18 March 2020 \u2014 older windows may not be directly comparable to 2018-2022 onward.",
+      "The 2018-2022 window was re-published in March 2024 after UTD corrected 2022 data-entry errors; earlier 2018-2022 rankings exist in an archived 'old' table.",
+      "Virginia Darden is listed under 'University of Virginia, Darden (Darden School of Business)', separate from 'University of Virginia, McIntire' \u2014 UVA's McIntire School counts separately.",
+      "Cornell appears as 'Cornell University / Cornell Tech (Samuel Curtis Johnson Graduate School of Management (incl. Dyson))' in older windows and 'Cornell University (SC Johnson College of Business ...)' in recent windows."
+    ]
+  },
+  "windows": [
+    {
+      "window": "2021-2025",
+      "rolling_years": 5,
+      "source_url": "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/worldRankings#20212025",
+      "publication_date": "Published March 13, 2026",
+      "ranking_type": "Worldwide (fallback to North American for schools outside worldwide top-100)",
+      "schools": [
+        {
+          "school": "Chicago Booth",
+          "rank": 5,
+          "papers": 290,
+          "score": 130.4,
+          "university_fullname": "University of Chicago (Booth School of Business)"
+        },
+        {
+          "school": "Stanford GSB",
+          "rank": 11,
+          "papers": 237,
+          "score": 108.18,
+          "university_fullname": "Stanford University  (Graduate School of Business)"
+        },
+        {
+          "school": "Wharton (UPenn)",
+          "rank": 1,
+          "papers": 408,
+          "score": 198.59,
+          "university_fullname": "University of Pennsylvania (The Wharton School)"
+        },
+        {
+          "school": "Northwestern Kellogg",
+          "rank": 26,
+          "papers": 194,
+          "score": 82.72,
+          "university_fullname": "Northwestern University (Kellogg School of Management)"
+        },
+        {
+          "school": "MIT Sloan",
+          "rank": 8,
+          "papers": 291,
+          "score": 117.64,
+          "university_fullname": "Massachusetts Institute of Technology (MIT) (Sloan School of Management)"
+        },
+        {
+          "school": "Harvard Business School",
+          "rank": 4,
+          "papers": 296,
+          "score": 137.16,
+          "university_fullname": "Harvard University (Harvard Business School)"
+        },
+        {
+          "school": "NYU Stern",
+          "rank": 6,
+          "papers": 306,
+          "score": 125.15,
+          "university_fullname": "New York University (NYU) (Leonard N Stern School of Business)"
+        },
+        {
+          "school": "Columbia Business School",
+          "rank": 3,
+          "papers": 323,
+          "score": 148.31,
+          "university_fullname": "Columbia University (Columbia Business School)"
+        },
+        {
+          "school": "Berkeley Haas",
+          "rank": 44,
+          "papers": 141,
+          "score": 61.45,
+          "university_fullname": "University of California at Berkeley (Walter A. Haas School of Business)"
+        },
+        {
+          "school": "Yale SOM",
+          "rank": 34,
+          "papers": 168,
+          "score": 75.69,
+          "university_fullname": "Yale University (School of Management)"
+        },
+        {
+          "school": "Dartmouth Tuck",
+          "rank": 75,
+          "papers": 95,
+          "score": 37.59,
+          "university_fullname": "Dartmouth College (Tuck School of Business)"
+        },
+        {
+          "school": "Michigan Ross",
+          "rank": 19,
+          "papers": 201,
+          "score": 90.17,
+          "university_fullname": "University of Michigan at Ann Arbor (Ross School of Business)"
+        },
+        {
+          "school": "Duke Fuqua",
+          "rank": 21,
+          "papers": 192,
+          "score": 89.26,
+          "university_fullname": "Duke University (The Fuqua School of Business)"
+        },
+        {
+          "school": "Virginia Darden",
+          "rank": 115,
+          "papers": 68,
+          "score": 24.69,
+          "university_fullname": "University of Virginia, Darden (Darden  School of Business)"
+        },
+        {
+          "school": "CMU Tepper",
+          "rank": 52,
+          "papers": 114,
+          "score": 53.63,
+          "university_fullname": "Carnegie Mellon University (Tepper School of Business)"
+        },
+        {
+          "school": "UCLA Anderson",
+          "rank": 35,
+          "papers": 178,
+          "score": 73.01,
+          "university_fullname": "University of California at Los Angeles (Anderson School of Management)"
+        },
+        {
+          "school": "Cornell Johnson",
+          "rank": 13,
+          "papers": 239,
+          "score": 100.03,
+          "university_fullname": "Cornell University (SC Johnson College of Business, Johnson Graduate School of Management (Incl. Dyson and Nolan))"
+        },
+        {
+          "school": "USC Marshall",
+          "rank": 7,
+          "papers": 267,
+          "score": 118.09,
+          "university_fullname": "University of Southern California (Marshall School of Business (incl. Leventhal))"
+        },
+        {
+          "school": "UT Austin McCombs",
+          "rank": 12,
+          "papers": 230,
+          "score": 104.4,
+          "university_fullname": "University of Texas at Austin (McCombs School of Business)"
+        },
+        {
+          "school": "UNC Kenan-Flagler",
+          "rank": 22,
+          "papers": 188,
+          "score": 88.92,
+          "university_fullname": "University of North Carolina at Chapel Hill (Kenan-Flagler Business School)"
+        },
+        {
+          "school": "Emory Goizueta",
+          "rank": 47,
+          "papers": 127,
+          "score": 58.05,
+          "university_fullname": "Emory University (Goizueta Business School)"
+        },
+        {
+          "school": "Indiana Kelley",
+          "rank": 10,
+          "papers": 275,
+          "score": 110.64,
+          "university_fullname": "Indiana University at Bloomington (Kelley School of Business)"
+        },
+        {
+          "school": "Georgetown McDonough",
+          "rank": 67,
+          "papers": 104,
+          "score": 40.66,
+          "university_fullname": "Georgetown University (The McDonough School of Business)"
+        },
+        {
+          "school": "Washington Foster",
+          "rank": 17,
+          "papers": 214,
+          "score": 92.85,
+          "university_fullname": "University of Washington at Seattle (Michael G. Foster School of Business)"
+        },
+        {
+          "school": "Notre Dame Mendoza",
+          "rank": 40,
+          "papers": 162,
+          "score": 64.88,
+          "university_fullname": "University of Notre Dame (Mendoza College of Business)"
+        }
+      ],
+      "top5_worldwide": [
+        {
+          "rank": 1,
+          "university": "University of Pennsylvania (The Wharton School)",
+          "articles": 408,
+          "score": 198.59
+        },
+        {
+          "rank": 2,
+          "university": "University of Texas at Dallas (Naveen Jindal School of Management)",
+          "articles": 330,
+          "score": 158.6
+        },
+        {
+          "rank": 3,
+          "university": "Columbia University (Columbia Business School)",
+          "articles": 323,
+          "score": 148.31
+        },
+        {
+          "rank": 4,
+          "university": "Harvard University (Harvard Business School)",
+          "articles": 296,
+          "score": 137.16
+        },
+        {
+          "rank": 5,
+          "university": "University of Chicago (Booth School of Business)",
+          "articles": 290,
+          "score": 130.4
+        }
+      ]
+    },
+    {
+      "window": "2020-2024",
+      "rolling_years": 5,
+      "source_url": "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/worldRankings#20202024",
+      "publication_date": "Published March 18, 2025",
+      "ranking_type": "Worldwide (fallback to North American for schools outside worldwide top-100)",
+      "schools": [
+        {
+          "school": "Chicago Booth",
+          "rank": 4,
+          "papers": 297,
+          "score": 135.42,
+          "university_fullname": "University of Chicago (Booth School of Business)"
+        },
+        {
+          "school": "Stanford GSB",
+          "rank": 11,
+          "papers": 237,
+          "score": 108.2,
+          "university_fullname": "Stanford University  (Graduate School of Business)"
+        },
+        {
+          "school": "Wharton (UPenn)",
+          "rank": 1,
+          "papers": 409,
+          "score": 202.1,
+          "university_fullname": "University of Pennsylvania (The Wharton School)"
+        },
+        {
+          "school": "Northwestern Kellogg",
+          "rank": 27,
+          "papers": 186,
+          "score": 79.43,
+          "university_fullname": "Northwestern University (Kellogg School of Management)"
+        },
+        {
+          "school": "MIT Sloan",
+          "rank": 6,
+          "papers": 292,
+          "score": 120.51,
+          "university_fullname": "Massachusetts Institute of Technology (MIT) (Sloan School of Management)"
+        },
+        {
+          "school": "Harvard Business School",
+          "rank": 5,
+          "papers": 278,
+          "score": 127.49,
+          "university_fullname": "Harvard University (Harvard Business School)"
+        },
+        {
+          "school": "NYU Stern",
+          "rank": 8,
+          "papers": 279,
+          "score": 117.78,
+          "university_fullname": "New York University (NYU) (Leonard N Stern School of Business)"
+        },
+        {
+          "school": "Columbia Business School",
+          "rank": 3,
+          "papers": 302,
+          "score": 142.22,
+          "university_fullname": "Columbia University (Columbia Business School)"
+        },
+        {
+          "school": "Berkeley Haas",
+          "rank": 44,
+          "papers": 139,
+          "score": 60.96,
+          "university_fullname": "University of California at Berkeley (Walter A. Haas School of Business)"
+        },
+        {
+          "school": "Yale SOM",
+          "rank": 33,
+          "papers": 156,
+          "score": 71.54,
+          "university_fullname": "Yale University (School of Management)"
+        },
+        {
+          "school": "Dartmouth Tuck",
+          "rank": 83,
+          "papers": 80,
+          "score": 31.68,
+          "university_fullname": "Dartmouth College (Tuck School of Business)"
+        },
+        {
+          "school": "Michigan Ross",
+          "rank": 14,
+          "papers": 206,
+          "score": 94.53,
+          "university_fullname": "University of Michigan at Ann Arbor (Ross School of Business)"
+        },
+        {
+          "school": "Duke Fuqua",
+          "rank": 19,
+          "papers": 199,
+          "score": 89.39,
+          "university_fullname": "Duke University (The Fuqua School of Business)"
+        },
+        {
+          "school": "Virginia Darden",
+          "rank": 118,
+          "papers": 62,
+          "score": 22.14,
+          "university_fullname": "University of Virginia, Darden (Darden  School of Business)"
+        },
+        {
+          "school": "CMU Tepper",
+          "rank": 56,
+          "papers": 98,
+          "score": 45.47,
+          "university_fullname": "Carnegie Mellon University (Tepper School of Business)"
+        },
+        {
+          "school": "UCLA Anderson",
+          "rank": 23,
+          "papers": 196,
+          "score": 84.09,
+          "university_fullname": "University of California at Los Angeles (Anderson School of Management)"
+        },
+        {
+          "school": "Cornell Johnson",
+          "rank": 13,
+          "papers": 234,
+          "score": 102.7,
+          "university_fullname": "Cornell University (SC Johnson College of Business, Johnson Graduate School of Management (Incl. Dyson and Nolan))"
+        },
+        {
+          "school": "USC Marshall",
+          "rank": 7,
+          "papers": 265,
+          "score": 119.5,
+          "university_fullname": "University of Southern California (Marshall School of Business (incl. Leventhal))"
+        },
+        {
+          "school": "UT Austin McCombs",
+          "rank": 12,
+          "papers": 237,
+          "score": 106.79,
+          "university_fullname": "University of Texas at Austin (McCombs School of Business)"
+        },
+        {
+          "school": "UNC Kenan-Flagler",
+          "rank": 18,
+          "papers": 199,
+          "score": 90.62,
+          "university_fullname": "University of North Carolina at Chapel Hill (Kenan-Flagler Business School)"
+        },
+        {
+          "school": "Emory Goizueta",
+          "rank": 46,
+          "papers": 127,
+          "score": 58.63,
+          "university_fullname": "Emory University (Goizueta Business School)"
+        },
+        {
+          "school": "Indiana Kelley",
+          "rank": 10,
+          "papers": 257,
+          "score": 108.28,
+          "university_fullname": "Indiana University at Bloomington (Kelley School of Business)"
+        },
+        {
+          "school": "Georgetown McDonough",
+          "rank": 64,
+          "papers": 99,
+          "score": 40.62,
+          "university_fullname": "Georgetown University (The McDonough School of Business)"
+        },
+        {
+          "school": "Washington Foster",
+          "rank": 16,
+          "papers": 207,
+          "score": 92.51,
+          "university_fullname": "University of Washington at Seattle (Michael G. Foster School of Business)"
+        },
+        {
+          "school": "Notre Dame Mendoza",
+          "rank": 48,
+          "papers": 142,
+          "score": 53.52,
+          "university_fullname": "University of Notre Dame (Mendoza College of Business)"
+        }
+      ],
+      "top5_worldwide": [
+        {
+          "rank": 1,
+          "university": "University of Pennsylvania (The Wharton School)",
+          "articles": 409,
+          "score": 202.1
+        },
+        {
+          "rank": 2,
+          "university": "University of Texas at Dallas (Naveen Jindal School of Management)",
+          "articles": 323,
+          "score": 154.13
+        },
+        {
+          "rank": 3,
+          "university": "Columbia University (Columbia Business School)",
+          "articles": 302,
+          "score": 142.22
+        },
+        {
+          "rank": 4,
+          "university": "University of Chicago (Booth School of Business)",
+          "articles": 297,
+          "score": 135.42
+        },
+        {
+          "rank": 5,
+          "university": "Harvard University (Harvard Business School)",
+          "articles": 278,
+          "score": 127.49
+        }
+      ]
+    },
+    {
+      "window": "2019-2023",
+      "rolling_years": 5,
+      "source_url": "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/worldRankings#20192023",
+      "publication_date": "Published March 18, 2024",
+      "ranking_type": "Worldwide (fallback to North American for schools outside worldwide top-100)",
+      "schools": [
+        {
+          "school": "Chicago Booth",
+          "rank": 5,
+          "papers": 278,
+          "score": 127.16,
+          "university_fullname": "University of Chicago (Booth School of Business)"
+        },
+        {
+          "school": "Stanford GSB",
+          "rank": 12,
+          "papers": 224,
+          "score": 102.58,
+          "university_fullname": "Stanford University  (Graduate School of Business)"
+        },
+        {
+          "school": "Wharton (UPenn)",
+          "rank": 1,
+          "papers": 392,
+          "score": 197.25,
+          "university_fullname": "University of Pennsylvania (The Wharton School)"
+        },
+        {
+          "school": "Northwestern Kellogg",
+          "rank": 23,
+          "papers": 191,
+          "score": 82.84,
+          "university_fullname": "Northwestern University (Kellogg School of Management)"
+        },
+        {
+          "school": "MIT Sloan",
+          "rank": 7,
+          "papers": 287,
+          "score": 121.65,
+          "university_fullname": "Massachusetts Institute of Technology (MIT) (Sloan School of Management)"
+        },
+        {
+          "school": "Harvard Business School",
+          "rank": 4,
+          "papers": 279,
+          "score": 132.51,
+          "university_fullname": "Harvard University (Harvard Business School)"
+        },
+        {
+          "school": "NYU Stern",
+          "rank": 8,
+          "papers": 283,
+          "score": 121.28,
+          "university_fullname": "New York University (NYU) (Leonard N Stern School of Business)"
+        },
+        {
+          "school": "Columbia Business School",
+          "rank": 3,
+          "papers": 289,
+          "score": 136.18,
+          "university_fullname": "Columbia University (Columbia Business School)"
+        },
+        {
+          "school": "Berkeley Haas",
+          "rank": 42,
+          "papers": 140,
+          "score": 60.85,
+          "university_fullname": "University of California at Berkeley (Walter A. Haas School of Business)"
+        },
+        {
+          "school": "Yale SOM",
+          "rank": 37,
+          "papers": 143,
+          "score": 65.04,
+          "university_fullname": "Yale University (School of Management)"
+        },
+        {
+          "school": "Dartmouth Tuck",
+          "rank": 72,
+          "papers": 87,
+          "score": 36.42,
+          "university_fullname": "Dartmouth College (Tuck School of Business)"
+        },
+        {
+          "school": "Michigan Ross",
+          "rank": 19,
+          "papers": 203,
+          "score": 91.45,
+          "university_fullname": "University of Michigan at Ann Arbor (Ross School of Business)"
+        },
+        {
+          "school": "Duke Fuqua",
+          "rank": 14,
+          "papers": 213,
+          "score": 96.86,
+          "university_fullname": "Duke University (The Fuqua School of Business)"
+        },
+        {
+          "school": "Virginia Darden",
+          "rank": 80,
+          "papers": 62,
+          "score": 20.91,
+          "university_fullname": "University of Virginia, Darden (Darden  School of Business)"
+        },
+        {
+          "school": "CMU Tepper",
+          "rank": 47,
+          "papers": 109,
+          "score": 53.84,
+          "university_fullname": "Carnegie Mellon University (Tepper School of Business)"
+        },
+        {
+          "school": "UCLA Anderson",
+          "rank": 22,
+          "papers": 191,
+          "score": 83.0,
+          "university_fullname": "University of California at Los Angeles (Anderson School of Management)"
+        },
+        {
+          "school": "Cornell Johnson",
+          "rank": 13,
+          "papers": 225,
+          "score": 99.05,
+          "university_fullname": "Cornell University (SC Johnson College of Business, Johnson Graduate School of Management (Incl. Dyson and Nolan))"
+        },
+        {
+          "school": "USC Marshall",
+          "rank": 6,
+          "papers": 272,
+          "score": 124.91,
+          "university_fullname": "University of Southern California (Marshall School of Business (incl. Leventhal))"
+        },
+        {
+          "school": "UT Austin McCombs",
+          "rank": 11,
+          "papers": 227,
+          "score": 104.68,
+          "university_fullname": "University of Texas at Austin (McCombs School of Business)"
+        },
+        {
+          "school": "UNC Kenan-Flagler",
+          "rank": 18,
+          "papers": 206,
+          "score": 93.59,
+          "university_fullname": "University of North Carolina at Chapel Hill (Kenan-Flagler Business School)"
+        },
+        {
+          "school": "Emory Goizueta",
+          "rank": 44,
+          "papers": 132,
+          "score": 58.87,
+          "university_fullname": "Emory University (Goizueta Business School)"
+        },
+        {
+          "school": "Indiana Kelley",
+          "rank": 10,
+          "papers": 244,
+          "score": 108.62,
+          "university_fullname": "Indiana University at Bloomington (Kelley School of Business)"
+        },
+        {
+          "school": "Georgetown McDonough",
+          "rank": 68,
+          "papers": 94,
+          "score": 38.15,
+          "university_fullname": "Georgetown University (The McDonough School of Business)"
+        },
+        {
+          "school": "Washington Foster",
+          "rank": 15,
+          "papers": 209,
+          "score": 94.7,
+          "university_fullname": "University of Washington at Seattle (Michael G. Foster School of Business)"
+        },
+        {
+          "school": "Notre Dame Mendoza",
+          "rank": 52,
+          "papers": 132,
+          "score": 48.98,
+          "university_fullname": "University of Notre Dame (Mendoza College of Business)"
+        }
+      ],
+      "top5_worldwide": [
+        {
+          "rank": 1,
+          "university": "University of Pennsylvania (The Wharton School)",
+          "articles": 392,
+          "score": 197.25
+        },
+        {
+          "rank": 2,
+          "university": "University of Texas at Dallas (Naveen Jindal School of Management)",
+          "articles": 297,
+          "score": 142.7
+        },
+        {
+          "rank": 3,
+          "university": "Columbia University (Columbia Business School)",
+          "articles": 289,
+          "score": 136.18
+        },
+        {
+          "rank": 4,
+          "university": "Harvard University (Harvard Business School)",
+          "articles": 279,
+          "score": 132.51
+        },
+        {
+          "rank": 5,
+          "university": "University of Chicago (Booth School of Business)",
+          "articles": 278,
+          "score": 127.16
+        }
+      ]
+    },
+    {
+      "window": "2018-2022",
+      "rolling_years": 5,
+      "source_url": "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/worldRankings#20182022",
+      "publication_date": "Revised March 18, 2024 (originally 2023)",
+      "ranking_type": "Worldwide (fallback to North American for schools outside worldwide top-100)",
+      "schools": [
+        {
+          "school": "Chicago Booth",
+          "rank": 5,
+          "papers": 274,
+          "score": 128.31,
+          "university_fullname": "University of Chicago (Booth School of Business)"
+        },
+        {
+          "school": "Stanford GSB",
+          "rank": 10,
+          "papers": 223,
+          "score": 103.78,
+          "university_fullname": "Stanford University  (Graduate School of Business)"
+        },
+        {
+          "school": "Wharton (UPenn)",
+          "rank": 1,
+          "papers": 397,
+          "score": 205.36,
+          "university_fullname": "University of Pennsylvania (The Wharton School)"
+        },
+        {
+          "school": "Northwestern Kellogg",
+          "rank": 22,
+          "papers": 184,
+          "score": 82.01,
+          "university_fullname": "Northwestern University (Kellogg School of Management)"
+        },
+        {
+          "school": "MIT Sloan",
+          "rank": 8,
+          "papers": 257,
+          "score": 113.89,
+          "university_fullname": "Massachusetts Institute of Technology (MIT) (Sloan School of Management)"
+        },
+        {
+          "school": "Harvard Business School",
+          "rank": 4,
+          "papers": 265,
+          "score": 129.73,
+          "university_fullname": "Harvard University (Harvard Business School)"
+        },
+        {
+          "school": "NYU Stern",
+          "rank": 7,
+          "papers": 285,
+          "score": 126.74,
+          "university_fullname": "New York University (NYU) (Leonard N Stern School of Business)"
+        },
+        {
+          "school": "Columbia Business School",
+          "rank": 3,
+          "papers": 279,
+          "score": 130.37,
+          "university_fullname": "Columbia University (Columbia Business School)"
+        },
+        {
+          "school": "Berkeley Haas",
+          "rank": 37,
+          "papers": 135,
+          "score": 62.15,
+          "university_fullname": "University of California at Berkeley (Walter A. Haas School of Business)"
+        },
+        {
+          "school": "Yale SOM",
+          "rank": 36,
+          "papers": 136,
+          "score": 62.76,
+          "university_fullname": "Yale University (School of Management)"
+        },
+        {
+          "school": "Dartmouth Tuck",
+          "rank": 68,
+          "papers": 87,
+          "score": 38.16,
+          "university_fullname": "Dartmouth College (Tuck School of Business)"
+        },
+        {
+          "school": "Michigan Ross",
+          "rank": 12,
+          "papers": 215,
+          "score": 97.73,
+          "university_fullname": "University of Michigan at Ann Arbor (Ross School of Business)"
+        },
+        {
+          "school": "Duke Fuqua",
+          "rank": 15,
+          "papers": 204,
+          "score": 94.71,
+          "university_fullname": "Duke University (The Fuqua School of Business)"
+        },
+        {
+          "school": "Virginia Darden",
+          "rank": 79,
+          "papers": 61,
+          "score": 21.58,
+          "university_fullname": "University of Virginia, Darden (Darden  School of Business)"
+        },
+        {
+          "school": "CMU Tepper",
+          "rank": 40,
+          "papers": 118,
+          "score": 60.99,
+          "university_fullname": "Carnegie Mellon University (Tepper School of Business)"
+        },
+        {
+          "school": "UCLA Anderson",
+          "rank": 20,
+          "papers": 187,
+          "score": 86.49,
+          "university_fullname": "University of California at Los Angeles (Anderson School of Management)"
+        },
+        {
+          "school": "Cornell Johnson",
+          "rank": 16,
+          "papers": 213,
+          "score": 93.78,
+          "university_fullname": "Cornell University (SC Johnson College of Business, Johnson Graduate School of Management (Incl. Dyson and Nolan))"
+        },
+        {
+          "school": "USC Marshall",
+          "rank": 6,
+          "papers": 272,
+          "score": 127.96,
+          "university_fullname": "University of Southern California (Marshall School of Business (incl. Leventhal))"
+        },
+        {
+          "school": "UT Austin McCombs",
+          "rank": 14,
+          "papers": 213,
+          "score": 96.81,
+          "university_fullname": "University of Texas at Austin (McCombs School of Business)"
+        },
+        {
+          "school": "UNC Kenan-Flagler",
+          "rank": 21,
+          "papers": 194,
+          "score": 86.29,
+          "university_fullname": "University of North Carolina at Chapel Hill (Kenan-Flagler Business School)"
+        },
+        {
+          "school": "Emory Goizueta",
+          "rank": 48,
+          "papers": 118,
+          "score": 53.96,
+          "university_fullname": "Emory University (Goizueta Business School)"
+        },
+        {
+          "school": "Indiana Kelley",
+          "rank": 9,
+          "papers": 238,
+          "score": 107.91,
+          "university_fullname": "Indiana University at Bloomington (Kelley School of Business)"
+        },
+        {
+          "school": "Georgetown McDonough",
+          "rank": 77,
+          "papers": 81,
+          "score": 34.69,
+          "university_fullname": "Georgetown University (The McDonough School of Business)"
+        },
+        {
+          "school": "Washington Foster",
+          "rank": 19,
+          "papers": 190,
+          "score": 86.68,
+          "university_fullname": "University of Washington at Seattle (Michael G. Foster School of Business)"
+        },
+        {
+          "school": "Notre Dame Mendoza",
+          "rank": 55,
+          "papers": 119,
+          "score": 45.78,
+          "university_fullname": "University of Notre Dame (Mendoza College of Business)"
+        }
+      ],
+      "top5_worldwide": [
+        {
+          "rank": 1,
+          "university": "University of Pennsylvania (The Wharton School)",
+          "articles": 397,
+          "score": 205.36
+        },
+        {
+          "rank": 2,
+          "university": "University of Texas at Dallas (Naveen Jindal School of Management)",
+          "articles": 278,
+          "score": 135.63
+        },
+        {
+          "rank": 3,
+          "university": "Columbia University (Columbia Business School)",
+          "articles": 279,
+          "score": 130.37
+        },
+        {
+          "rank": 4,
+          "university": "Harvard University (Harvard Business School)",
+          "articles": 265,
+          "score": 129.73
+        },
+        {
+          "rank": 5,
+          "university": "University of Chicago (Booth School of Business)",
+          "articles": 274,
+          "score": 128.31
+        }
+      ]
+    },
+    {
+      "window": "2017-2021",
+      "rolling_years": 5,
+      "source_url": "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/worldRankings#20172021",
+      "publication_date": "circa 2022",
+      "ranking_type": "Worldwide (fallback to North American for schools outside worldwide top-100)",
+      "schools": [
+        {
+          "school": "Chicago Booth",
+          "rank": 7,
+          "papers": 235,
+          "score": 107.71,
+          "university_fullname": "University of Chicago (Booth School of Business)"
+        },
+        {
+          "school": "Stanford GSB",
+          "rank": 8,
+          "papers": 221,
+          "score": 104.18,
+          "university_fullname": "Stanford University (Graduate School of Business)"
+        },
+        {
+          "school": "Wharton (UPenn)",
+          "rank": 1,
+          "papers": 380,
+          "score": 199.36,
+          "university_fullname": "University of Pennsylvania (The Wharton School)"
+        },
+        {
+          "school": "Northwestern Kellogg",
+          "rank": 22,
+          "papers": 173,
+          "score": 79.79,
+          "university_fullname": "Northwestern University (Kellogg School of Management)"
+        },
+        {
+          "school": "MIT Sloan",
+          "rank": 9,
+          "papers": 228,
+          "score": 99.3,
+          "university_fullname": "Massachusetts Institute of Technology (MIT) (Sloan School of Management)"
+        },
+        {
+          "school": "Harvard Business School",
+          "rank": 4,
+          "papers": 240,
+          "score": 122.81,
+          "university_fullname": "Harvard University (Harvard Business School)"
+        },
+        {
+          "school": "NYU Stern",
+          "rank": 2,
+          "papers": 288,
+          "score": 127.73,
+          "university_fullname": "New York University (NYU) (Leonard N Stern School of Business)"
+        },
+        {
+          "school": "Columbia Business School",
+          "rank": 3,
+          "papers": 260,
+          "score": 123.86,
+          "university_fullname": "Columbia University (Columbia Business School)"
+        },
+        {
+          "school": "Berkeley Haas",
+          "rank": 33,
+          "papers": 124,
+          "score": 60.14,
+          "university_fullname": "University of California at Berkeley (Walter A. Haas School of Business)"
+        },
+        {
+          "school": "Yale SOM",
+          "rank": 43,
+          "papers": 113,
+          "score": 51.41,
+          "university_fullname": "Yale University (School of Management)"
+        },
+        {
+          "school": "Dartmouth Tuck",
+          "rank": 68,
+          "papers": 79,
+          "score": 34.97,
+          "university_fullname": "Dartmouth College (Tuck School of Business)"
+        },
+        {
+          "school": "Michigan Ross",
+          "rank": 16,
+          "papers": 191,
+          "score": 87.24,
+          "university_fullname": "University of Michigan at Ann Arbor (Ross School of Business)"
+        },
+        {
+          "school": "Duke Fuqua",
+          "rank": 15,
+          "papers": 188,
+          "score": 87.33,
+          "university_fullname": "Duke University (The Fuqua School of Business)"
+        },
+        {
+          "school": "Virginia Darden",
+          "rank": 78,
+          "papers": 55,
+          "score": 20.0,
+          "university_fullname": "University of Virginia, Darden (Darden  School of Business)"
+        },
+        {
+          "school": "CMU Tepper",
+          "rank": 34,
+          "papers": 119,
+          "score": 60.02,
+          "university_fullname": "Carnegie Mellon University (Tepper School of Business)"
+        },
+        {
+          "school": "UCLA Anderson",
+          "rank": 21,
+          "papers": 173,
+          "score": 80.83,
+          "university_fullname": "University of California at Los Angeles (Anderson School of Management)"
+        },
+        {
+          "school": "Cornell Johnson",
+          "rank": 11,
+          "papers": 214,
+          "score": 96.81,
+          "university_fullname": "Cornell University / Cornell Tech (Samuel Curtis Johnson Graduate School of Management (incl. Dyson))"
+        },
+        {
+          "school": "USC Marshall",
+          "rank": 6,
+          "papers": 244,
+          "score": 116.49,
+          "university_fullname": "University of Southern California (Marshall School of Business (incl. Leventhal))"
+        },
+        {
+          "school": "UT Austin McCombs",
+          "rank": 13,
+          "papers": 200,
+          "score": 93.58,
+          "university_fullname": "University of Texas at Austin (McCombs School of Business)"
+        },
+        {
+          "school": "UNC Kenan-Flagler",
+          "rank": 19,
+          "papers": 197,
+          "score": 84.4,
+          "university_fullname": "University of North Carolina at Chapel Hill (Kenan-Flagler Business School)"
+        },
+        {
+          "school": "Emory Goizueta",
+          "rank": 49,
+          "papers": 101,
+          "score": 45.93,
+          "university_fullname": "Emory University (Goizueta Business School)"
+        },
+        {
+          "school": "Indiana Kelley",
+          "rank": 14,
+          "papers": 206,
+          "score": 92.63,
+          "university_fullname": "Indiana University at Bloomington (Kelley School of Business)"
+        },
+        {
+          "school": "Georgetown McDonough",
+          "rank": 71,
+          "papers": 80,
+          "score": 33.96,
+          "university_fullname": "Georgetown University (The McDonough School of Business)"
+        },
+        {
+          "school": "Washington Foster",
+          "rank": 17,
+          "papers": 187,
+          "score": 86.13,
+          "university_fullname": "University of Washington at Seattle (Michael G. Foster School of Business)"
+        },
+        {
+          "school": "Notre Dame Mendoza",
+          "rank": 51,
+          "papers": 113,
+          "score": 45.73,
+          "university_fullname": "University of Notre Dame (Mendoza College of Business)"
+        }
+      ],
+      "top5_worldwide": [
+        {
+          "rank": 1,
+          "university": "University of Pennsylvania (The Wharton School)",
+          "articles": 380,
+          "score": 199.36
+        },
+        {
+          "rank": 2,
+          "university": "New York University (NYU) (Leonard N Stern School of Business)",
+          "articles": 288,
+          "score": 127.73
+        },
+        {
+          "rank": 3,
+          "university": "Columbia University (Columbia Business School)",
+          "articles": 260,
+          "score": 123.86
+        },
+        {
+          "rank": 4,
+          "university": "Harvard University (Harvard Business School)",
+          "articles": 240,
+          "score": 122.81
+        },
+        {
+          "rank": 5,
+          "university": "University of Texas at Dallas (Naveen Jindal School of Management)",
+          "articles": 254,
+          "score": 121.6
+        }
+      ]
+    }
+  ],
+  "full_worldwide_top100": {
+    "2021-2025": [
+      {
+        "rank": 1,
+        "university": "University of Pennsylvania (The Wharton School)",
+        "articles": 408,
+        "score": 198.59,
+        "country": "USA"
+      },
+      {
+        "rank": 2,
+        "university": "University of Texas at Dallas (Naveen Jindal School of Management)",
+        "articles": 330,
+        "score": 158.6,
+        "country": "USA"
+      },
+      {
+        "rank": 3,
+        "university": "Columbia University (Columbia Business School)",
+        "articles": 323,
+        "score": 148.31,
+        "country": "USA"
+      },
+      {
+        "rank": 4,
+        "university": "Harvard University (Harvard Business School)",
+        "articles": 296,
+        "score": 137.16,
+        "country": "USA"
+      },
+      {
+        "rank": 5,
+        "university": "University of Chicago (Booth School of Business)",
+        "articles": 290,
+        "score": 130.4,
+        "country": "USA"
+      },
+      {
+        "rank": 6,
+        "university": "New York University (NYU) (Leonard N Stern School of Business)",
+        "articles": 306,
+        "score": 125.15,
+        "country": "USA"
+      },
+      {
+        "rank": 7,
+        "university": "University of Southern California (Marshall School of Business (incl. Leventhal))",
+        "articles": 267,
+        "score": 118.09,
+        "country": "USA"
+      },
+      {
+        "rank": 8,
+        "university": "Massachusetts Institute of Technology (MIT) (Sloan School of Management)",
+        "articles": 291,
+        "score": 117.64,
+        "country": "USA"
+      },
+      {
+        "rank": 9,
+        "university": "INSEAD (School of Business)",
+        "articles": 264,
+        "score": 114.79,
+        "country": "France"
+      },
+      {
+        "rank": 10,
+        "university": "Indiana University at Bloomington (Kelley School of Business)",
+        "articles": 275,
+        "score": 110.64,
+        "country": "USA"
+      },
+      {
+        "rank": 11,
+        "university": "Stanford University  (Graduate School of Business)",
+        "articles": 237,
+        "score": 108.18,
+        "country": "USA"
+      },
+      {
+        "rank": 12,
+        "university": "University of Texas at Austin (McCombs School of Business)",
+        "articles": 230,
+        "score": 104.4,
+        "country": "USA"
+      },
+      {
+        "rank": 13,
+        "university": "Cornell University (SC Johnson College of Business, Johnson Graduate School of Management (Incl. Dyson and Nolan))",
+        "articles": 239,
+        "score": 100.03,
+        "country": "USA"
+      },
+      {
+        "rank": 14,
+        "university": "University of Toronto (Joseph L. Rotman School of Management)",
+        "articles": 248,
+        "score": 98.51,
+        "country": "Canada"
+      },
+      {
+        "rank": 15,
+        "university": "University of Hong Kong  (Faculty of Business and Economics / HKU Business School))",
+        "articles": 255,
+        "score": 94.1,
+        "country": "China"
+      },
+      {
+        "rank": 16,
+        "university": "Washington University in St. Louis (Olin School of Business)",
+        "articles": 227,
+        "score": 93.72,
+        "country": "USA"
+      },
+      {
+        "rank": 17,
+        "university": "University of Washington at Seattle (Michael G. Foster School of Business)",
+        "articles": 214,
+        "score": 92.85,
+        "country": "USA"
+      },
+      {
+        "rank": 18,
+        "university": "University of London (London Business School)",
+        "articles": 212,
+        "score": 90.83,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 19,
+        "university": "University of Michigan at Ann Arbor (Ross School of Business)",
+        "articles": 201,
+        "score": 90.17,
+        "country": "USA"
+      },
+      {
+        "rank": 20,
+        "university": "Arizona State University (W.P. Carey School of Business)",
+        "articles": 227,
+        "score": 90.07,
+        "country": "USA"
+      },
+      {
+        "rank": 21,
+        "university": "Duke University (The Fuqua School of Business)",
+        "articles": 192,
+        "score": 89.26,
+        "country": "USA"
+      },
+      {
+        "rank": 22,
+        "university": "University of North Carolina at Chapel Hill (Kenan-Flagler Business School)",
+        "articles": 188,
+        "score": 88.92,
+        "country": "USA"
+      },
+      {
+        "rank": 23,
+        "university": "University of Minnesota at Twin Cities (Carlson School of Management)",
+        "articles": 197,
+        "score": 85.55,
+        "country": "USA"
+      },
+      {
+        "rank": 24,
+        "university": "Ohio State University (Fisher College of Business)",
+        "articles": 190,
+        "score": 83.6,
+        "country": "USA"
+      },
+      {
+        "rank": 25,
+        "university": "Pennsylvania State University at State College (Penn State) (Smeal College of Business)",
+        "articles": 197,
+        "score": 83.04,
+        "country": "USA"
+      },
+      {
+        "rank": 26,
+        "university": "Northwestern University (Kellogg School of Management)",
+        "articles": 194,
+        "score": 82.72,
+        "country": "USA"
+      },
+      {
+        "rank": 27,
+        "university": "Hong Kong University of Science and Technology (HKUST) (Business School)",
+        "articles": 214,
+        "score": 81.33,
+        "country": "China"
+      },
+      {
+        "rank": 28,
+        "university": "National University of Singapore (NUS) (NUS Business School)",
+        "articles": 222,
+        "score": 80.98,
+        "country": "Singapore"
+      },
+      {
+        "rank": 29,
+        "university": "University of Maryland at College Park (Robert H. Smith School of Business)",
+        "articles": 193,
+        "score": 80.43,
+        "country": "USA"
+      },
+      {
+        "rank": 30,
+        "university": "University of Illinois at Urbana-Champaign (Gies College of Business)",
+        "articles": 184,
+        "score": 76.34,
+        "country": "USA"
+      },
+      {
+        "rank": 31,
+        "university": "The Chinese University of Hong Kong (CUHK) (CUHK Business School (Hong Kong))",
+        "articles": 197,
+        "score": 76.14,
+        "country": "China"
+      },
+      {
+        "rank": 32,
+        "university": "Purdue University (Mitchell E. Daniels, Jr. School of Business / Krannert School of Management)",
+        "articles": 174,
+        "score": 75.96,
+        "country": "USA"
+      },
+      {
+        "rank": 33,
+        "university": "Texas A&amp;M University at College Station (Mays Business School)",
+        "articles": 179,
+        "score": 75.92,
+        "country": "USA"
+      },
+      {
+        "rank": 34,
+        "university": "Yale University (School of Management)",
+        "articles": 168,
+        "score": 75.69,
+        "country": "USA"
+      },
+      {
+        "rank": 35,
+        "university": "University of California at Los Angeles (Anderson School of Management)",
+        "articles": 178,
+        "score": 73.01,
+        "country": "USA"
+      },
+      {
+        "rank": 36,
+        "university": "City University of Hong Kong (College of Business)",
+        "articles": 199,
+        "score": 72.98,
+        "country": "China"
+      },
+      {
+        "rank": 37,
+        "university": "Erasmus University Rotterdam (Rotterdam School of Management)",
+        "articles": 194,
+        "score": 72.95,
+        "country": "Netherlands"
+      },
+      {
+        "rank": 38,
+        "university": "Hong Kong Polytechnic University (Faculty of Business (incl. Logistics and Maritime Studies))",
+        "articles": 199,
+        "score": 70.89,
+        "country": "China"
+      },
+      {
+        "rank": 39,
+        "university": "Boston University (Questrom School of Business)",
+        "articles": 175,
+        "score": 69.91,
+        "country": "USA"
+      },
+      {
+        "rank": 40,
+        "university": "University of Notre Dame (Mendoza College of Business)",
+        "articles": 162,
+        "score": 64.88,
+        "country": "USA"
+      },
+      {
+        "rank": 41,
+        "university": "University of Colorado at Boulder (Leeds School of Business)",
+        "articles": 150,
+        "score": 63.86,
+        "country": "USA"
+      },
+      {
+        "rank": 42,
+        "university": "Tilburg University ((TiSEM) School of Economics and Management (incl. Econometrics and Operations Research depts.))",
+        "articles": 150,
+        "score": 62.77,
+        "country": "Netherlands"
+      },
+      {
+        "rank": 43,
+        "university": "University of Florida (Warrington College of Business)",
+        "articles": 172,
+        "score": 62.74,
+        "country": "USA"
+      },
+      {
+        "rank": 44,
+        "university": "University of California at Berkeley (Walter A. Haas School of Business)",
+        "articles": 141,
+        "score": 61.45,
+        "country": "USA"
+      },
+      {
+        "rank": 45,
+        "university": "Temple University (The Fox School of Business and Management)",
+        "articles": 157,
+        "score": 59.2,
+        "country": "USA"
+      },
+      {
+        "rank": 46,
+        "university": "Imperial College London (Imperial College Business School)",
+        "articles": 149,
+        "score": 58.65,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 47,
+        "university": "Emory University (Goizueta Business School)",
+        "articles": 127,
+        "score": 58.05,
+        "country": "USA"
+      },
+      {
+        "rank": 48,
+        "university": "McGill University (Desautels Faculty of Management)",
+        "articles": 141,
+        "score": 57.71,
+        "country": "Canada"
+      },
+      {
+        "rank": 49,
+        "university": "Boston College (Carroll School of Management)",
+        "articles": 128,
+        "score": 57.44,
+        "country": "USA"
+      },
+      {
+        "rank": 50,
+        "university": "University of Wisconsin at Madison (Wisconsin School of Business)",
+        "articles": 144,
+        "score": 56.34,
+        "country": "USA"
+      },
+      {
+        "rank": 51,
+        "university": "University of British Columbia (Sauder School of Business)",
+        "articles": 133,
+        "score": 55.06,
+        "country": "Canada"
+      },
+      {
+        "rank": 52,
+        "university": "Carnegie Mellon University (Tepper School of Business)",
+        "articles": 114,
+        "score": 53.63,
+        "country": "USA"
+      },
+      {
+        "rank": 53,
+        "university": "University of Georgia (Terry College of Business)",
+        "articles": 132,
+        "score": 52.49,
+        "country": "USA"
+      },
+      {
+        "rank": 54,
+        "university": "University of Utah (David Eccles School of Business)",
+        "articles": 127,
+        "score": 50.7,
+        "country": "USA"
+      },
+      {
+        "rank": 55,
+        "university": "HEC Paris (School of Business)",
+        "articles": 123,
+        "score": 48.92,
+        "country": "France"
+      },
+      {
+        "rank": 56,
+        "university": "Georgia Institute of Technology (Scheller College of Business)",
+        "articles": 114,
+        "score": 46.3,
+        "country": "USA"
+      },
+      {
+        "rank": 57,
+        "university": "Johns Hopkins University (Carey Business School)",
+        "articles": 99,
+        "score": 46.07,
+        "country": "USA"
+      },
+      {
+        "rank": 58,
+        "university": "Tsinghua University (School of Economics and Management)",
+        "articles": 134,
+        "score": 44.79,
+        "country": "China"
+      },
+      {
+        "rank": 59,
+        "university": "University of Connecticut (School of Business)",
+        "articles": 108,
+        "score": 44.37,
+        "country": "USA"
+      },
+      {
+        "rank": 60,
+        "university": "University of Miami (School of Business Administration / Herbert Business School)",
+        "articles": 116,
+        "score": 44.36,
+        "country": "USA"
+      },
+      {
+        "rank": 61,
+        "university": "University of Houston (C.T. Bauer College of Business)",
+        "articles": 107,
+        "score": 44.36,
+        "country": "USA"
+      },
+      {
+        "rank": 62,
+        "university": "Singapore Management University (Lee Kong Chian School of Business)",
+        "articles": 117,
+        "score": 44.12,
+        "country": "Singapore"
+      },
+      {
+        "rank": 63,
+        "university": "University of South Carolina at Columbia (Darla Moore School of Business)",
+        "articles": 104,
+        "score": 43.19,
+        "country": "USA"
+      },
+      {
+        "rank": 64,
+        "university": "Copenhagen Business School (School of Business)",
+        "articles": 120,
+        "score": 43.08,
+        "country": "Denmark"
+      },
+      {
+        "rank": 65,
+        "university": "Fudan University (School of Management)",
+        "articles": 124,
+        "score": 41.5,
+        "country": "China"
+      },
+      {
+        "rank": 66,
+        "university": "Georgia State University (J. Mack Robinson School of Business)",
+        "articles": 101,
+        "score": 41.37,
+        "country": "USA"
+      },
+      {
+        "rank": 67,
+        "university": "Georgetown University (The McDonough School of Business)",
+        "articles": 104,
+        "score": 40.66,
+        "country": "USA"
+      },
+      {
+        "rank": 68,
+        "university": "Northeastern University (D'Amore-McKim School of Business)",
+        "articles": 110,
+        "score": 40.04,
+        "country": "USA"
+      },
+      {
+        "rank": 69,
+        "university": "University of Science and Technology of China (USTC) (School of Management)",
+        "articles": 104,
+        "score": 39.79,
+        "country": "China"
+      },
+      {
+        "rank": 70,
+        "university": "Rice University (Jesse H. Jones Graduate School of Business)",
+        "articles": 89,
+        "score": 39.06,
+        "country": "USA"
+      },
+      {
+        "rank": 71,
+        "university": "City University of New York, Baruch College (Zicklin School of Business)",
+        "articles": 94,
+        "score": 38.87,
+        "country": "USA"
+      },
+      {
+        "rank": 72,
+        "university": "City, University of London (Bayes Business School (formerly Cass Business))",
+        "articles": 98,
+        "score": 38.31,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 73,
+        "university": "The Chinese University of Hong Kong, Shenzhen (School of Management and Economics)",
+        "articles": 119,
+        "score": 38.18,
+        "country": "China"
+      },
+      {
+        "rank": 74,
+        "university": "Michigan State University (The Eli Broad College of Business)",
+        "articles": 99,
+        "score": 38.02,
+        "country": "USA"
+      },
+      {
+        "rank": 75,
+        "university": "Dartmouth College (Tuck School of Business)",
+        "articles": 95,
+        "score": 37.59,
+        "country": "USA"
+      },
+      {
+        "rank": 76,
+        "university": "Nanyang Technological University (Nanyang Business School)",
+        "articles": 106,
+        "score": 37.44,
+        "country": "Singapore"
+      },
+      {
+        "rank": 77,
+        "university": "University of Arizona (Eller College of Management)",
+        "articles": 103,
+        "score": 37.21,
+        "country": "USA"
+      },
+      {
+        "rank": 78,
+        "university": "University of Warwick (Warwick Business School)",
+        "articles": 101,
+        "score": 37.18,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 79,
+        "university": "University of Tennessee at Knoxville (Haslam College of Business)",
+        "articles": 96,
+        "score": 36.11,
+        "country": "USA"
+      },
+      {
+        "rank": 80,
+        "university": "University of Melbourne (Melbourne Business School (Incl. Faculty of Business &amp; Economics))",
+        "articles": 86,
+        "score": 35.65,
+        "country": "Australia"
+      },
+      {
+        "rank": 81,
+        "university": "Shanghai Jiao Tong University, Antai (Antai College of Economics and Management)",
+        "articles": 106,
+        "score": 35.41,
+        "country": "China"
+      },
+      {
+        "rank": 82,
+        "university": "University of California at Irvine (Paul Merage School of Business)",
+        "articles": 83,
+        "score": 33.98,
+        "country": "USA"
+      },
+      {
+        "rank": 83,
+        "university": "University College London (UCL School of Management)",
+        "articles": 78,
+        "score": 33.85,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 84,
+        "university": "University of Navarra (IESE Business School)",
+        "articles": 85,
+        "score": 33.79,
+        "country": "Spain"
+      },
+      {
+        "rank": 85,
+        "university": "Oxford University [University of Oxford] (Said Business School)",
+        "articles": 81,
+        "score": 33.2,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 86,
+        "university": "London School of Economics and Political Science (LSE)",
+        "articles": 86,
+        "score": 33.04,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 87,
+        "university": "Bocconi University / Universita Bocconi (SDA School of Management)",
+        "articles": 91,
+        "score": 32.98,
+        "country": "Italy"
+      },
+      {
+        "rank": 88,
+        "university": "Frankfurt School of Finance and Management",
+        "articles": 75,
+        "score": 32.29,
+        "country": "Germany"
+      },
+      {
+        "rank": 89,
+        "university": "Virginia Tech / Virginia Polytechnic Institute and State University (Pamplin College of Business)",
+        "articles": 84,
+        "score": 31.96,
+        "country": "USA"
+      },
+      {
+        "rank": 90,
+        "university": "University of Illinois at Chicago (College of Business Administration)",
+        "articles": 74,
+        "score": 31.89,
+        "country": "USA"
+      },
+      {
+        "rank": 91,
+        "university": "Peking University, Guanghua (Guanghua School of Management)",
+        "articles": 90,
+        "score": 31.75,
+        "country": "China"
+      },
+      {
+        "rank": 92,
+        "university": "University of Cambridge (Judge Business School)",
+        "articles": 75,
+        "score": 30.48,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 93,
+        "university": "University of California at San Diego (Rady School of Management)",
+        "articles": 71,
+        "score": 30.46,
+        "country": "USA"
+      },
+      {
+        "rank": 94,
+        "university": "Western University (Canada) /  University of Western at London, Ontario (Ivey Business School)",
+        "articles": 75,
+        "score": 30.16,
+        "country": "Canada"
+      },
+      {
+        "rank": 95,
+        "university": "University of Rochester (Simon Business School)",
+        "articles": 66,
+        "score": 30.07,
+        "country": "USA"
+      },
+      {
+        "rank": 96,
+        "university": "Indian School of Business (ISB) (School of Business)",
+        "articles": 70,
+        "score": 29.96,
+        "country": "India"
+      },
+      {
+        "rank": 97,
+        "university": "Technische Universitat Munchen / Technical University of Munich (TUM) (TUM School of Management)",
+        "articles": 67,
+        "score": 29.45,
+        "country": "Germany"
+      },
+      {
+        "rank": 98,
+        "university": "University of Amsterdam (Amsterdam Business School, Amsterdam School of Economics)",
+        "articles": 73,
+        "score": 29.16,
+        "country": "Netherlands"
+      },
+      {
+        "rank": 99,
+        "university": "University of Pittsburgh (The Joseph M. Katz Graduate School of Business)",
+        "articles": 70,
+        "score": 28.47,
+        "country": "USA"
+      },
+      {
+        "rank": 100,
+        "university": "Rutgers University at Newark and New Brunswick (Rutgers Business School)",
+        "articles": 74,
+        "score": 28.32,
+        "country": "USA"
+      }
+    ],
+    "2020-2024": [
+      {
+        "rank": 1,
+        "university": "University of Pennsylvania (The Wharton School)",
+        "articles": 409,
+        "score": 202.1,
+        "country": "USA"
+      },
+      {
+        "rank": 2,
+        "university": "University of Texas at Dallas (Naveen Jindal School of Management)",
+        "articles": 323,
+        "score": 154.13,
+        "country": "USA"
+      },
+      {
+        "rank": 3,
+        "university": "Columbia University (Columbia Business School)",
+        "articles": 302,
+        "score": 142.22,
+        "country": "USA"
+      },
+      {
+        "rank": 4,
+        "university": "University of Chicago (Booth School of Business)",
+        "articles": 297,
+        "score": 135.42,
+        "country": "USA"
+      },
+      {
+        "rank": 5,
+        "university": "Harvard University (Harvard Business School)",
+        "articles": 278,
+        "score": 127.49,
+        "country": "USA"
+      },
+      {
+        "rank": 6,
+        "university": "Massachusetts Institute of Technology (MIT) (Sloan School of Management)",
+        "articles": 292,
+        "score": 120.51,
+        "country": "USA"
+      },
+      {
+        "rank": 7,
+        "university": "University of Southern California (Marshall School of Business (incl. Leventhal))",
+        "articles": 265,
+        "score": 119.5,
+        "country": "USA"
+      },
+      {
+        "rank": 8,
+        "university": "New York University (NYU) (Leonard N Stern School of Business)",
+        "articles": 279,
+        "score": 117.78,
+        "country": "USA"
+      },
+      {
+        "rank": 9,
+        "university": "INSEAD (School of Business)",
+        "articles": 256,
+        "score": 110.97,
+        "country": "France"
+      },
+      {
+        "rank": 10,
+        "university": "Indiana University at Bloomington (Kelley School of Business)",
+        "articles": 257,
+        "score": 108.28,
+        "country": "USA"
+      },
+      {
+        "rank": 11,
+        "university": "Stanford University  (Graduate School of Business)",
+        "articles": 237,
+        "score": 108.2,
+        "country": "USA"
+      },
+      {
+        "rank": 12,
+        "university": "University of Texas at Austin (McCombs School of Business)",
+        "articles": 237,
+        "score": 106.79,
+        "country": "USA"
+      },
+      {
+        "rank": 13,
+        "university": "Cornell University (SC Johnson College of Business, Johnson Graduate School of Management (Incl. Dyson and Nolan))",
+        "articles": 234,
+        "score": 102.7,
+        "country": "USA"
+      },
+      {
+        "rank": 14,
+        "university": "University of Michigan at Ann Arbor (Ross School of Business)",
+        "articles": 206,
+        "score": 94.53,
+        "country": "USA"
+      },
+      {
+        "rank": 15,
+        "university": "Washington University in St. Louis (Olin School of Business)",
+        "articles": 221,
+        "score": 94.0,
+        "country": "USA"
+      },
+      {
+        "rank": 16,
+        "university": "University of Washington at Seattle (Michael G. Foster School of Business)",
+        "articles": 207,
+        "score": 92.51,
+        "country": "USA"
+      },
+      {
+        "rank": 17,
+        "university": "University of Toronto (Joseph L. Rotman School of Management)",
+        "articles": 225,
+        "score": 91.3,
+        "country": "Canada"
+      },
+      {
+        "rank": 18,
+        "university": "University of North Carolina at Chapel Hill (Kenan-Flagler Business School)",
+        "articles": 199,
+        "score": 90.62,
+        "country": "USA"
+      },
+      {
+        "rank": 19,
+        "university": "Duke University (The Fuqua School of Business)",
+        "articles": 199,
+        "score": 89.39,
+        "country": "USA"
+      },
+      {
+        "rank": 20,
+        "university": "University of London (London Business School)",
+        "articles": 203,
+        "score": 87.03,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 21,
+        "university": "University of Minnesota at Twin Cities (Carlson School of Management)",
+        "articles": 193,
+        "score": 84.57,
+        "country": "USA"
+      },
+      {
+        "rank": 22,
+        "university": "Arizona State University (W.P. Carey School of Business)",
+        "articles": 208,
+        "score": 84.28,
+        "country": "USA"
+      },
+      {
+        "rank": 23,
+        "university": "University of California at Los Angeles (Anderson School of Management)",
+        "articles": 196,
+        "score": 84.09,
+        "country": "USA"
+      },
+      {
+        "rank": 24,
+        "university": "Pennsylvania State University at State College (Penn State) (Smeal College of Business)",
+        "articles": 194,
+        "score": 83.94,
+        "country": "USA"
+      },
+      {
+        "rank": 25,
+        "university": "Ohio State University (Fisher College of Business)",
+        "articles": 188,
+        "score": 81.49,
+        "country": "USA"
+      },
+      {
+        "rank": 26,
+        "university": "University of Hong Kong  (Faculty of Business and Economics / HKU Business School))",
+        "articles": 217,
+        "score": 79.79,
+        "country": "China"
+      },
+      {
+        "rank": 27,
+        "university": "Northwestern University (Kellogg School of Management)",
+        "articles": 186,
+        "score": 79.43,
+        "country": "USA"
+      },
+      {
+        "rank": 28,
+        "university": "National University of Singapore (NUS) (NUS Business School)",
+        "articles": 211,
+        "score": 77.42,
+        "country": "Singapore"
+      },
+      {
+        "rank": 29,
+        "university": "University of Illinois at Urbana-Champaign (Gies College of Business)",
+        "articles": 177,
+        "score": 76.14,
+        "country": "USA"
+      },
+      {
+        "rank": 30,
+        "university": "Hong Kong University of Science and Technology (HKUST) (Business School)",
+        "articles": 198,
+        "score": 75.57,
+        "country": "China"
+      },
+      {
+        "rank": 31,
+        "university": "University of Maryland at College Park (Robert H. Smith School of Business)",
+        "articles": 183,
+        "score": 75.3,
+        "country": "USA"
+      },
+      {
+        "rank": 32,
+        "university": "Texas A&amp;M University at College Station (Mays Business School)",
+        "articles": 174,
+        "score": 72.16,
+        "country": "USA"
+      },
+      {
+        "rank": 33,
+        "university": "Yale University (School of Management)",
+        "articles": 156,
+        "score": 71.54,
+        "country": "USA"
+      },
+      {
+        "rank": 34,
+        "university": "The Chinese University of Hong Kong (CUHK) (CUHK Business School (Hong Kong))",
+        "articles": 180,
+        "score": 71.37,
+        "country": "China"
+      },
+      {
+        "rank": 35,
+        "university": "Hong Kong Polytechnic University (Faculty of Business (incl. Logistics and Maritime Studies))",
+        "articles": 190,
+        "score": 68.99,
+        "country": "China"
+      },
+      {
+        "rank": 36,
+        "university": "Purdue University (Mitchell E. Daniels, Jr. School of Business / Krannert School of Management)",
+        "articles": 154,
+        "score": 67.87,
+        "country": "USA"
+      },
+      {
+        "rank": 37,
+        "university": "Boston University (Questrom School of Business)",
+        "articles": 164,
+        "score": 67.45,
+        "country": "USA"
+      },
+      {
+        "rank": 38,
+        "university": "Erasmus University Rotterdam (Rotterdam School of Management)",
+        "articles": 182,
+        "score": 67.41,
+        "country": "Netherlands"
+      },
+      {
+        "rank": 39,
+        "university": "University of Colorado at Boulder (Leeds School of Business)",
+        "articles": 152,
+        "score": 64.63,
+        "country": "USA"
+      },
+      {
+        "rank": 40,
+        "university": "Boston College (Carroll School of Management)",
+        "articles": 143,
+        "score": 64.05,
+        "country": "USA"
+      },
+      {
+        "rank": 41,
+        "university": "Temple University (The Fox School of Business and Management)",
+        "articles": 165,
+        "score": 63.4,
+        "country": "USA"
+      },
+      {
+        "rank": 42,
+        "university": "City University of Hong Kong (College of Business)",
+        "articles": 171,
+        "score": 62.88,
+        "country": "China"
+      },
+      {
+        "rank": 43,
+        "university": "University of Florida (Warrington College of Business)",
+        "articles": 166,
+        "score": 62.77,
+        "country": "USA"
+      },
+      {
+        "rank": 44,
+        "university": "University of California at Berkeley (Walter A. Haas School of Business)",
+        "articles": 139,
+        "score": 60.96,
+        "country": "USA"
+      },
+      {
+        "rank": 45,
+        "university": "Tilburg University ((TiSEM) School of Economics and Management (incl. Econometrics and Operations Research depts.))",
+        "articles": 142,
+        "score": 60.77,
+        "country": "Netherlands"
+      },
+      {
+        "rank": 46,
+        "university": "Emory University (Goizueta Business School)",
+        "articles": 127,
+        "score": 58.63,
+        "country": "USA"
+      },
+      {
+        "rank": 47,
+        "university": "McGill University (Desautels Faculty of Management)",
+        "articles": 139,
+        "score": 55.58,
+        "country": "Canada"
+      },
+      {
+        "rank": 48,
+        "university": "University of Notre Dame (Mendoza College of Business)",
+        "articles": 142,
+        "score": 53.52,
+        "country": "USA"
+      },
+      {
+        "rank": 49,
+        "university": "Imperial College London (Imperial College Business School)",
+        "articles": 132,
+        "score": 51.96,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 50,
+        "university": "University of Wisconsin at Madison (Wisconsin School of Business)",
+        "articles": 131,
+        "score": 51.33,
+        "country": "USA"
+      },
+      {
+        "rank": 51,
+        "university": "University of British Columbia (Sauder School of Business)",
+        "articles": 116,
+        "score": 50.9,
+        "country": "Canada"
+      },
+      {
+        "rank": 52,
+        "university": "Georgia Institute of Technology (Scheller College of Business)",
+        "articles": 118,
+        "score": 50.37,
+        "country": "USA"
+      },
+      {
+        "rank": 53,
+        "university": "University of Utah (David Eccles School of Business)",
+        "articles": 121,
+        "score": 49.42,
+        "country": "USA"
+      },
+      {
+        "rank": 54,
+        "university": "University of Georgia (Terry College of Business)",
+        "articles": 129,
+        "score": 49.05,
+        "country": "USA"
+      },
+      {
+        "rank": 55,
+        "university": "HEC Paris (School of Business)",
+        "articles": 117,
+        "score": 47.84,
+        "country": "France"
+      },
+      {
+        "rank": 56,
+        "university": "Carnegie Mellon University (Tepper School of Business)",
+        "articles": 98,
+        "score": 45.47,
+        "country": "USA"
+      },
+      {
+        "rank": 57,
+        "university": "University of South Carolina at Columbia (Darla Moore School of Business)",
+        "articles": 108,
+        "score": 44.76,
+        "country": "USA"
+      },
+      {
+        "rank": 58,
+        "university": "University of Connecticut (School of Business)",
+        "articles": 103,
+        "score": 44.73,
+        "country": "USA"
+      },
+      {
+        "rank": 59,
+        "university": "Singapore Management University (Lee Kong Chian School of Business)",
+        "articles": 115,
+        "score": 43.74,
+        "country": "Singapore"
+      },
+      {
+        "rank": 60,
+        "university": "Michigan State University (The Eli Broad College of Business)",
+        "articles": 103,
+        "score": 43.45,
+        "country": "USA"
+      },
+      {
+        "rank": 61,
+        "university": "Johns Hopkins University (Carey Business School)",
+        "articles": 95,
+        "score": 42.89,
+        "country": "USA"
+      },
+      {
+        "rank": 62,
+        "university": "University of Miami (School of Business Administration / Herbert Business School)",
+        "articles": 107,
+        "score": 42.27,
+        "country": "USA"
+      },
+      {
+        "rank": 63,
+        "university": "Copenhagen Business School (School of Business)",
+        "articles": 125,
+        "score": 41.36,
+        "country": "Denmark"
+      },
+      {
+        "rank": 64,
+        "university": "Georgetown University (The McDonough School of Business)",
+        "articles": 99,
+        "score": 40.62,
+        "country": "USA"
+      },
+      {
+        "rank": 65,
+        "university": "University of Arizona (Eller College of Management)",
+        "articles": 111,
+        "score": 40.24,
+        "country": "USA"
+      },
+      {
+        "rank": 66,
+        "university": "Fudan University (School of Management)",
+        "articles": 119,
+        "score": 39.89,
+        "country": "China"
+      },
+      {
+        "rank": 67,
+        "university": "Rice University (Jesse H. Jones Graduate School of Business)",
+        "articles": 92,
+        "score": 39.78,
+        "country": "USA"
+      },
+      {
+        "rank": 68,
+        "university": "Northeastern University (D'Amore-McKim School of Business)",
+        "articles": 104,
+        "score": 39.06,
+        "country": "USA"
+      },
+      {
+        "rank": 69,
+        "university": "University of Houston (C.T. Bauer College of Business)",
+        "articles": 99,
+        "score": 38.89,
+        "country": "USA"
+      },
+      {
+        "rank": 70,
+        "university": "University of California at Irvine (Paul Merage School of Business)",
+        "articles": 91,
+        "score": 38.63,
+        "country": "USA"
+      },
+      {
+        "rank": 71,
+        "university": "Tsinghua University (School of Economics and Management)",
+        "articles": 114,
+        "score": 37.34,
+        "country": "China"
+      },
+      {
+        "rank": 72,
+        "university": "Nanyang Technological University (Nanyang Business School)",
+        "articles": 101,
+        "score": 37.33,
+        "country": "Singapore"
+      },
+      {
+        "rank": 73,
+        "university": "Bocconi University / Universita Bocconi (SDA School of Management)",
+        "articles": 95,
+        "score": 36.62,
+        "country": "Italy"
+      },
+      {
+        "rank": 74,
+        "university": "University of Warwick (Warwick Business School)",
+        "articles": 99,
+        "score": 35.81,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 75,
+        "university": "Georgia State University (J. Mack Robinson School of Business)",
+        "articles": 89,
+        "score": 35.37,
+        "country": "USA"
+      },
+      {
+        "rank": 76,
+        "university": "City, University of London (Bayes Business School (formerly Cass Business))",
+        "articles": 89,
+        "score": 35.09,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 77,
+        "university": "City University of New York, Baruch College (Zicklin School of Business)",
+        "articles": 83,
+        "score": 34.27,
+        "country": "USA"
+      },
+      {
+        "rank": 78,
+        "university": "University College London (UCL School of Management)",
+        "articles": 79,
+        "score": 33.71,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 79,
+        "university": "University of Melbourne (Melbourne Business School (Incl. Faculty of Business &amp; Economics))",
+        "articles": 85,
+        "score": 33.37,
+        "country": "Australia"
+      },
+      {
+        "rank": 80,
+        "university": "Oxford University [University of Oxford] (Said Business School)",
+        "articles": 76,
+        "score": 32.78,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 81,
+        "university": "London School of Economics and Political Science (LSE)",
+        "articles": 78,
+        "score": 32.64,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 82,
+        "university": "University of Tennessee at Knoxville (Haslam College of Business)",
+        "articles": 84,
+        "score": 31.74,
+        "country": "USA"
+      },
+      {
+        "rank": 83,
+        "university": "Dartmouth College (Tuck School of Business)",
+        "articles": 80,
+        "score": 31.68,
+        "country": "USA"
+      },
+      {
+        "rank": 84,
+        "university": "University of Cambridge (Judge Business School)",
+        "articles": 83,
+        "score": 31.63,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 85,
+        "university": "University of Pittsburgh (The Joseph M. Katz Graduate School of Business)",
+        "articles": 75,
+        "score": 31.29,
+        "country": "USA"
+      },
+      {
+        "rank": 86,
+        "university": "University of California at San Diego (Rady School of Management)",
+        "articles": 71,
+        "score": 31.25,
+        "country": "USA"
+      },
+      {
+        "rank": 87,
+        "university": "Rutgers University at Newark and New Brunswick (Rutgers Business School)",
+        "articles": 81,
+        "score": 30.93,
+        "country": "USA"
+      },
+      {
+        "rank": 88,
+        "university": "Western University (Canada) /  University of Western at London, Ontario (Ivey Business School)",
+        "articles": 73,
+        "score": 30.8,
+        "country": "Canada"
+      },
+      {
+        "rank": 89,
+        "university": "University of Illinois at Chicago (College of Business Administration)",
+        "articles": 75,
+        "score": 30.77,
+        "country": "USA"
+      },
+      {
+        "rank": 90,
+        "university": "University of Science and Technology of China (USTC) (School of Management)",
+        "articles": 83,
+        "score": 30.73,
+        "country": "China"
+      },
+      {
+        "rank": 91,
+        "university": "Frankfurt School of Finance and Management",
+        "articles": 75,
+        "score": 30.08,
+        "country": "Germany"
+      },
+      {
+        "rank": 92,
+        "university": "George Washington University (School of Business)",
+        "articles": 69,
+        "score": 29.53,
+        "country": "USA"
+      },
+      {
+        "rank": 93,
+        "university": "Universite de Montreal / University of Montreal (HEC Montreal)",
+        "articles": 78,
+        "score": 29.09,
+        "country": "Canada"
+      },
+      {
+        "rank": 94,
+        "university": "University of Rochester (Simon Business School)",
+        "articles": 61,
+        "score": 29.0,
+        "country": "USA"
+      },
+      {
+        "rank": 95,
+        "university": "The Chinese University of Hong Kong, Shenzhen (School of Management and Economics)",
+        "articles": 93,
+        "score": 28.9,
+        "country": "China"
+      },
+      {
+        "rank": 96,
+        "university": "University of Navarra (IESE Business School)",
+        "articles": 70,
+        "score": 28.45,
+        "country": "Spain"
+      },
+      {
+        "rank": 97,
+        "university": "Brigham Young University (Marriott School of Management)",
+        "articles": 63,
+        "score": 27.8,
+        "country": "USA"
+      },
+      {
+        "rank": 98,
+        "university": "University of Arkansas at Fayetteville (Sam M. Walton College of Business)",
+        "articles": 66,
+        "score": 27.62,
+        "country": "USA"
+      },
+      {
+        "rank": 99,
+        "university": "Shanghai Jiao Tong University, Antai (Antai College of Economics and Management)",
+        "articles": 84,
+        "score": 27.35,
+        "country": "China"
+      },
+      {
+        "rank": 100,
+        "university": "WU Vienna University of Economics and Business / Wirtschafts Universitat Wien (Vienna University of Economics and Business)",
+        "articles": 66,
+        "score": 27.26,
+        "country": "Austria"
+      }
+    ],
+    "2019-2023": [
+      {
+        "rank": 1,
+        "university": "University of Pennsylvania (The Wharton School)",
+        "articles": 392,
+        "score": 197.25,
+        "country": "USA"
+      },
+      {
+        "rank": 2,
+        "university": "University of Texas at Dallas (Naveen Jindal School of Management)",
+        "articles": 297,
+        "score": 142.7,
+        "country": "USA"
+      },
+      {
+        "rank": 3,
+        "university": "Columbia University (Columbia Business School)",
+        "articles": 289,
+        "score": 136.18,
+        "country": "USA"
+      },
+      {
+        "rank": 4,
+        "university": "Harvard University (Harvard Business School)",
+        "articles": 279,
+        "score": 132.51,
+        "country": "USA"
+      },
+      {
+        "rank": 5,
+        "university": "University of Chicago (Booth School of Business)",
+        "articles": 278,
+        "score": 127.16,
+        "country": "USA"
+      },
+      {
+        "rank": 6,
+        "university": "University of Southern California (Marshall School of Business (incl. Leventhal))",
+        "articles": 272,
+        "score": 124.91,
+        "country": "USA"
+      },
+      {
+        "rank": 7,
+        "university": "Massachusetts Institute of Technology (MIT) (Sloan School of Management)",
+        "articles": 287,
+        "score": 121.65,
+        "country": "USA"
+      },
+      {
+        "rank": 8,
+        "university": "New York University (NYU) (Leonard N Stern School of Business)",
+        "articles": 283,
+        "score": 121.28,
+        "country": "USA"
+      },
+      {
+        "rank": 9,
+        "university": "INSEAD (School of Business)",
+        "articles": 251,
+        "score": 111.75,
+        "country": "France"
+      },
+      {
+        "rank": 10,
+        "university": "Indiana University at Bloomington (Kelley School of Business)",
+        "articles": 244,
+        "score": 108.62,
+        "country": "USA"
+      },
+      {
+        "rank": 11,
+        "university": "University of Texas at Austin (McCombs School of Business)",
+        "articles": 227,
+        "score": 104.68,
+        "country": "USA"
+      },
+      {
+        "rank": 12,
+        "university": "Stanford University  (Graduate School of Business)",
+        "articles": 224,
+        "score": 102.58,
+        "country": "USA"
+      },
+      {
+        "rank": 13,
+        "university": "Cornell University (SC Johnson College of Business, Johnson Graduate School of Management (Incl. Dyson and Nolan))",
+        "articles": 225,
+        "score": 99.05,
+        "country": "USA"
+      },
+      {
+        "rank": 14,
+        "university": "Duke University (The Fuqua School of Business)",
+        "articles": 213,
+        "score": 96.86,
+        "country": "USA"
+      },
+      {
+        "rank": 15,
+        "university": "University of Washington at Seattle (Michael G. Foster School of Business)",
+        "articles": 209,
+        "score": 94.7,
+        "country": "USA"
+      },
+      {
+        "rank": 16,
+        "university": "Washington University in St. Louis (Olin School of Business)",
+        "articles": 219,
+        "score": 94.27,
+        "country": "USA"
+      },
+      {
+        "rank": 17,
+        "university": "University of Toronto (Joseph L. Rotman School of Management)",
+        "articles": 226,
+        "score": 93.86,
+        "country": "Canada"
+      },
+      {
+        "rank": 18,
+        "university": "University of North Carolina at Chapel Hill (Kenan-Flagler Business School)",
+        "articles": 206,
+        "score": 93.59,
+        "country": "USA"
+      },
+      {
+        "rank": 19,
+        "university": "University of Michigan at Ann Arbor (Ross School of Business)",
+        "articles": 203,
+        "score": 91.45,
+        "country": "USA"
+      },
+      {
+        "rank": 20,
+        "university": "University of Minnesota at Twin Cities (Carlson School of Management)",
+        "articles": 206,
+        "score": 90.25,
+        "country": "USA"
+      },
+      {
+        "rank": 21,
+        "university": "Pennsylvania State University at State College (Penn State) (Smeal College of Business)",
+        "articles": 194,
+        "score": 87.87,
+        "country": "USA"
+      },
+      {
+        "rank": 22,
+        "university": "University of California at Los Angeles (Anderson School of Management)",
+        "articles": 191,
+        "score": 83.0,
+        "country": "USA"
+      },
+      {
+        "rank": 23,
+        "university": "Northwestern University (Kellogg School of Management)",
+        "articles": 191,
+        "score": 82.84,
+        "country": "USA"
+      },
+      {
+        "rank": 24,
+        "university": "University of London (London Business School)",
+        "articles": 190,
+        "score": 80.98,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 25,
+        "university": "Arizona State University (W.P. Carey School of Business)",
+        "articles": 191,
+        "score": 80.0,
+        "country": "USA"
+      },
+      {
+        "rank": 26,
+        "university": "University of Maryland at College Park (Robert H. Smith School of Business)",
+        "articles": 189,
+        "score": 77.26,
+        "country": "USA"
+      },
+      {
+        "rank": 27,
+        "university": "Ohio State University (Fisher College of Business)",
+        "articles": 180,
+        "score": 76.89,
+        "country": "USA"
+      },
+      {
+        "rank": 28,
+        "university": "Hong Kong University of Science and Technology (HKUST) (Business School)",
+        "articles": 191,
+        "score": 73.79,
+        "country": "China"
+      },
+      {
+        "rank": 29,
+        "university": "University of Illinois at Urbana-Champaign (Gies College of Business)",
+        "articles": 170,
+        "score": 73.55,
+        "country": "USA"
+      },
+      {
+        "rank": 30,
+        "university": "University of Hong Kong  (Faculty of Business and Economics / HKU Business School))",
+        "articles": 194,
+        "score": 73.35,
+        "country": "China"
+      },
+      {
+        "rank": 31,
+        "university": "Boston College (Carroll School of Management)",
+        "articles": 159,
+        "score": 71.64,
+        "country": "USA"
+      },
+      {
+        "rank": 32,
+        "university": "National University of Singapore (NUS) (NUS Business School)",
+        "articles": 188,
+        "score": 70.61,
+        "country": "Singapore"
+      },
+      {
+        "rank": 33,
+        "university": "Texas A&amp;M University at College Station (Mays Business School)",
+        "articles": 169,
+        "score": 70.46,
+        "country": "USA"
+      },
+      {
+        "rank": 34,
+        "university": "Erasmus University Rotterdam (Rotterdam School of Management)",
+        "articles": 173,
+        "score": 67.16,
+        "country": "Netherlands"
+      },
+      {
+        "rank": 35,
+        "university": "Chinese University of Hong Kong (CUHK), Shatin (CUHK Business School)",
+        "articles": 170,
+        "score": 65.97,
+        "country": "China"
+      },
+      {
+        "rank": 36,
+        "university": "Purdue University (Mitchell E. Daniels, Jr. School of Business / Krannert School of Management)",
+        "articles": 148,
+        "score": 65.76,
+        "country": "USA"
+      },
+      {
+        "rank": 37,
+        "university": "Yale University (School of Management)",
+        "articles": 143,
+        "score": 65.04,
+        "country": "USA"
+      },
+      {
+        "rank": 38,
+        "university": "Boston University (Questrom School of Business)",
+        "articles": 157,
+        "score": 65.0,
+        "country": "USA"
+      },
+      {
+        "rank": 39,
+        "university": "City University of Hong Kong (College of Business)",
+        "articles": 177,
+        "score": 64.09,
+        "country": "China"
+      },
+      {
+        "rank": 40,
+        "university": "Temple University (The Fox School of Business and Management)",
+        "articles": 160,
+        "score": 61.01,
+        "country": "USA"
+      },
+      {
+        "rank": 41,
+        "university": "Hong Kong Polytechnic University (Faculty of Business (incl. Logistics and Maritime Studies))",
+        "articles": 164,
+        "score": 60.95,
+        "country": "China"
+      },
+      {
+        "rank": 42,
+        "university": "University of California at Berkeley (Walter A. Haas School of Business)",
+        "articles": 140,
+        "score": 60.85,
+        "country": "USA"
+      },
+      {
+        "rank": 43,
+        "university": "University of Florida (Warrington College of Business)",
+        "articles": 159,
+        "score": 59.5,
+        "country": "USA"
+      },
+      {
+        "rank": 44,
+        "university": "Emory University (Goizueta Business School)",
+        "articles": 132,
+        "score": 58.87,
+        "country": "USA"
+      },
+      {
+        "rank": 45,
+        "university": "McGill University (Desautels Faculty of Management)",
+        "articles": 145,
+        "score": 58.13,
+        "country": "Canada"
+      },
+      {
+        "rank": 46,
+        "university": "University of British Columbia (Sauder School of Business)",
+        "articles": 127,
+        "score": 55.75,
+        "country": "Canada"
+      },
+      {
+        "rank": 47,
+        "university": "Carnegie Mellon University (Tepper School of Business)",
+        "articles": 109,
+        "score": 53.84,
+        "country": "USA"
+      },
+      {
+        "rank": 48,
+        "university": "Georgia Institute of Technology (Scheller College of Business)",
+        "articles": 122,
+        "score": 53.23,
+        "country": "USA"
+      },
+      {
+        "rank": 49,
+        "university": "University of Colorado at Boulder (Leeds School of Business)",
+        "articles": 132,
+        "score": 53.13,
+        "country": "USA"
+      },
+      {
+        "rank": 50,
+        "university": "Tilburg University ((TiSEM) School of Economics and Management (incl. Econometrics and Operations Research depts.))",
+        "articles": 127,
+        "score": 53.07,
+        "country": "Netherlands"
+      },
+      {
+        "rank": 51,
+        "university": "HEC Paris (School of Business)",
+        "articles": 120,
+        "score": 50.75,
+        "country": "France"
+      },
+      {
+        "rank": 52,
+        "university": "University of Notre Dame (Mendoza College of Business)",
+        "articles": 132,
+        "score": 48.98,
+        "country": "USA"
+      },
+      {
+        "rank": 53,
+        "university": "University of Georgia (Terry College of Business)",
+        "articles": 131,
+        "score": 48.54,
+        "country": "USA"
+      },
+      {
+        "rank": 54,
+        "university": "Imperial College London (Imperial College Business School)",
+        "articles": 116,
+        "score": 45.79,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 55,
+        "university": "University of Wisconsin at Madison (Wisconsin School of Business)",
+        "articles": 119,
+        "score": 45.28,
+        "country": "USA"
+      },
+      {
+        "rank": 56,
+        "university": "University of South Carolina at Columbia (Darla Moore School of Business)",
+        "articles": 106,
+        "score": 44.81,
+        "country": "USA"
+      },
+      {
+        "rank": 57,
+        "university": "University of Connecticut (School of Business)",
+        "articles": 102,
+        "score": 44.46,
+        "country": "USA"
+      },
+      {
+        "rank": 58,
+        "university": "Michigan State University (The Eli Broad College of Business)",
+        "articles": 103,
+        "score": 44.36,
+        "country": "USA"
+      },
+      {
+        "rank": 59,
+        "university": "University of Utah (David Eccles School of Business)",
+        "articles": 105,
+        "score": 44.05,
+        "country": "USA"
+      },
+      {
+        "rank": 60,
+        "university": "University of Miami (School of Business Administration / Herbert Business School)",
+        "articles": 107,
+        "score": 43.12,
+        "country": "USA"
+      },
+      {
+        "rank": 61,
+        "university": "Copenhagen Business School (School of Business)",
+        "articles": 122,
+        "score": 40.01,
+        "country": "Denmark"
+      },
+      {
+        "rank": 62,
+        "university": "London School of Economics and Political Science (LSE)",
+        "articles": 89,
+        "score": 39.3,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 63,
+        "university": "University of Arizona (Eller College of Management)",
+        "articles": 107,
+        "score": 39.16,
+        "country": "USA"
+      },
+      {
+        "rank": 64,
+        "university": "University of California at Irvine (Paul Merage School of Business)",
+        "articles": 91,
+        "score": 39.1,
+        "country": "USA"
+      },
+      {
+        "rank": 65,
+        "university": "Northeastern University (D'Amore-McKim School of Business)",
+        "articles": 101,
+        "score": 38.95,
+        "country": "USA"
+      },
+      {
+        "rank": 66,
+        "university": "Johns Hopkins University (Carey Business School)",
+        "articles": 87,
+        "score": 38.82,
+        "country": "USA"
+      },
+      {
+        "rank": 67,
+        "university": "Singapore Management University (Lee Kong Chian School of Business)",
+        "articles": 105,
+        "score": 38.39,
+        "country": "Singapore"
+      },
+      {
+        "rank": 68,
+        "university": "Georgetown University (The McDonough School of Business)",
+        "articles": 94,
+        "score": 38.15,
+        "country": "USA"
+      },
+      {
+        "rank": 69,
+        "university": "Nanyang Technological University (Nanyang Business School)",
+        "articles": 99,
+        "score": 37.48,
+        "country": "Singapore"
+      },
+      {
+        "rank": 70,
+        "university": "Fudan University (School of Management)",
+        "articles": 117,
+        "score": 37.3,
+        "country": "China"
+      },
+      {
+        "rank": 71,
+        "university": "Rice University (Jesse H. Jones Graduate School of Business)",
+        "articles": 84,
+        "score": 37.26,
+        "country": "USA"
+      },
+      {
+        "rank": 72,
+        "university": "Dartmouth College (Tuck School of Business)",
+        "articles": 87,
+        "score": 36.42,
+        "country": "USA"
+      },
+      {
+        "rank": 73,
+        "university": "University of Pittsburgh (The Joseph M. Katz Graduate School of Business)",
+        "articles": 88,
+        "score": 36.29,
+        "country": "USA"
+      },
+      {
+        "rank": 74,
+        "university": "University of Houston (C.T. Bauer College of Business)",
+        "articles": 92,
+        "score": 35.92,
+        "country": "USA"
+      },
+      {
+        "rank": 75,
+        "university": "University of Melbourne (Melbourne Business School (Incl. Faculty of Business &amp; Economics))",
+        "articles": 91,
+        "score": 35.26,
+        "country": "Australia"
+      },
+      {
+        "rank": 76,
+        "university": "Bocconi University / Universita Bocconi (SDA School of Management)",
+        "articles": 93,
+        "score": 35.18,
+        "country": "Italy"
+      },
+      {
+        "rank": 77,
+        "university": "University of Rochester (Simon Business School)",
+        "articles": 70,
+        "score": 34.43,
+        "country": "USA"
+      },
+      {
+        "rank": 78,
+        "university": "University of Cambridge (Judge Business School)",
+        "articles": 89,
+        "score": 33.83,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 79,
+        "university": "Tsinghua University (School of Economics and Management)",
+        "articles": 105,
+        "score": 33.16,
+        "country": "China"
+      },
+      {
+        "rank": 80,
+        "university": "Tulane University (A. B. Freeman School of Business)",
+        "articles": 78,
+        "score": 32.0,
+        "country": "USA"
+      },
+      {
+        "rank": 81,
+        "university": "City, University of London (Bayes Business School (formerly Cass Business))",
+        "articles": 83,
+        "score": 31.78,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 82,
+        "university": "University of Warwick (Warwick Business School)",
+        "articles": 88,
+        "score": 31.75,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 83,
+        "university": "Georgia State University (J. Mack Robinson School of Business)",
+        "articles": 83,
+        "score": 30.92,
+        "country": "USA"
+      },
+      {
+        "rank": 84,
+        "university": "University of Navarra (IESE Business School)",
+        "articles": 74,
+        "score": 30.68,
+        "country": "Spain"
+      },
+      {
+        "rank": 85,
+        "university": "George Washington University (School of Business)",
+        "articles": 70,
+        "score": 30.41,
+        "country": "USA"
+      },
+      {
+        "rank": 86,
+        "university": "City University of New York, Baruch College (Zicklin School of Business)",
+        "articles": 77,
+        "score": 30.18,
+        "country": "USA"
+      },
+      {
+        "rank": 87,
+        "university": "Brigham Young University (Marriott School of Management)",
+        "articles": 60,
+        "score": 29.18,
+        "country": "USA"
+      },
+      {
+        "rank": 88,
+        "university": "Rutgers University at Newark and New Brunswick (Rutgers Business School)",
+        "articles": 80,
+        "score": 29.05,
+        "country": "USA"
+      },
+      {
+        "rank": 89,
+        "university": "University of Oxford  (Said Business School)",
+        "articles": 68,
+        "score": 28.71,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 90,
+        "university": "University College London (UCL School of Management)",
+        "articles": 65,
+        "score": 28.49,
+        "country": "United Kingdom"
+      },
+      {
+        "rank": 91,
+        "university": "University of Science and Technology of China (USTC) (School of Management)",
+        "articles": 76,
+        "score": 28.44,
+        "country": "China"
+      },
+      {
+        "rank": 92,
+        "university": "University of Illinois at Chicago (College of Business Administration)",
+        "articles": 68,
+        "score": 27.87,
+        "country": "USA"
+      },
+      {
+        "rank": 93,
+        "university": "Western University (Canada) /  University of Western at London, Ontario (Ivey Business School)",
+        "articles": 68,
+        "score": 27.68,
+        "country": "Canada"
+      },
+      {
+        "rank": 94,
+        "university": "University of Tennessee at Knoxville (Haslam College of Business)",
+        "articles": 74,
+        "score": 27.51,
+        "country": "USA"
+      },
+      {
+        "rank": 95,
+        "university": "University of California at San Diego (Rady School of Management)",
+        "articles": 63,
+        "score": 27.39,
+        "country": "USA"
+      },
+      {
+        "rank": 96,
+        "university": "University of Arkansas at Fayetteville (Sam M. Walton College of Business)",
+        "articles": 65,
+        "score": 27.06,
+        "country": "USA"
+      },
+      {
+        "rank": 97,
+        "university": "Virginia Tech / Virginia Polytechnic Institute and State University (Pamplin College of Business)",
+        "articles": 70,
+        "score": 26.78,
+        "country": "USA"
+      },
+      {
+        "rank": 98,
+        "university": "University of Oregon (Charles H. Lundquist College of Business)",
+        "articles": 64,
+        "score": 26.29,
+        "country": "USA"
+      },
+      {
+        "rank": 99,
+        "university": "University of New South Wales (UNSW) (UNSW Business School)",
+        "articles": 69,
+        "score": 25.4,
+        "country": "Australia"
+      },
+      {
+        "rank": 100,
+        "university": "Universite de Montreal / University of Montreal (HEC Montreal)",
+        "articles": 68,
+        "score": 25.3,
+        "country": "Canada"
+      }
+    ]
+  },
+  "journal_breakdown": {
+    "note": "UTD's public rankings page reports aggregated UTD24 scores only. Per-journal-per-school counts require the 'Rankings by Journal' or 'Advanced Search' tools at https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/search \u2014 which are interactive POST forms that were not scraped in this run. For Fuqua's per-journal performance, an additional scrape by journal is needed.",
+    "access_path": "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/search#rankingsByJournal",
+    "per_journal_for_fuqua_and_peers": "NOT COLLECTED \u2014 noted as open item."
+  },
+  "collected_on": "2026-04-23",
+  "collected_by": "janhvi@out-read.com"
+}

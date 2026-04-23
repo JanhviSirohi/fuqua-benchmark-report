@@ -1,0 +1,477 @@
+[
+  {
+    "school": "Chicago Booth",
+    "url": "https://www.chicagobooth.edu/faculty",
+    "snapshot_year": 2025,
+    "ttk_faculty": 167,
+    "phd_students": 150,
+    "research_centers": 14,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "167 is full-time (tenured, tenure-track, clinical) per Booth Key Facts 2024-25; 287 total incl. adjuncts. Seven PhD dissertation areas. 14 named centers (Becker Friedman, Fama-Miller, Stigler, Kilts, Polsky, Rustandy, etc.). Area-level TT counts not published centrally."
+  },
+  {
+    "school": "Stanford GSB",
+    "url": "https://www.gsb.stanford.edu/faculty-research/faculty",
+    "snapshot_year": 2025,
+    "ttk_faculty": 126,
+    "phd_students": 128,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "School profile reports 126 tenure-line faculty and 128 PhDs in residence (2024-25). Seven academic areas: Accounting, Economics, Finance, Marketing, OB, OIT, Political Economy. Centers include Center for Entrepreneurial Studies, Center for Social Innovation, Stanford Institute for Innovation in Developing Economies (SEED); precise total not published."
+  },
+  {
+    "school": "Wharton",
+    "url": "https://www.wharton.upenn.edu/faculty-directory/",
+    "snapshot_year": 2025,
+    "ttk_faculty": 240,
+    "phd_students": null,
+    "research_centers": 20,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "240 reported as full-time / standing faculty (widely cited figure). 10 academic departments: Accounting, BEPP, Finance, Health Care Mgmt, Legal Studies, Management, Marketing, OID, Real Estate, Statistics & Data Science. ~20+ centers/initiatives (Baker, Jacobs Levy, Mack, Risk Center, Wharton AI, etc.). PhD program covers 7 doctoral fields; total enrollment not published on official class-profile page."
+  },
+  {
+    "school": "Kellogg (Northwestern)",
+    "url": "https://www.kellogg.northwestern.edu/academics-research/faculty-directory/",
+    "snapshot_year": 2025,
+    "ttk_faculty": null,
+    "phd_students": 150,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "Kellogg reports ~150 PhD students across 8 programs (Accounting Info & Mgmt, Finance, Financial Econ, MORS, MORS-Sociology, MEDS/Managerial Econ & Strategy, Marketing, Operations Management). TT faculty total not published on school profile; commonly cited ~180-200 standing faculty."
+  },
+  {
+    "school": "MIT Sloan",
+    "url": "https://mitsloan.mit.edu/faculty",
+    "snapshot_year": 2025,
+    "ttk_faculty": 115,
+    "phd_students": null,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "~115 tenure-track faculty cited for MIT Sloan. Organized in academic groups: Accounting; Economic Sociology; Finance; IT; Marketing; MS&P (Management Science); Behavioral & Policy Sciences; System Dynamics; TIES; WOS. PhD incoming class target ~19; total enrollment ~85-95 (typical steady-state). Centers: MIT Initiative on the Digital Economy, CISR, SSRC, etc."
+  },
+  {
+    "school": "Harvard Business School",
+    "url": "https://www.hbs.edu/faculty",
+    "snapshot_year": 2025,
+    "ttk_faculty": null,
+    "phd_students": 127,
+    "research_centers": 10,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "HBS faculty organized into 10 academic units (AM, BGIE, EM, Finance, GM, Marketing, NOM, OB, Strategy, TOM). HBS does not publish a standard TT count; widely cited ~230-250 active faculty incl. non-tenure-track practice. 127 enrolled PhD students in 2025 (applications 916, 4% admit). 10 academic units; additional research initiatives/centers (~15+ incl. Klarman Hall initiatives, Harvard Business Analytics, Digital, Climate Change)."
+  },
+  {
+    "school": "NYU Stern",
+    "url": "https://www.stern.nyu.edu/faculty",
+    "snapshot_year": 2025,
+    "ttk_faculty": null,
+    "phd_students": 102,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "Stern by the Numbers reports 482 total faculty (tenured + TT + clinical + visiting + adjunct). PhD enrollment 102 (2025-26). Departments: Accounting, Economics, Finance, IOMS, Management & Organizations, Management Communication, Marketing, TOPS. TT subset not separately reported on the aggregate page; historically ~190 standing faculty."
+  },
+  {
+    "school": "Columbia Business School",
+    "url": "https://business.columbia.edu/faculty",
+    "snapshot_year": 2025,
+    "ttk_faculty": 150,
+    "phd_students": 125,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "Columbia reports ~150 full-time faculty (some sources cite 136). PhD community of 125 across 6 programs. Academic divisions: Accounting, DRO (Decision, Risk, & Operations), Economics, Finance, Management, Marketing. Centers include Tamer Inst. for Social Enterprise, Chazen, Jerome A. Chazen Inst. for Global Business."
+  },
+  {
+    "school": "Berkeley Haas",
+    "url": "https://haas.berkeley.edu/faculty/",
+    "snapshot_year": 2025,
+    "ttk_faculty": 74,
+    "phd_students": null,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "74 tenure-track faculty (per Haas PhD program page context). PhD admits 14-16/year across 9 fields; steady-state enrollment likely 70-80. Academic groups: Accounting, Business & Public Policy, Economic Analysis & Policy, Finance, Management of Organizations, Marketing, Operations & IT Mgmt, Real Estate."
+  },
+  {
+    "school": "Yale SOM",
+    "url": "https://som.yale.edu/faculty-research/faculty-directory",
+    "snapshot_year": 2025,
+    "ttk_faculty": null,
+    "phd_students": 51,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "51 doctoral candidates currently enrolled. Yale SOM TT faculty count not published on school-level page; Yale OIR W055 headcount tool shows by rank. Areas of PhD: Accounting, Finance, Marketing, Operations, Organizations & Management, Behavioral Marketing, Financial Economics. ~80-90 standing faculty widely cited."
+  },
+  {
+    "school": "Dartmouth Tuck",
+    "url": "https://tuck.dartmouth.edu/faculty",
+    "snapshot_year": 2025,
+    "ttk_faculty": null,
+    "phd_students": 0,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "Tuck does NOT have a PhD program (MBA-only school) — 0 PhD students. Tuck typically lists ~50-60 core faculty; no published TT vs non-TT split. Faculty areas: Accounting, Business Admin, Economics, Finance, Marketing, OBHR, Operations, Strategy. Centers include Revers Center for Energy, Center for Digital Strategies, Center for Business, Government & Society."
+  },
+  {
+    "school": "Michigan Ross",
+    "url": "https://michiganross.umich.edu/faculty-research/directory",
+    "snapshot_year": 2025,
+    "ttk_faculty": 120,
+    "phd_students": null,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "120 tenure-track + 89 other faculty. 9 area groups: Accounting; Business Communication; Business Economics & Public Policy; Business Law; Finance; Management & Organizations; Marketing; Strategy; Technology & Operations. PhD program in 7 areas. Centers: Erb Institute, Zell Lurie, Ross Business+Impact, Tauber, Mitsui."
+  },
+  {
+    "school": "Duke Fuqua",
+    "url": "https://www.fuqua.duke.edu/faculty-research/directory/all",
+    "snapshot_year": 2025,
+    "ttk_faculty": 92,
+    "phd_students": null,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "2025-26 Fuqua Bulletin reports 92 tenure-track faculty. Seven PhD areas: Accounting, Decision Sciences, Finance, Management & Organizations, Marketing, Operations Management, Strategy. Each area matriculates 2-3 PhDs/year => estimated steady-state ~70-90 PhDs total. Research centers include Center for Energy, Development & Global Environment (EDGE), Fuqua/Coach K Center on Leadership & Ethics (COLE), CASE Center for the Advancement of Social Entrepreneurship, CHPIR health policy, Center on Entrepreneurship & Innovation."
+  },
+  {
+    "school": "UVA Darden",
+    "url": "https://www.darden.virginia.edu/faculty-research/directory",
+    "snapshot_year": 2025,
+    "ttk_faculty": null,
+    "phd_students": null,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "Darden does not publish a centralized TT count; widely cited ~75-85 resident (case-method-heavy) faculty. Relaunched small PhD program (~5-15 students steady-state). Areas: Accounting, Business Ethics, Economics, Finance, Marketing, OB, Operations, Quantitative Analysis, Strategy/Ethics/Public Policy. Centers: Batten Inst. for Entrepreneurship & Innovation, Darden Mayo Center for Asset Mgmt, Tayloe Murphy Center, Institute for Business in Society."
+  },
+  {
+    "school": "CMU Tepper",
+    "url": "https://www.cmu.edu/tepper/faculty-and-research",
+    "snapshot_year": 2025,
+    "ttk_faculty": null,
+    "phd_students": null,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "Tepper reports 'over 160 faculty' total and '200+ faculty and staff.' Precise TT split not published. 8 PhD fields (Accounting, Economics, Finance, Marketing, OB/Theory, Operations Mgmt, Operations Research, Business Technologies) plus joint programs. Nobel-laureate tradition (economics); strong Operations Research/quant concentration."
+  },
+  {
+    "school": "UCLA Anderson",
+    "url": "https://www.anderson.ucla.edu/faculty-and-research/faculty-directory",
+    "snapshot_year": 2025,
+    "ttk_faculty": null,
+    "phd_students": null,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "TT count not explicitly published; widely cited ~75-85 standing faculty. Areas: Accounting, Behavioral Decision Making, Finance, Global Economics & Mgmt, Management & Organizations, Marketing, Operations & Technology Mgmt, Strategy. PhD admits small cohort, faculty-to-student ratio > 1:1; estimated ~70-85 PhDs."
+  },
+  {
+    "school": "Cornell Johnson (SC Johnson College)",
+    "url": "https://business.cornell.edu/faculty-research/",
+    "snapshot_year": 2025,
+    "ttk_faculty": 250,
+    "phd_students": null,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": 24,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "250 faculty cited for full SC Johnson College of Business (Johnson + Dyson + Nolan), not Johnson MBA alone. Finance: 24 tenure-track + 8 teaching. 8 faculty areas including Accounting, Economics & Policy (50+ faculty), Finance, Management & Organizations, Marketing & Mgmt Communications, Operations & Technology, Services Mgmt, Strategy & Business Economics."
+  },
+  {
+    "school": "USC Marshall",
+    "url": "https://www.marshall.usc.edu/faculty-research/faculty-directory",
+    "snapshot_year": 2025,
+    "ttk_faculty": 137,
+    "phd_students": null,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "137 full-time tenure-track + 106 clinical/lecturer + 63 adjunct. 38 endowed chairs. PhD areas: Accounting, Data Sciences & Operations, Finance & Business Economics, Management & Organization, Marketing. Centers: Lloyd Greif Center for Entrepreneurial Studies, Neely Center for Ethical Leadership, USC Brittingham Social Enterprise Lab."
+  },
+  {
+    "school": "UT McCombs",
+    "url": "https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/",
+    "snapshot_year": 2025,
+    "ttk_faculty": null,
+    "phd_students": null,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "TT count not published centrally. Historical (2018) PhD enrollment ~94. 5 PhD departments: Accounting, Finance, IROM (decision sci, operations, statistics, info systems), Management, Marketing. Strong quant concentration in IROM."
+  },
+  {
+    "school": "UNC Kenan-Flagler",
+    "url": "https://www.kenan-flagler.unc.edu/faculty/",
+    "snapshot_year": 2025,
+    "ttk_faculty": 150,
+    "phd_students": null,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "150 tenured/tenure-track + ~50 adjunct/lecturers across 7 areas: Accounting, Finance, Marketing, Management & Corporate Communication, Operations, Organizational Behavior, Strategy & Entrepreneurship. PhD admits 12-15/year (2-3/concentration across 6 concentrations) => ~60-75 steady-state. Kenan Institute of Private Enterprise is flagship research center."
+  },
+  {
+    "school": "Emory Goizueta",
+    "url": "https://goizueta.emory.edu/faculty",
+    "snapshot_year": 2025,
+    "ttk_faculty": null,
+    "phd_students": null,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "Goizueta welcomed 6 new faculty in 2025; PhD program has 5 academic areas (Accounting, Finance, ISOM, Marketing, Organization & Management). 9 doctoral graduates in 2025; ~120+ PhD alumni total; estimated current enrollment 30-45. Full TT count not published."
+  },
+  {
+    "school": "Indiana Kelley",
+    "url": "https://kelley.iu.edu/faculty-research/",
+    "snapshot_year": 2025,
+    "ttk_faculty": 217,
+    "phd_students": 77,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": 30,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": 20,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "371 total faculty across Bloomington + Indianapolis; 58.5% tenure track = ~217 TT. 77 PhD students on Bloomington campus (Fall 2025). Finance: 30+ active; Business Economics & Public Policy: ~20 research-active. Departments: Accounting, Business Economics & Public Policy, Business Law & Ethics, Finance, Management & Entrepreneurship, Marketing, Operations & Decision Technologies. 2023-24 output: 320 journal articles, 9 books."
+  },
+  {
+    "school": "Georgetown McDonough",
+    "url": "https://msb.georgetown.edu/faculty-research/",
+    "snapshot_year": 2025,
+    "ttk_faculty": 74,
+    "phd_students": 0,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "74 tenured/tenure-track + 30 teaching/other full-time. No PhD in Business program — McDonough is MBA/Master's-focused. Areas: Accounting, Finance, Management, Marketing, Operations & Information Mgmt, Strategy, Economics & Global Business. Research centers include Georgetown Entrepreneurship, Business for Impact, Steers Center for Global Real Estate."
+  },
+  {
+    "school": "Washington Foster",
+    "url": "https://foster.uw.edu/faculty-research/",
+    "snapshot_year": 2025,
+    "ttk_faculty": null,
+    "phd_students": null,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "5 academic departments: Accounting; Finance & Business Economics; Information Systems & Operations Mgmt; Management & Organization; Marketing & International Business. Hired ~7 new TT/tenured faculty in each of 2022 and 2023. Full TT count not published centrally; historically ~95-110 standing faculty. PhD program covers the 5 areas with small cohorts."
+  },
+  {
+    "school": "Notre Dame Mendoza",
+    "url": "https://mendoza.nd.edu/",
+    "snapshot_year": 2025,
+    "ttk_faculty": 131,
+    "phd_students": null,
+    "research_centers": null,
+    "area_breakdown": {
+      "accounting": null,
+      "finance": null,
+      "marketing": null,
+      "management_ob": null,
+      "operations": null,
+      "economics": null,
+      "strategy": null,
+      "decision_sciences": null
+    },
+    "notes": "~182 total instructors incl. adjuncts; 131 tenure-track professors cited. 5 academic departments: Accountancy, Finance, Management & Organization, Marketing, IT Analytics & Operations (ITAO). Nine new faculty in 2025. PhD offered in Accountancy, Management, and IT/Analytics/Operations. Centers: Mendoza Research Team, Notre Dame Deloitte Center for Ethical Leadership."
+  }
+]

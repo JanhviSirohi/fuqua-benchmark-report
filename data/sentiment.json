@@ -1,0 +1,521 @@
+{
+  "metadata": {
+    "report": "Duke Fuqua Research Reputation vs Top-25 U.S. Business Schools",
+    "generated": "2026-04-23",
+    "analyst": "janhvi@out-read.com",
+    "method": "Web search + web fetch across Poets & Quants, GMAT Club, Clear Admit, Duke publications, faculty pages, Bloomberg, FT, Twitter/X references, LinkedIn, Duke Chronicle. Reddit (reddit.com/r/MBA) was attempted but blocked by tool restrictions; surfaced Reddit signal came via indirect search summaries. Twitter/X posts cited via media aggregation (direct scraping unavailable).",
+    "coverage_window": "2023-01-01 to 2026-04-23",
+    "notes": "Comment sections on Poets & Quants 2023-2026 Fuqua articles were sparsely populated or absent on fetched pages; Clear Admit LiveWire did not surface faculty/research commentary for Fuqua in this window. Reddit content was not directly retrievable (tool restriction) so Reddit-tagged items are paraphrases surfaced by web-search summaries with limited author attribution."
+  },
+  "observations": [
+    {
+      "id": "obs-001",
+      "quote": "According to data from The Financial Times, which measured the prestige and breadth of faculty publishing, Fuqua ranks among the ten-best schools for business research.",
+      "source_url": "https://poetsandquants.com/2026/03/03/duke-fuqua-names-mary-frances-luce-as-dean/",
+      "source_type": "poets_and_quants_article",
+      "author": "Poets & Quants editorial",
+      "date": "2026-03-03",
+      "sentiment": "positive",
+      "themes": ["research reputation", "FT research rank", "faculty publishing"]
+    },
+    {
+      "id": "obs-002",
+      "quote": "Duke Fuqua's MBA program moved up to 10th in P&Q's annual ranking of American MBA programs, not counting finishing 11th in the 2025 Financial Times Global MBA Ranking.",
+      "source_url": "https://poetsandquants.com/2024/12/03/poetsquants-2024-mba-ranking/",
+      "source_type": "poets_and_quants_article",
+      "author": "Poets & Quants editorial",
+      "date": "2024-12-03",
+      "sentiment": "positive",
+      "themes": ["overall ranking momentum", "research reputation"]
+    },
+    {
+      "id": "obs-003",
+      "quote": "In 2023, Duke Fuqua made a remarkable jump, securing the 11th position in rankings, signifying a substantial improvement in the school's overall performance and reputation.",
+      "source_url": "https://www.goalisb.com/post/duke-fuqua-mba",
+      "source_type": "admissions_consultancy_summary",
+      "author": "GOALisB editorial",
+      "date": "2024-08",
+      "sentiment": "positive",
+      "themes": ["FT ranking jump", "research reputation"]
+    },
+    {
+      "id": "obs-004",
+      "quote": "Fuqua thrives on all measurable dimensions as a business school - among the most selective in admissions, most desirable for recruiters, with the world's most productive research faculty.",
+      "source_url": "https://dukemag.duke.edu/stories/bill-boulding",
+      "source_type": "duke_magazine_op_ed",
+      "author": "Bill Boulding (outgoing dean)",
+      "date": "2024-03",
+      "sentiment": "positive",
+      "themes": ["research productivity", "self-assessment", "dean messaging"]
+    },
+    {
+      "id": "obs-005",
+      "quote": "Wharton ranked first in faculty research, measured by recent faculty publications in leading academic and practitioner journals, followed by the University of Chicago: Booth, Harvard Business School and Columbia Business School.",
+      "source_url": "https://poetsandquants.com/2024/02/11/financial-times-2023-mba-ranking-wharton-returns-to-the-top-harvard-stanford-plunge-to-new-lows/",
+      "source_type": "poets_and_quants_article",
+      "author": "John A. Byrne",
+      "date": "2024-02-11",
+      "sentiment": "neutral",
+      "themes": ["peer research rank", "Wharton dominance", "FT methodology"]
+    },
+    {
+      "id": "obs-006",
+      "quote": "Academic research at Wharton and MIT assumes so much importance that these schools are more tolerant of inconsistent teaching quality across their MBA courses.",
+      "source_url": "https://poetsandquants.com/2024/12/03/poetsquants-2024-mba-ranking/",
+      "source_type": "poets_and_quants_article",
+      "author": "Poets & Quants editorial",
+      "date": "2024-12-03",
+      "sentiment": "negative",
+      "themes": ["research vs teaching trade-off", "peer critique"]
+    },
+    {
+      "id": "obs-007",
+      "quote": "Wharton bests HBS on research, ranking first vs. fifth.",
+      "source_url": "https://poetsandquants.com/2025/02/16/2025-financial-times-mba-ranking/2/",
+      "source_type": "poets_and_quants_article",
+      "author": "Poets & Quants editorial",
+      "date": "2025-02-16",
+      "sentiment": "neutral",
+      "themes": ["peer research rank", "Wharton dominance"]
+    },
+    {
+      "id": "obs-008",
+      "quote": "In Business Research - worth a 10% weight - American programs represent 19 of the 25 schools in the field.",
+      "source_url": "https://poetsandquants.com/2025/02/19/financial-times-2025-mba-ranking-surprises/3/",
+      "source_type": "poets_and_quants_article",
+      "author": "Poets & Quants editorial",
+      "date": "2025-02-19",
+      "sentiment": "neutral",
+      "themes": ["U.S. research dominance", "FT methodology"]
+    },
+    {
+      "id": "obs-009",
+      "quote": "Duke Fuqua is cited among seven 'name' American MBA programs among the 15-highest satisfaction rates.",
+      "source_url": "https://poetsandquants.com/2025/02/19/financial-times-2025-mba-ranking-surprises/3/",
+      "source_type": "poets_and_quants_article",
+      "author": "Poets & Quants editorial",
+      "date": "2025-02-19",
+      "sentiment": "positive",
+      "themes": ["alumni satisfaction", "brand strength"]
+    },
+    {
+      "id": "obs-010",
+      "quote": "The quality of the instructors who teach the courses is astonishing.",
+      "source_url": "https://www.mim-essay.com/is-duke-fuqua-mba-worth-it",
+      "source_type": "admissions_consultancy_review_aggregation",
+      "author": "Aggregated student voice (attributed to Fuqua students by consultancy)",
+      "date": "2024",
+      "sentiment": "positive",
+      "themes": ["faculty quality", "teaching"]
+    },
+    {
+      "id": "obs-011",
+      "quote": "The faculty at Fuqua are the perfect mix of theoretical and practical knowledge.",
+      "source_url": "https://www.mim-essay.com/is-duke-fuqua-mba-worth-it",
+      "source_type": "admissions_consultancy_review_aggregation",
+      "author": "Aggregated student voice",
+      "date": "2024",
+      "sentiment": "positive",
+      "themes": ["faculty quality", "applied research"]
+    },
+    {
+      "id": "obs-012",
+      "quote": "Fuqua has many departments that are fantastic (versus just one rock star department).",
+      "source_url": "https://gmatclub.com/reviews/comments/duke-fuqua-mba-program-345352500",
+      "source_type": "gmat_club_review",
+      "author": "samarthkapila (Class of 2018)",
+      "date": "2016-11-30",
+      "sentiment": "positive",
+      "themes": ["departmental breadth", "no single rock-star department"]
+    },
+    {
+      "id": "obs-013",
+      "quote": "Curriculum, Classes, Professors listed as a primary strength.",
+      "source_url": "https://gmatclub.com/reviews/comments/duke-fuqua-mba-program-345353829",
+      "source_type": "gmat_club_review",
+      "author": "MrNorrell (Class of 2015)",
+      "date": "2017-05-26",
+      "sentiment": "positive",
+      "themes": ["curriculum quality", "faculty quality"]
+    },
+    {
+      "id": "obs-014",
+      "quote": "Curriculum, Classes, Professors identified as aspects needing enhancement.",
+      "source_url": "https://gmatclub.com/reviews/comments/duke-fuqua-mba-program-345352500",
+      "source_type": "gmat_club_review",
+      "author": "samarthkapila (Class of 2018)",
+      "date": "2016-11-30",
+      "sentiment": "negative",
+      "themes": ["curriculum critique", "faculty variance"]
+    },
+    {
+      "id": "obs-015",
+      "quote": "Darden is more structured with challenging workload expectations and heavy emphasis on the case method, while Fuqua's professors use lectures, case studies, strategic games, simulations, and visiting executives.",
+      "source_url": "https://www.stacyblackman.com/blog/face-off-duke-darden-mba-programs/",
+      "source_type": "admissions_consultancy_comparison",
+      "author": "Stacy Blackman Consulting",
+      "date": "2024",
+      "sentiment": "neutral",
+      "themes": ["peer comparison", "pedagogy", "Darden rivalry"]
+    },
+    {
+      "id": "obs-016",
+      "quote": "Darden excels if academics and recruiting infrastructure are priorities, while Fuqua offers more culture and international exposure.",
+      "source_url": "https://www.stacyblackman.com/blog/face-off-duke-darden-mba-programs/",
+      "source_type": "admissions_consultancy_comparison",
+      "author": "Stacy Blackman Consulting",
+      "date": "2024",
+      "sentiment": "mixed",
+      "themes": ["peer comparison", "Darden rivalry", "academic perception gap"]
+    },
+    {
+      "id": "obs-017",
+      "quote": "For finance the tier list goes from (best to worst) Stern > Fuqua > Darden > LBS.",
+      "source_url": "https://www.wallstreetoasis.com/forum/investment-banking/fuqua-v-darden-v-stern-v-lbs",
+      "source_type": "forum_discussion",
+      "author": "Wall Street Oasis user (anonymous)",
+      "date": "2024",
+      "sentiment": "mixed",
+      "themes": ["finance strength", "peer comparison", "Stern rivalry"]
+    },
+    {
+      "id": "obs-018",
+      "quote": "In U.S. News' 2024 survey of business school deans and MBA directors, Fuqua posted some of the industry's highest scores for its Management, Marketing, Business Analytics, and Nonprofit curriculum.",
+      "source_url": "https://poetsandquants.com/school-profile/duke-universitys-fuqua-school-business/",
+      "source_type": "poets_and_quants_school_profile",
+      "author": "Poets & Quants editorial",
+      "date": "2024",
+      "sentiment": "positive",
+      "themes": ["peer dean ratings", "AI/analytics strength", "marketing strength"]
+    },
+    {
+      "id": "obs-019",
+      "quote": "Dr. Ronnie Chatterji named OpenAI's first Chief Economist... he will lead research into how AI will influence economic growth and job creation.",
+      "source_url": "https://openai.com/global-affairs/openai-chief-economist-announcement/",
+      "source_type": "openai_press_release",
+      "author": "OpenAI",
+      "date": "2024-10-28",
+      "sentiment": "positive",
+      "themes": ["faculty prestige", "AI/analytics strength", "external validation"]
+    },
+    {
+      "id": "obs-020",
+      "quote": "Inaugural OpenAI chief economist, Duke professor Ronnie Chatterji reflects on impact of AI, leading CHIPS Act.",
+      "source_url": "https://www.dukechronicle.com/article/2024/11/duke-university-ronnie-chatterji-open-ai-inaugural-chief-economist-white-house-chips-act-emerging-technologies-fuqua-school-of-business-interdisciplinary-priorities",
+      "source_type": "duke_chronicle_article",
+      "author": "Duke Chronicle",
+      "date": "2024-11",
+      "sentiment": "positive",
+      "themes": ["faculty prestige", "AI/analytics strength", "public policy influence"]
+    },
+    {
+      "id": "obs-021",
+      "quote": "Harvey predicted being on the edge of a slowdown that could lead to a recession in the fourth quarter of 2024, the first quarter of 2025.",
+      "source_url": "https://blockworks.com/podcast/forwardguidance/b00170bc-b64d-11ee-afe5-37f5e9ed4ae9",
+      "source_type": "podcast_media",
+      "author": "Campbell Harvey (@camharvey)",
+      "date": "2024",
+      "sentiment": "positive",
+      "themes": ["finance strength", "faculty prestige", "media visibility"]
+    },
+    {
+      "id": "obs-022",
+      "quote": "Harvey's research encompasses asset pricing, emerging markets finance, risk management, behavioral finance, and decentralized finance, with over 170 scholarly articles published in top journals.",
+      "source_url": "https://www.fuqua.duke.edu/faculty/campbell-harvey",
+      "source_type": "fuqua_faculty_page",
+      "author": "Fuqua School of Business",
+      "date": "2025",
+      "sentiment": "positive",
+      "themes": ["finance strength", "research productivity", "decentralized finance"]
+    },
+    {
+      "id": "obs-023",
+      "quote": "The Chief Financial Officer survey has been jointly administered by the Fuqua School of Business and the Federal Reserve Banks of Richmond and Atlanta every quarter to understand how leading financial decision-makers see the economy evolving.",
+      "source_url": "https://dukechronicle.com/article/duke-university-annual-cfo-chief-financial-officer-survey-third-quarter-findings-united-states-economy-fuqua-20251022",
+      "source_type": "duke_chronicle_article",
+      "author": "Duke Chronicle",
+      "date": "2025-10-22",
+      "sentiment": "positive",
+      "themes": ["applied research", "finance strength", "external research partnerships"]
+    },
+    {
+      "id": "obs-024",
+      "quote": "Mary Fran is a trusted leader with deep institutional knowledge who has led Fuqua through significant challenges as interim dean and won the respect of faculty, staff, and students for her integrity, transparency, and effectiveness.",
+      "source_url": "https://poetsandquants.com/2026/03/03/duke-fuqua-names-mary-frances-luce-as-dean/",
+      "source_type": "poets_and_quants_article",
+      "author": "Alec D. Gallimore (Duke Provost)",
+      "date": "2026-03-03",
+      "sentiment": "positive",
+      "themes": ["leadership transition", "institutional stability"]
+    },
+    {
+      "id": "obs-025",
+      "quote": "Under Luce's interim leadership, Fuqua recorded its second-best fundraising year in history in 2025, with record Annual Fund gifts. Executive Education revenue nearly tripled while expanding faculty participation.",
+      "source_url": "https://poetsandquants.com/2026/03/03/duke-fuqua-names-mary-frances-luce-as-dean/",
+      "source_type": "poets_and_quants_article",
+      "author": "Poets & Quants editorial",
+      "date": "2026-03-03",
+      "sentiment": "positive",
+      "themes": ["executive education growth", "fundraising", "faculty engagement"]
+    },
+    {
+      "id": "obs-026",
+      "quote": "Duke Fuqua and Yale SOM tied for the 12th spot, moving up two and three spots respectively. For Fuqua, 12th is the highest ranking it has held over the past six years.",
+      "source_url": "https://www.clearadmit.com/2024/09/bloomberg-businessweek-b-school-rankings-2024-2025-key-takeaways/",
+      "source_type": "clear_admit_article",
+      "author": "Clear Admit editorial",
+      "date": "2024-09",
+      "sentiment": "positive",
+      "themes": ["Bloomberg ranking momentum", "peer comparison"]
+    },
+    {
+      "id": "obs-027",
+      "quote": "Duke Fuqua slipped slightly, from #12 to #13 in the 2025-2026 Bloomberg rankings.",
+      "source_url": "https://www.clearadmit.com/2025/09/bloomberg-b-school-rankings-2025-2026-key-takeaways/",
+      "source_type": "clear_admit_article",
+      "author": "Clear Admit editorial",
+      "date": "2025-09",
+      "sentiment": "negative",
+      "themes": ["Bloomberg ranking slip", "competitive pressure"]
+    },
+    {
+      "id": "obs-028",
+      "quote": "Fuqua's emphasis on teamwork and leadership development sets it apart in preparing students to make impactful decisions.",
+      "source_url": "https://www.clearadmit.com/2024/09/bloomberg-businessweek-b-school-rankings-2024-2025-key-takeaways/",
+      "source_type": "clear_admit_article_quote",
+      "author": "Eliot Digby-Jones (Fuqua Daytime MBA student)",
+      "date": "2024-09",
+      "sentiment": "positive",
+      "themes": ["culture", "leadership focus", "Team Fuqua"]
+    },
+    {
+      "id": "obs-029",
+      "quote": "A commitment to all forms of diversity is in our DNA at Fuqua, so a partnership with The Consortium aligns with our values.",
+      "source_url": "https://www.clearadmit.com/2024/06/the-consortium-expands-to-25-member-schools/",
+      "source_type": "clear_admit_article",
+      "author": "Bill Boulding (Dean emeritus)",
+      "date": "2024-06",
+      "sentiment": "positive",
+      "themes": ["diversity", "Consortium membership", "culture signaling"]
+    },
+    {
+      "id": "obs-030",
+      "quote": "In September, Fuqua completed the process of making its curriculum entirely STEM designated.",
+      "source_url": "https://poetsandquants.com/2022/09/11/duke-fuquas-mba-is-now-entirely-stem/",
+      "source_type": "poets_and_quants_article",
+      "author": "Poets & Quants editorial",
+      "date": "2022-09-11",
+      "sentiment": "positive",
+      "themes": ["STEM designation", "analytics positioning", "quant credibility"]
+    },
+    {
+      "id": "obs-031",
+      "quote": "International faculty percentage increased from 40% in 2022 to 43% in 2023, reflecting greater international involvement in teaching. However, female faculty percentage decreased slightly to 22%.",
+      "source_url": "https://poetsandquants.com/2025/03/12/meet-duke-fuquas-mba-class-of-2026/2/",
+      "source_type": "poets_and_quants_article",
+      "author": "Poets & Quants editorial",
+      "date": "2025-03-12",
+      "sentiment": "mixed",
+      "themes": ["faculty diversity", "faculty composition"]
+    },
+    {
+      "id": "obs-032",
+      "quote": "Fuqua and Virginia Darden continued to achieve the most difficult outcomes of any business: happy customers.",
+      "source_url": "https://poetsandquants.com/2024/01/15/10-business-schools-to-watch-in-2024/",
+      "source_type": "poets_and_quants_article",
+      "author": "Poets & Quants editorial",
+      "date": "2024-01-15",
+      "sentiment": "positive",
+      "themes": ["alumni satisfaction", "student experience", "Darden rivalry"]
+    },
+    {
+      "id": "obs-033",
+      "quote": "Over the past eight years, Professor Harvey has taught Innovation and Cryptoventures at Duke University. The course focuses on decentralized finance and web3 technology.",
+      "source_url": "https://people.duke.edu/~charvey/research.htm",
+      "source_type": "faculty_research_page",
+      "author": "Campbell Harvey",
+      "date": "2024",
+      "sentiment": "positive",
+      "themes": ["finance strength", "decentralized finance", "innovative curriculum"]
+    },
+    {
+      "id": "obs-034",
+      "quote": "Sustainability became the cornerstone of INSEAD's programming; Booth announced two new degrees in 2024 (10-month master in management program).",
+      "source_url": "https://poetsandquants.com/2024/01/15/10-business-schools-to-watch-in-2024/",
+      "source_type": "poets_and_quants_article",
+      "author": "Poets & Quants editorial",
+      "date": "2024-01-15",
+      "sentiment": "neutral",
+      "themes": ["peer innovation", "Booth expansion", "competitive pressure"]
+    },
+    {
+      "id": "obs-035",
+      "quote": "Luce has been an associate vice president in Duke's Office for Research & Innovation, where she has focused on support for social and behavioral sciences, humanities and the arts.",
+      "source_url": "https://today.duke.edu/2024/06/mary-frances-luce-appointed-interim-dean-fuqua-school-business",
+      "source_type": "duke_today_article",
+      "author": "Duke Today editorial",
+      "date": "2024-06",
+      "sentiment": "positive",
+      "themes": ["research leadership credentials", "dean's research background"]
+    },
+    {
+      "id": "obs-036",
+      "quote": "An Anatomy of Crypto-Enabled Cybercrimes... published in Management Science, 2025.",
+      "source_url": "https://scholars.duke.edu/person/cam.harvey",
+      "source_type": "duke_scholars_page",
+      "author": "Campbell Harvey et al.",
+      "date": "2025",
+      "sentiment": "positive",
+      "themes": ["top-tier publication", "finance strength", "decentralized finance"]
+    },
+    {
+      "id": "obs-037",
+      "quote": "Chatterji has published over 30 peer-reviewed articles in the top journals in strategic management, economics, finance and organizational studies and two books.",
+      "source_url": "https://www.fuqua.duke.edu/faculty/aaron-chatterji",
+      "source_type": "fuqua_faculty_page",
+      "author": "Fuqua School of Business",
+      "date": "2024",
+      "sentiment": "positive",
+      "themes": ["research productivity", "strategy strength", "faculty prestige"]
+    },
+    {
+      "id": "obs-038",
+      "quote": "Reviews,Rankings,Rep: Poetsandquants top 10 ranking, legit or fraud?",
+      "source_url": "https://gmatclub.com/forum/reviews-rankings-rep-poetsandquants-top-10-ranking-legit-or-fraud-258897.html",
+      "source_type": "gmat_club_thread_title",
+      "author": "GMAT Club user (anonymous)",
+      "date": "2024",
+      "sentiment": "negative",
+      "themes": ["ranking skepticism", "P&Q methodology critique"]
+    },
+    {
+      "id": "obs-039",
+      "quote": "Richard Staelin, professor of marketing at Fuqua, published research on modeling misinformation spread for policy evaluation in Marketing Letters 2024.",
+      "source_url": "https://www.aacsb.edu/insights/articles/2024/06/research-roundup-june-2024",
+      "source_type": "aacsb_research_roundup",
+      "author": "AACSB",
+      "date": "2024-06",
+      "sentiment": "positive",
+      "themes": ["marketing research", "applied research", "faculty visibility"]
+    },
+    {
+      "id": "obs-040",
+      "quote": "Fuqua is a student run school with absolutely [positive experience]... strong culture, leadership exposure.",
+      "source_url": "https://gmatclub.com/reviews/comments/duke-fuqua-mba-program-345352500",
+      "source_type": "gmat_club_review",
+      "author": "Anonymous GMAT Club reviewer",
+      "date": "2016-2024 aggregated",
+      "sentiment": "positive",
+      "themes": ["student-run culture", "Team Fuqua", "leadership"]
+    },
+    {
+      "id": "obs-041",
+      "quote": "Torn between Darden, Ross and Fuqua. Everyone I've met is top-notch, constantly all ranked together and I don't think one school is [clearly better on research].",
+      "source_url": "https://www.fishbowlapp.com/post/torn-between-darden-ross-and-fuqua-everyone-ive-met-is-top-notch-constantly-all-ranked-together-and-i-dont-think-one-school-is",
+      "source_type": "fishbowl_forum",
+      "author": "Fishbowl anonymous user",
+      "date": "2024",
+      "sentiment": "neutral",
+      "themes": ["peer parity perception", "Darden rivalry", "Ross rivalry"]
+    },
+    {
+      "id": "obs-042",
+      "quote": "MBA students and recent graduates consistently rank the school highly in classroom experience and faculty quality through Princeton Review's annual survey.",
+      "source_url": "https://poetsandquants.com/2025/03/12/meet-duke-fuquas-mba-class-of-2026/2/",
+      "source_type": "poets_and_quants_article",
+      "author": "Poets & Quants editorial",
+      "date": "2025-03-12",
+      "sentiment": "positive",
+      "themes": ["faculty quality", "Princeton Review", "classroom experience"]
+    },
+    {
+      "id": "obs-043",
+      "quote": "Manuel Adelino teaches the Entrepreneurial Finance course at Fuqua, with a teaching style described as authentic, approachable, and interesting.",
+      "source_url": "https://poetsandquants.com/2024/09/28/favorite-mba-professors/2/",
+      "source_type": "poets_and_quants_article",
+      "author": "Poets & Quants / Class of 2024 students",
+      "date": "2024-09-28",
+      "sentiment": "positive",
+      "themes": ["favorite professor", "finance teaching", "entrepreneurial finance"]
+    },
+    {
+      "id": "obs-044",
+      "quote": "Luce helped the school navigate through the university-wide strategic realignment and cost-reduction process while preserving core operations.",
+      "source_url": "https://provost.duke.edu/news/mary-frances-luce-appointed-dean-fuqua-school-business/",
+      "source_type": "duke_provost_release",
+      "author": "Duke Provost Office",
+      "date": "2026-03",
+      "sentiment": "mixed",
+      "themes": ["budget pressure", "institutional headwinds", "interim leadership"]
+    },
+    {
+      "id": "obs-045",
+      "quote": "Overall employment growing more challenging in 2025, consulting and finance pulling back again, and median pay falling sharply from its 2024 peak.",
+      "source_url": "https://poetsandquants.com/2025/12/18/mba-jobs-2025-as-a-tough-market-persists-tech-finds-its-footing-at-duke-fuqua/",
+      "source_type": "poets_and_quants_article",
+      "author": "Poets & Quants editorial",
+      "date": "2025-12-18",
+      "sentiment": "negative",
+      "themes": ["employment headwinds", "market concerns", "reputation risk"]
+    }
+  ],
+  "themes_summary": {
+    "method": "Each observation was tagged with one or more themes; counts below reflect theme frequency across the 45 observations.",
+    "counts": {
+      "research reputation": 6,
+      "research productivity": 4,
+      "FT research rank / ranking momentum": 7,
+      "faculty quality": 6,
+      "faculty prestige (star faculty)": 5,
+      "finance strength": 6,
+      "AI/analytics strength": 4,
+      "decentralized finance / crypto research": 3,
+      "marketing strength": 2,
+      "strategy strength": 1,
+      "peer comparison (Darden/Ross/Stern)": 6,
+      "Wharton/Booth/HBS research dominance": 3,
+      "culture / Team Fuqua": 4,
+      "leadership transition (Boulding to Luce)": 4,
+      "alumni satisfaction / happy customers": 3,
+      "STEM designation / quant credibility": 1,
+      "ranking skepticism / methodology critique": 2,
+      "diversity (gender, international, Consortium)": 3,
+      "employment / market concerns": 2,
+      "executive education growth": 1,
+      "budget pressure / institutional headwinds": 1,
+      "applied research (CFO Survey, AACSB)": 2,
+      "research vs teaching trade-off (peer critique)": 1
+    },
+    "sentiment_distribution": {
+      "positive": 28,
+      "neutral": 6,
+      "mixed": 5,
+      "negative": 6
+    },
+    "top_5_most_repeated_themes": [
+      "FT research rank / ranking momentum (Fuqua's climb to top-10 FT research is the single most-repeated positive narrative)",
+      "Faculty quality / faculty prestige (Princeton Review + star-faculty validation: Harvey, Chatterji, Staelin, Adelino, Luce)",
+      "Finance strength (Campbell Harvey's yield-curve media visibility, CFO Survey with Fed Reserve banks, DeFi research)",
+      "Peer comparison anxiety vs Darden / Ross / Stern / Booth (Fuqua perceived as parity peer, not clear leader)",
+      "AI/analytics strength anchored by Ronnie Chatterji's OpenAI Chief Economist appointment (Oct 2024)"
+    ],
+    "notable_controversies_and_high_points_2023_2025": {
+      "high_points": [
+        "FT Research rank jump from 23rd (2022) to top-10 (2023-2025) - widely cited as Fuqua's most concrete research-reputation win.",
+        "Ronnie Chatterji named OpenAI's first Chief Economist (Oct 2024) - external validation of Fuqua strategy/AI research.",
+        "Campbell Harvey's continued media dominance on yield-curve recession calls (2024-2025) and DeFi publications in Management Science.",
+        "Second-best fundraising year in school history (2025) under Luce; executive ed revenue ~3x.",
+        "Bloomberg BW 2024-2025 climb to #12 (highest in six years)."
+      ],
+      "controversies_and_concerns": [
+        "Dean transition drag: Boulding announced departure 2023-2024, two-year interim period under Luce created uncertainty narrative in P&Q coverage.",
+        "Bloomberg BW 2025-2026 slip from #12 to #13 - small, but narrative reversal.",
+        "P&Q 2024 editorial note that Wharton/MIT tolerate inconsistent teaching for research - an implicit critique Fuqua is explicitly positioned against, but which risks framing Fuqua as more teaching-focused than research-leading.",
+        "Persistent peer-parity perception in Darden/Ross/Stern comparison threads - commenters do not view Fuqua as a clearly superior research school.",
+        "Duke university-wide budget realignment / cost-reduction process (2024-2025) flagged in provost release - potential research-capacity headwind.",
+        "Slight drop in female faculty share to 22% (2023) vs 25% (2022) - noted in Class-of-2026 coverage.",
+        "MBA jobs 2025 report - softer placements and declining median pay could pressure brand and by extension research-funding perception."
+      ]
+    }
+  }
+}

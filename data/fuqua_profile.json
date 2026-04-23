@@ -1,0 +1,287 @@
+{
+  "generated_at": "2026-04-23",
+  "school": "Duke University, Fuqua School of Business",
+  "location": "Durham, NC",
+  "dean": {
+    "current_dean": "Mary Frances Luce",
+    "appointment_formalized": "2026-03 (formal appointment); served as interim dean from 2024-08",
+    "predecessor": "William (Bill) Boulding (2011-2024)",
+    "notes": "First Fuqua alumna and first woman to lead the school. Previously Senior Associate Dean of the Faculty and AVP in Duke Office of Research & Innovation."
+  },
+
+  "faculty_composition": {
+    "as_of": "2024-25 / 2025-26 bulletin + Duke advancement pages",
+    "total_faculty_reported": 105,
+    "notes_on_total": "Duke advancement materials cite ~105 faculty, 'most of whom are tenured or tenure-track'. Fuqua faculty directory lists ~280+ names once affiliated, visiting, emeriti, adjunct and professors of the practice are included; core regular-rank faculty cluster around 100-110.",
+    "academic_areas": [
+      "Accounting",
+      "Decision Sciences",
+      "Economics",
+      "Finance",
+      "Management and Organizations",
+      "Marketing",
+      "Operations Management",
+      "Strategy"
+    ],
+    "area_breakdown_estimates": {
+      "methodology": "Estimates derived from Fuqua area pages, RePEc/EDIRC listings and academicjobsonline.org 2025 tenure-track searches (assistant-professor openings advertised in Accounting, Decision Sciences, Finance, Management & Organizations, Marketing, Operations).",
+      "Accounting": {"regular_rank_est": 10, "notable": ["Katherine Schipper", "Xu Jiang", "Mohan Venkatachalam", "Bill Mayew"]},
+      "Decision_Sciences": {"regular_rank_est": 9, "notable": ["Peng Sun", "Jeannette Song", "David Brown", "Fernanda Bravo"]},
+      "Economics": {"regular_rank_est": 9, "notable": ["Atila Abdulkadiroglu (joint)", "Rachel Kranton (joint Arts & Sciences)", "Connel Fullenkamp"]},
+      "Finance": {"regular_rank_est": 18, "notable": ["Campbell Harvey", "John Graham", "Ravi Bansal", "Manju Puri", "Manuel Adelino", "David Robinson", "Simon Gervais", "Adriano Rampini", "Alon Brav", "Cam Peng"]},
+      "Management_and_Organizations": {"regular_rank_est": 15, "notable": ["Sim Sitkin", "Richard Larrick", "Jack Soll", "Ashleigh Shelby Rosette", "Aaron Kay", "Rick Hoyle (joint)"]},
+      "Marketing": {"regular_rank_est": 18, "notable": ["Dan Ariely", "Christine Moorman", "Mary Frances Luce", "Gavan Fitzsimons", "James Bettman", "Wagner Kamakura", "Carl Mela", "Jonah Berger (visiting)"]},
+      "Operations_Management": {"regular_rank_est": 10, "notable": ["Robert Swinney", "Saed Alizamir", "Francis de Vericourt (affiliated)", "Kevin Shang"]},
+      "Strategy": {"regular_rank_est": 12, "notable": ["Wesley Cohen", "Aaron (Ronnie) Chatterji", "Sharique Hasan", "Ashish Arora", "Dan Vermeer (practice)", "Jon Fjeld (practice)"]}
+    },
+    "rank_composition_estimate": {
+      "full_professors": "~55-60",
+      "associate_professors": "~15-20",
+      "assistant_professors": "~15-20",
+      "professors_of_the_practice_and_teaching": "~25-30",
+      "emeriti_and_visiting": "~40+",
+      "caveat": "Fuqua does not publish a consolidated rank-by-area table publicly. Numbers are reconstructed from 2024-25 and 2025-26 bulletins and area pages."
+    },
+    "recent_tenure_track_hires_2025": [
+      {"name": "Francesco Beraldi", "area": "Business Administration / Economics-Finance", "start": "2025-07"},
+      {"name": "Jason Gaitonde", "area": "Business Administration / Decision Sciences", "start": "2025-07"},
+      {"name": "Zhiying Ren", "area": "Business Administration / Marketing or M&O", "start": "2025-07"},
+      {"name": "Mengjie Xu", "area": "Finance (from Frankfurt School of Finance)", "start": "2024 or 2025"},
+      {"name": "Angela Passarelli", "area": "Management & Organizations", "start": "2024 or 2025"}
+    ]
+  },
+
+  "research_centers": [
+    {
+      "acronym": "CASE",
+      "full_name": "Center for the Advancement of Social Entrepreneurship",
+      "mission": "Prepares leaders and organizations to drive positive social impact from social ventures, investment firms, corporations, nonprofits and governments. Three pillars: social entrepreneurship, impact investing, corporate social innovation.",
+      "recent_outputs": [
+        "CASE Annual Report 2023-2024 (published 2024)",
+        "CASE Annual Report 2024-2025 (published July 2025)",
+        "F.M. Kirby Prize for Scaling Impact ($150K annually)",
+        "12-month Impact Management Training cohort with Impact Frontiers"
+      ],
+      "url": "https://case.fuqua.duke.edu/"
+    },
+    {
+      "acronym": "COLE",
+      "full_name": "Fuqua/Coach K Center on Leadership & Ethics",
+      "faculty_director": "Sim B. Sitkin",
+      "executive_director": "Sanyin Siang",
+      "mission": "Empower leaders of consequence to change the world through knowledge and connections.",
+      "recent_outputs": [
+        "Annual NDLR (New Directions in Leadership Research) Conference",
+        "Duke Life of Significance Podcast Series",
+        "COLE LifeChats Collection (women leaders)",
+        "LAUNCHcast podcast"
+      ],
+      "url": "https://centers.fuqua.duke.edu/cole/"
+    },
+    {
+      "acronym": "EDGE",
+      "full_name": "Center for Energy, Development, and the Global Environment",
+      "faculty_director": "Richard Larrick",
+      "managing_director": "Katie Kross",
+      "mission": "Hub for education, thought leadership and industry engagement on interrelated global challenges of energy, development and environment.",
+      "recent_outputs": [
+        "ClimateCAP Summit (founded Duke 2018; 2023, 2024, 2025 editions)",
+        "Annual Duke University Energy Conference",
+        "Joint report with COLE on future of leadership in electric utility industry (2024)"
+      ],
+      "url": "https://centers.fuqua.duke.edu/edge/"
+    },
+    {
+      "acronym": "HSM",
+      "full_name": "Center for Health Sector Management",
+      "mission": "Prepare impactful leaders in healthcare with practical skills, cutting-edge research and pioneering strategies to improve effectiveness, quality and accessibility of health services.",
+      "recent_outputs": [
+        "FDA inspection-rate research (Dec 2023 Fuqua Insights)",
+        "Health sector case studies incorporated into MBA electives",
+        "Distinguished Speaker Series 2023-2025"
+      ],
+      "url": "https://hsm.fuqua.duke.edu/"
+    },
+    {
+      "acronym": "CEI / Duke I&E",
+      "full_name": "Center for Entrepreneurship and Innovation (Duke Innovation & Entrepreneurship)",
+      "academic_director": "Wesley Cohen",
+      "executive_director": "Jamie N. Jones",
+      "co_executive_director": "Jon Fjeld",
+      "research_director": "David Robinson",
+      "mission": "Home of entrepreneurship and innovation scholarship at Fuqua; applied research on venture capital, entrepreneurial finance and innovation commercialization.",
+      "recent_outputs": [
+        "Scientifiq.ai platform (Hasan/Cohen/Masclans, 2024) for predicting commercial potential of scientific papers",
+        "Masclans, Hasan, Cohen, 'Measuring the Commercial Potential of Science,' Strategic Management Journal 2025",
+        "EnergyTech UP $22K student win (2024, faculty research by David Brown)"
+      ],
+      "url": "https://centers.fuqua.duke.edu/cei/"
+    },
+    {
+      "acronym": "Fuqua Impact Scholars",
+      "mission": "Cross-center fellowship pooling CASE, COLE, CEI, EDGE, HSM around purpose-driven research and leadership.",
+      "url": "https://www.fuqua.duke.edu/fuqua-impact-scholars"
+    }
+  ],
+
+  "signature_flagship_research_programs": [
+    {
+      "name": "Duke CFO Survey (Duke CFO Global Business Outlook)",
+      "lead": "John R. Graham (founder), partnership with Federal Reserve Banks of Richmond & Atlanta since 2020",
+      "cadence": "Quarterly since 1996",
+      "recent": [
+        "Q3 2024: CFOs less concerned about inflation, optimistic about economy",
+        "Q4 2024 (Dec): post-election optimism jump, tariffs/inflation concerns",
+        "Q1 2025: optimism rises",
+        "Q3 2025: 70.5% optimistic about own company, 62.9% about US economy"
+      ]
+    },
+    {
+      "name": "The CMO Survey",
+      "lead": "Christine Moorman",
+      "cadence": "Semi-annual",
+      "recent": [
+        "Spring 2024, Fall 2024, Spring 2025, Fall 2025 editions",
+        "Fall 2024/Spring 2025: projected 157% growth in AI for marketing; generative AI adoption up 116% YoY",
+        "Marketing headcount +5.4% in 2025"
+      ]
+    }
+  ],
+
+  "flagship_publications_by_year": {
+    "2023": [
+      {"authors": "Adelino, Ferreira, Giannetti, Pires", "title": "Trade credit and the transmission of unconventional monetary policy", "venue": "Review of Financial Studies 36(2) 775-813", "citations_as_of_2026": 118},
+      {"authors": "Adelino, Cheong, Choi, Oh", "title": "Mutual fund flows and the supply of capital in municipal financing", "venue": "NBER Working Paper", "citations_as_of_2026": 45},
+      {"authors": "Fuqua HSM faculty", "title": "FDA inspection-rate policy paper", "venue": "Fuqua Insights Dec 2023", "citations_as_of_2026": "n/a"}
+    ],
+    "2024": [
+      {"authors": "Grennan, coauthors", "title": "Common Venture Capital Investors and Startup Growth", "venue": "Review of Financial Studies 2024", "citations_as_of_2026": "n/a"},
+      {"authors": "Larrick, Mannes, Soll", "title": "The social psychology of the Wisdom of Crowds (new advances section)", "venue": "Behavioral Decision Analysis", "citations_as_of_2026": 334},
+      {"authors": "Masclans, Hasan, Cohen", "title": "Measuring the Commercial Potential of Science (working paper, SSRN 4771238)", "venue": "SSRN WP, later SMJ 2025", "citations_as_of_2026": ">50"},
+      {"authors": "Moorman et al.", "title": "The CMO Survey Fall 2024", "venue": "Fuqua / Deloitte / AMA", "citations_as_of_2026": "industry citation"}
+    ],
+    "2025": [
+      {"authors": "Adelino, Schoar, Severino", "title": "Credit supply and house prices: Evidence from mortgage market segmentation", "venue": "Journal of Financial Economics 163", "citations_as_of_2026": 366},
+      {"authors": "Masclans, Hasan, Cohen", "title": "Measuring the commercial potential of science", "venue": "Strategic Management Journal (published 2025)", "citations_as_of_2026": ">80"},
+      {"authors": "Chatterji, Cunningham, Deming, Hitzig, Ong, Shan, et al.", "title": "How People Use ChatGPT", "venue": "NBER Working Paper (2025)", "citations_as_of_2026": 288},
+      {"authors": "Graham et al.", "title": "Duke CFO Survey Q1-Q3 2025 reports", "venue": "Fuqua / Richmond Fed / Atlanta Fed", "citations_as_of_2026": "policy citation"}
+    ]
+  },
+
+  "faculty_scholar_metrics": {
+    "source": "Google Scholar profiles as retrieved 2026-04-23",
+    "profiles": [
+      {"name": "Campbell R. Harvey", "area": "Finance", "total_citations": 106932, "h_index": 107, "i10_index": 230, "citations_since_2021": 29892, "h_index_since_2021": 72},
+      {"name": "Dan Ariely", "area": "Marketing / Behavioral Economics", "total_citations": 77686, "h_index": 108, "i10_index": 250, "citations_since_2021": 24191, "h_index_since_2021": 69, "i10_since_2021": 199},
+      {"name": "John R. Graham", "area": "Finance", "total_citations": 70851, "h_index": 74, "i10_index": 142, "citations_since_2021": 23705, "h_index_since_2021": 54, "i10_since_2021": 98},
+      {"name": "Richard Larrick", "area": "Management & Organizations", "total_citations": 17021, "h_index": 51, "i10_index": 68, "citations_since_2021": 6203, "h_index_since_2021": 41, "i10_since_2021": 65},
+      {"name": "Ravi Bansal", "area": "Finance / Economics", "total_citations": 15256, "h_index": 39, "i10_index": 62, "citations_since_2021": 4752, "h_index_since_2021": 27, "i10_since_2021": 38},
+      {"name": "David T. Robinson", "area": "Finance", "total_citations": 13564, "h_index": 35, "i10_index": 55, "citations_since_2021": 6120, "h_index_since_2021": 29, "i10_since_2021": 45},
+      {"name": "Aaron (Ronnie) Chatterji", "area": "Strategy", "total_citations": 12679, "h_index": 35, "i10_index": 47, "citations_since_2021": 7209, "h_index_since_2021": 31, "i10_since_2021": 40, "notes": "Currently Chief Economist at OpenAI"},
+      {"name": "Manuel Adelino", "area": "Finance", "total_citations": 4024, "h_index": 21, "i10_index": 22, "citations_since_2021": 2208, "h_index_since_2021": 18, "notes": "Senior Associate Dean for Faculty"}
+    ],
+    "aggregate_observations": {
+      "top_citation_concentration": "Heavy concentration in Finance (Harvey, Graham, Bansal, Robinson, Adelino) and Behavioral Marketing (Ariely, Larrick). Strategy/Entrepreneurship depth is narrower but rising via Hasan-Cohen AI/commercialization stream.",
+      "superstar_effect": "Two scholars (Harvey, Ariely) exceed 75K career citations each; third (Graham) above 70K. No other Fuqua faculty visible above 20K on Google Scholar."
+    }
+  },
+
+  "press_coverage": {
+    "fuqua_insights_2023_highlights": [
+      "2024 Economic Outlook: A View from CFOs (Dec 2023)",
+      "Professors Say the FDA Should Resume Rate of Inspections (Dec 2023)",
+      "Why Active Investing Is Good for the Economy (Dec 2023)"
+    ],
+    "fuqua_insights_2024_highlights": [
+      "Artificial Intelligence Needs Human Brainpower (May 2024)",
+      "Research Explores Perceptions of Leaders Promoting Diversity and Inclusion Initiatives (May 2024)",
+      "The CMO Survey: Marketers Spend on New Technologies (Apr 2024)",
+      "Why the United States Needs Government-Supported Innovation (Apr 2024)",
+      "How Blockchain May Boost Freshness for Grocery Retailers (Apr 2024)",
+      "How Bonuses for Senior Managers Led to More Pay Inequality (Sep 2024)",
+      "Did Investing in Employees During COVID Pay Off in Firm Value? (Sep 2024)",
+      "CFOs Remain Optimistic for 2024 (Sep 2024)"
+    ],
+    "fuqua_insights_2025_highlights": [
+      "Why Institutional Trust Breaks Down and How to Rebuild It (Apr 2025)",
+      "The Power and Peril of CEO Promises (Apr 2025)",
+      "CMOs Face Headwinds Even as Marketing Value and AI Impact Grow (Mar 2025)",
+      "CFO Outlook Holds Up Despite Continued Tariff Concerns (Mar 2025)",
+      "When Adding a Middleman Changes Platform Economics (Mar 2025)",
+      "An Aging Company Isn't Inevitable (Mar 2025)"
+    ],
+    "poets_and_quants_2023_2025": [
+      {"date": "2023-09-09", "headline": "Duke Fuqua Reports MBA App Decline, Becoming Third Major U.S. B-School To Do So"},
+      {"date": "2024-07-22", "headline": "An Unlikely Collaboration: How Duke Fuqua MBAs Turned Fresh Research Into Cash (David Brown energy research, $22K DOE win)"},
+      {"date": "2024-12-23", "headline": "Tech's Woes Crystallized In Duke MBA Jobs Report"},
+      {"date": "2025-09-15", "headline": "Fuqua Tops 4,000 MBA Applications For The First Time — But Loses Gender Parity"},
+      {"date": "2025-12-18", "headline": "MBA Jobs 2025: As A Tough Market Persists, Tech Finds Its Footing At Duke Fuqua"},
+      {"date": "2026-01-13", "headline": "How Duke's Fuqua Is Using AI To Transform The Business Classroom"},
+      {"date": "2026-03-03", "headline": "Duke Fuqua Names Mary Frances Luce As Dean"}
+    ],
+    "duke_chronicle_2024_2025": [
+      "Oct 2024: Fuqua researchers find business executives optimistic about economy in 2024 Q3 CFO survey",
+      "Oct 2025: Fuqua survey finds business executives optimistic about economy, watching tariffs, monetary policy"
+    ],
+    "duke_today_2025": [
+      "Sept 2025: Search Committee Named for Next Dean of Fuqua School of Business"
+    ],
+    "ft_rankings_positioning": "FT research rank: 23 (2022) → 10 (2023). FT overall MBA rank: 19 (2022) → 11 (2023). Rising trajectory.",
+    "poets_and_quants_mba_ranking": "#15 in 2025-26 P&Q ranking"
+  },
+
+  "grants": {
+    "known_grants_2023_2025": [
+      {
+        "pi": "Sharique Hasan",
+        "funder": "Alfred P. Sloan Foundation",
+        "title": "Reducing Barriers for High-Impact Experimental Research in Science, Innovation, and Productivity",
+        "amount_usd": 849762,
+        "year": 2024
+      },
+      {
+        "pi": "Fuqua PI (unnamed in public sources)",
+        "funder": "Duke Office for Faculty Advancement Seed Grant",
+        "title": "Fuqua climate/energy/sustainability faculty community-building",
+        "amount_usd": "undisclosed seed (one of 12 projects funded)",
+        "year": 2024
+      },
+      {
+        "pi": "Fuqua School of Business (institutional)",
+        "funder": "Private donor $5M gift",
+        "title": "Professorships and scholarships endowment",
+        "amount_usd": 5000000,
+        "year": "2023 or 2024 (per Giving to Duke)"
+      }
+    ],
+    "gaps_and_caveats": [
+      "No Fuqua-specific NSF or NIH R01 awards are surfaced in public NSF/NIH databases under a 'Fuqua' affiliation tag; most Duke NSF awards are routed through Trinity, Pratt, or medical school PIs.",
+      "Duke-wide FY2024 sponsored research was $1.33B (>$863M federal). Fuqua's share is not separately disclosed but business schools typically represent <1% of Duke research expenditures.",
+      "Campbell Harvey and John Graham receive substantial industry/foundation funding via NBER, Man Group, and Atlanta/Richmond Fed partnerships (CFO Survey)."
+    ]
+  },
+
+  "qualitative_sentiment": {
+    "positive": [
+      "GMAT Club reviews highlight faculty accessibility: 'professors are at the forefront of research and invested in our learning.'",
+      "Poets & Quants coverage frames Fuqua as a rising research school (FT research rank 23 → 10 in a single year).",
+      "Faculty-driven AI curriculum overhaul (Jan 2026 P&Q) positioned as thought leadership.",
+      "Internal Fuqua: 'second-best fundraising year in history' under Luce (FY2025).",
+      "Duke CFO Survey and CMO Survey cited continuously in WSJ, CFO.com, Richmond Fed, FT — two of the most cited practitioner surveys in finance/marketing."
+    ],
+    "critical_or_cautionary": [
+      "GMAT Club review (Fuqua MBA program): 'Fuqua is obsessed with Team Fuqua … at the expense of the intellectual horsepower of their students … I do not feel like the intellectual rigor necessary for a real education is possible at a place like this.' (representative critical voice, not consensus)",
+      "2023 MBA application decline (-7%) drew sustained Poets & Quants coverage framing Fuqua as caught in a broader top-10 M7-adjacent malaise.",
+      "Research depth is concentrated in a handful of superstar scholars (Harvey, Ariely, Graham, Bansal, Larrick); mid-career tenured bench in Strategy, Operations and Accounting is thinner than peer schools (Booth, Wharton, MIT) on Scholar metrics.",
+      "Ronnie Chatterji moved to OpenAI as Chief Economist (2024-2025), siphoning visibility from Fuqua's strategy area.",
+      "No publicly searchable NSF awards to Fuqua-affiliated PIs is a noticeable gap versus peers that increasingly partner with NSF on economics/behavioral work."
+    ],
+    "reddit_and_forum_signal": "r/MBA and GMAT Club threads focus overwhelmingly on admissions, Team Fuqua culture, and employment rather than faculty research. Where research is discussed, Harvey's crypto/valuation work, Ariely's behavioral books and Graham's CFO Survey are the three most recognizable 'brand' outputs for prospective MBAs."
+  },
+
+  "three_headline_takeaways": [
+    "Fuqua's research brand is unusually top-heavy: three scholars (Harvey, Ariely, Graham) collectively account for >250K Google Scholar citations and drive the bulk of Fuqua's external research visibility via the CFO Survey, behavioral-economics bestsellers, and corporate-finance/crypto work. Below the top tier, the distribution thins quickly relative to M7 peers.",
+    "2023-2025 marked a visible upswing in institutional research positioning — FT research rank jumped 23 → 10 in a year, the Hasan-Cohen Scientifiq.ai / 'Measuring Commercial Potential of Science' stream landed in SMJ 2025 with an accompanying Sloan grant ($850K), and Fuqua is actively hiring three new tenure-track assistant professors starting 2025 — but the upswing is partially offset by key departures (Chatterji to OpenAI) and limited federal-grant footprint.",
+    "Centers (CASE, COLE, EDGE, HSM, CEI) remain the school's real research-delivery infrastructure: CASE's impact investing research, EDGE's ClimateCAP Summit, the CFO Survey/CMO Survey, and CEI's AI-commercialization work are what outside stakeholders cite when asked about Fuqua research — a deliberately applied, practitioner-facing strategy that reads as a strength in rankings but as 'lacking intellectual rigor' in some prospective-student forums."
+  ]
+}

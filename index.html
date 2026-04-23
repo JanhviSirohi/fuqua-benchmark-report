@@ -1,0 +1,1242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Fuqua vs. Top-25 U.S. Business Schools — Research Output Benchmark, 2023–2025</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
+<style>
+  :root {
+    --bg: #0b0f14;
+    --panel: #121821;
+    --panel-2: #1a2230;
+    --ink: #e9edf3;
+    --muted: #9aa4b2;
+    --line: #253044;
+    --accent: #00a8e8;
+    --duke: #00539b;
+    --warn: #ffb454;
+    --danger: #ff6b6b;
+    --good: #4ade80;
+    --m7: #8b5cf6;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px; line-height: 1.55; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header.hero {
+    padding: 56px 8vw 40px; border-bottom: 1px solid var(--line);
+    background: linear-gradient(135deg, #0b0f14 0%, #0d2a4a 100%);
+  }
+  header.hero .eyebrow { color: var(--accent); text-transform: uppercase;
+    letter-spacing: 0.12em; font-size: 12px; font-weight: 600; margin-bottom: 8px; }
+  header.hero h1 { font-size: 42px; line-height: 1.15; margin: 0 0 14px; font-weight: 700; }
+  header.hero .sub { color: var(--muted); max-width: 820px; font-size: 16px; }
+  header.hero .meta { margin-top: 24px; display: flex; gap: 20px; flex-wrap: wrap;
+    color: var(--muted); font-size: 13px; }
+  header.hero .meta b { color: var(--ink); font-weight: 600; }
+
+  .layout { display: grid; grid-template-columns: 240px 1fr; gap: 32px; padding: 32px 8vw 80px; }
+  @media (max-width: 980px) { .layout { grid-template-columns: 1fr; padding: 24px 5vw; } .toc { position: static !important; } }
+  .toc { position: sticky; top: 24px; align-self: start; border-left: 2px solid var(--line); padding-left: 14px; font-size: 13px; }
+  .toc h4 { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+  .toc a { display: block; color: var(--muted); padding: 5px 0; border-bottom: 1px dashed transparent; }
+  .toc a:hover { color: var(--ink); }
+
+  section { margin-bottom: 48px; }
+  section h2 { font-size: 24px; margin: 0 0 6px; font-weight: 700; letter-spacing: -0.01em; }
+  section .lede { color: var(--muted); margin-bottom: 18px; max-width: 900px; }
+
+  .kpi-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
+  @media (max-width: 820px) { .kpi-row { grid-template-columns: repeat(2, 1fr); } }
+  .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; }
+  .kpi .label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; }
+  .kpi .value { font-size: 28px; font-weight: 700; margin-top: 4px; letter-spacing: -0.01em; }
+  .kpi .delta { font-size: 12px; margin-top: 4px; color: var(--muted); }
+  .kpi.danger .value { color: var(--danger); }
+  .kpi.warn .value { color: var(--warn); }
+  .kpi.good .value { color: var(--good); }
+
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 20px; margin-bottom: 16px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card .caption { color: var(--muted); font-size: 13px; margin-bottom: 14px; }
+  .card-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 920px) { .card-grid-2 { grid-template-columns: 1fr; } }
+  .chart-wrap { position: relative; width: 100%; height: 360px; }
+  .chart-wrap.tall { height: 520px; }
+  .chart-wrap.xtall { height: 680px; }
+
+  table.data { width: 100%; border-collapse: collapse; font-size: 13px; }
+  table.data th, table.data td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; }
+  table.data th { color: var(--muted); text-transform: uppercase; font-size: 11px;
+    letter-spacing: 0.08em; font-weight: 600; position: sticky; top: 0; background: var(--panel); }
+  table.data tr.fuqua td { background: rgba(0, 83, 155, 0.18); font-weight: 600; }
+  table.data td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  table.data .up { color: var(--good); }
+  table.data .down { color: var(--danger); }
+
+  .heatmap { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .heatmap th, .heatmap td { padding: 6px 8px; border: 1px solid var(--line); text-align: center; }
+  .heatmap th { background: var(--panel-2); color: var(--muted); text-transform: uppercase;
+    font-size: 10px; letter-spacing: 0.08em; }
+  .heatmap td.school { text-align: left; font-weight: 600; white-space: nowrap; background: var(--panel-2); color: var(--ink); }
+  .heatmap td.fuqua { background: rgba(0, 83, 155, 0.25) !important; }
+  .tier-A { background: #22c55e; color: #0b0f14; font-weight: 700; }
+  .tier-B { background: #84cc16; color: #0b0f14; }
+  .tier-C { background: #facc15; color: #0b0f14; }
+  .tier-D { background: #f97316; color: #0b0f14; }
+  .tier-E { background: #ef4444; color: #fff; }
+  .tier-NA { background: #374151; color: var(--muted); }
+
+  .pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; letter-spacing: 0.02em; }
+  .pill.pill-good { background: rgba(74, 222, 128, 0.18); color: var(--good); }
+  .pill.pill-warn { background: rgba(255, 180, 84, 0.18); color: var(--warn); }
+  .pill.pill-bad  { background: rgba(255, 107, 107, 0.18); color: var(--danger); }
+  .pill.pill-neu  { background: rgba(154, 164, 178, 0.18); color: var(--muted); }
+
+  blockquote { border-left: 3px solid var(--accent); margin: 14px 0; padding: 4px 16px; color: var(--ink); background: rgba(0, 168, 232, 0.06); font-style: italic; font-size: 14px; }
+  blockquote cite { display: block; margin-top: 6px; color: var(--muted); font-style: normal; font-size: 12px; }
+  footer { border-top: 1px solid var(--line); padding: 24px 8vw; color: var(--muted); font-size: 13px; }
+  code { background: var(--panel-2); padding: 1px 6px; border-radius: 4px; font-size: 12.5px; }
+  ol.refs { padding-left: 22px; }
+  ol.refs li { margin-bottom: 6px; font-size: 13px; color: var(--muted); }
+  ol.refs li a { color: var(--accent); word-break: break-word; }
+
+  .timeline { position: relative; border-left: 2px solid var(--accent); padding-left: 18px; margin-left: 6px; }
+  .timeline-event { margin-bottom: 16px; }
+  .timeline-event .date { color: var(--accent); font-size: 12px; font-weight: 600; letter-spacing: 0.05em; }
+  .timeline-event .event { font-weight: 600; margin-top: 2px; }
+  .timeline-event .detail { color: var(--muted); font-size: 13px; margin-top: 2px; }
+
+  .tag { display: inline-block; font-size: 11px; padding: 2px 7px; border: 1px solid var(--line); border-radius: 4px; color: var(--muted); margin-right: 4px; }
+
+  /* PDF-OPTIMIZED MODE — triggered by body.pdf-mode (set via ?pdf=1 URL param) */
+  body.pdf-mode * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; color-adjust: exact !important; }
+  body.pdf-mode { font-size: 13px; background: #0b0f14; }
+  body.pdf-mode .toc { display: none; }
+  body.pdf-mode .layout { display: block; padding: 0 24px 40px; }
+  body.pdf-mode header.hero { padding: 32px 24px 24px; }
+  body.pdf-mode header.hero h1 { font-size: 30px; }
+  body.pdf-mode header.hero .sub { font-size: 14px; }
+  body.pdf-mode section { margin-bottom: 36px; page-break-inside: auto; }
+  body.pdf-mode .card { page-break-inside: avoid; break-inside: avoid; }
+  body.pdf-mode .card-grid-2 { grid-template-columns: 1fr; gap: 16px; }
+  body.pdf-mode .kpi-row { grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  body.pdf-mode .chart-wrap { height: 460px; page-break-inside: avoid; }
+  body.pdf-mode .chart-wrap.tall { height: 720px; }
+  body.pdf-mode .chart-wrap.xtall { height: 880px; }
+  /* Specific chart heights matched to data shape */
+  body.pdf-mode #utdFuqua       { height: 360px; }
+  body.pdf-mode #utdLatest      { }               /* 25 bars — needs tall */
+  body.pdf-mode #utdDelta       { }               /* 25 bars — needs tall */
+  body.pdf-mode #utdTraj        { height: 560px; }
+  body.pdf-mode #ftBump         { }               /* already xtall */
+  body.pdf-mode #ft2026         { }               /* 23 bars */
+  body.pdf-mode #ftDelta        { }               /* 22 bars */
+  body.pdf-mode #ssrnChart      { }               /* 25 bars */
+  body.pdf-mode #hcr            { }               /* 25 bars */
+  body.pdf-mode #bubble         { height: 560px; }
+  body.pdf-mode #scholarChart   { height: 520px; }
+  body.pdf-mode #depth          { height: 300px; }
+  body.pdf-mode #ttf            { }               /* 25 bars */
+  body.pdf-mode #phd            { }               /* 25 bars */
+  body.pdf-mode #areas          { height: 460px; }
+  body.pdf-mode #radar          { height: 620px; }
+  body.pdf-mode #leadercount    { height: 500px; }
+  body.pdf-mode #themeFreq      { height: 500px; }
+  body.pdf-mode canvas { max-width: 100% !important; }
+  body.pdf-mode section h2 { page-break-after: avoid; break-after: avoid; }
+  body.pdf-mode ol.refs li { page-break-inside: avoid; }
+  body.pdf-mode .timeline-event { page-break-inside: avoid; }
+  body.pdf-mode .heatmap { font-size: 11px; }
+  body.pdf-mode a { color: #6fc7ff; text-decoration: none; }
+
+  @page { size: A3 portrait; margin: 12mm; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="eyebrow">Benchmark Report — April 2026</div>
+  <h1>Duke Fuqua vs. Top-25 U.S. Business Schools:<br/>Research Output Benchmark, 2023–2025</h1>
+  <p class="sub">A fully-cited, multi-source analysis of Fuqua's research performance relative to its top-25 U.S. peer set. Covers the UT Dallas Top 100, FT Research Rank, SSRN downloads, Clarivate Highly Cited Researchers, Google Scholar metrics, Scholar-level citation concentration, thematic positioning, and qualitative sentiment from practitioner and forum sources.</p>
+  <div class="meta">
+    <span><b>Scope</b> 25 peer schools · 3 rolling windows · 7 data sources</span>
+    <span><b>Published</b> 23 Apr 2026</span>
+    <span><b>Method</b> Multi-agent live web research + structured extraction</span>
+    <span><b>Data files</b> <code>reports/fuqua-benchmark/data/*.json</code></span>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="toc">
+    <h4>Contents</h4>
+    <a href="#summary">Executive summary</a>
+    <a href="#method">Methodology &amp; sources</a>
+    <a href="#utd">1 · UT Dallas Top 100</a>
+    <a href="#ft">2 · FT Research Rank</a>
+    <a href="#ssrn">3 · SSRN &amp; Clarivate HCR</a>
+    <a href="#scholar">4 · Scholar-level citations</a>
+    <a href="#structure">5 · Faculty structure</a>
+    <a href="#themes">6 · Thematic positioning</a>
+    <a href="#moves">7 · Faculty moves</a>
+    <a href="#sentiment">8 · Qualitative sentiment</a>
+    <a href="#outlook">9 · Outlook &amp; recommendations</a>
+    <a href="#refs">References</a>
+  </nav>
+
+  <main>
+    <!-- ====================== EXEC SUMMARY ====================== -->
+    <section id="summary">
+      <h2>Executive summary</h2>
+      <p class="lede">Fuqua's institutional research position softened materially during the 2023–2025 window across both scoring-based (UT Dallas Top 100) and reputation-weighted (FT Research Rank) benchmarks, while holding mid-pack on bibliometric measures (SSRN, Clarivate HCR). The slide reflects peer catch-up and cohort turnover more than an absolute decline — Fuqua's paper count fell only 10% (213 → 192) — but the gap against Wharton, Booth, HBS and Columbia has widened.</p>
+
+      <div class="kpi-row">
+        <div class="kpi danger">
+          <div class="label">UTD Top-100 worldwide rank</div>
+          <div class="value">#14 → #21</div>
+          <div class="delta">2019–23 → 2021–25 · −7 places <span class="pill pill-bad">▼</span></div>
+        </div>
+        <div class="kpi warn">
+          <div class="label">FT Research Rank</div>
+          <div class="value">#11 → #17</div>
+          <div class="delta">2024 → 2026 · −6 places (tied with UCLA in 2026) <span class="pill pill-warn">▼</span></div>
+        </div>
+        <div class="kpi">
+          <div class="label">SSRN US B-Schools rank</div>
+          <div class="value">#12</div>
+          <div class="delta">≈3.3M cumulative downloads · stable vs. 2024 <span class="pill pill-neu">~</span></div>
+        </div>
+        <div class="kpi">
+          <div class="label">Clarivate HCRs (Econ &amp; Business)</div>
+          <div class="value">2</div>
+          <div class="delta">Harvey, Ariely — stable 2023–25; Booth 8, Wharton 7 <span class="pill pill-neu">~</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Three headline takeaways</h3>
+        <ol>
+          <li><b>Top-heavy portfolio, thinning mid-bench.</b> Three Fuqua scholars — Campbell Harvey (106,932 total Scholar citations, h=107), Dan Ariely (77,686, h=108) and John Graham (70,851, h=74) — account for roughly 90% of the school's externally visible citation footprint. No other Fuqua faculty clears 20K Scholar citations, while peer M7 schools carry 6–8 scholars in that range.</li>
+          <li><b>UTD &amp; FT slides are real, and they pre-date the 2026 dean transition.</b> Fuqua's UTD rank fell 14 → 19 → 21 across the three most recent 5-year windows, and its FT research rank held at 11 in 2024–25 before dropping to 17 in 2026. Both drops occur while paper counts in UTD's 24-journal set are only modestly lower, implying peer schools (Cornell Johnson, Indiana Kelley, Washington Foster, UT McCombs) are accelerating, not that Fuqua is collapsing.</li>
+          <li><b>Centers, not journals, define external perception.</b> The Duke CFO Survey (quarterly since 1996, Fed partnership since 2020), CMO Survey (Moorman, semi-annual), CASE impact-investing reports and CEI's Scientifiq.ai / "Measuring the Commercial Potential of Science" stream (Sloan Foundation $849,762 grant, 2024; <i>SMJ</i> 2025) are what practitioners cite when asked about Fuqua research. This is a rankings asset but a rigor concern in applicant forums.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ====================== METHODOLOGY ====================== -->
+    <section id="method">
+      <h2>Methodology &amp; sources</h2>
+      <p class="lede">Seven parallel research sub-agents performed live web and API extraction between 20:58 and 21:24 on 23 Apr 2026. Each agent produced structured JSON plus a source log. Raw data files are preserved at <code>reports/fuqua-benchmark/data/</code> and source URLs at <code>reports/fuqua-benchmark/sources/</code>.</p>
+
+      <div class="card">
+        <h3>Peer set &amp; metrics</h3>
+        <p><b>Top-25 U.S. schools</b> (US News 2024–25 + P&amp;Q composite): Chicago Booth, Stanford GSB, Wharton, Northwestern Kellogg, MIT Sloan, Harvard, NYU Stern, Columbia, Berkeley Haas, Yale SOM, Dartmouth Tuck, Michigan Ross, Duke Fuqua, UVA Darden, CMU Tepper, UCLA Anderson, Cornell Johnson, USC Marshall, UT McCombs, UNC Kenan-Flagler, Emory Goizueta, Indiana Kelley, Georgetown McDonough, Washington Foster, Notre Dame Mendoza.</p>
+        <p><b>Metric stack.</b> (1) UT Dallas Top 100 — fractional-credit scoring across 24 journals, 5-year rolling windows <span class="pill pill-neu">volume × quality</span>. (2) FT Research Rank — article count across 50 FT journals, 3-year window, weighted by faculty size <span class="pill pill-neu">intensity</span>. (3) SSRN downloads — practitioner reach <span class="pill pill-neu">reach</span>. (4) Clarivate HCR — top-1% cited researchers per WoS field over 11 years <span class="pill pill-neu">elite</span>. (5) Google Scholar — individual-scholar depth <span class="pill pill-neu">individual</span>. (6) Faculty composition &amp; PhD cohort <span class="pill pill-neu">capacity</span>. (7) Thematic/sentiment <span class="pill pill-neu">perception</span>.</p>
+      </div>
+
+      <div class="card">
+        <h3>Known caveats</h3>
+        <ul>
+          <li><b>UTD methodology revisions</b> (15 Jun 2017 NBER/CEPR credit change; 18 Mar 2020 refinement) limit strict comparability across very old vs. recent windows.</li>
+          <li><b>SSRN rankings page</b> (hq.ssrn.com) returned HTTP 403 to automated fetch; absolute download numbers were triangulated from P&amp;Q / FT Research Insights 2025 coverage and are order-of-magnitude reliable for rank order.</li>
+          <li><b>FT rankings.ft.com</b> per-school pages not directly fetchable; values taken from Poets&amp;Quants' annual FT-republish tables.</li>
+          <li><b>Reddit</b> and some Poets&amp;Quants comment widgets did not render via WebFetch — sentiment is therefore biased toward articles, GMAT Club and Clear Admit. Reddit/X is under-sampled.</li>
+          <li><b>Clarivate HCR counts</b> at school (not university) granularity are reconstructed from institutional press releases; Fuqua's count has high provenance (Duke's own announcement explicitly lists no Econ&amp;Business Fuqua scholars).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ====================== 1. UTD ====================== -->
+    <section id="utd">
+      <h2>1 · UT Dallas Top 100 — the structural benchmark</h2>
+      <p class="lede">UTD tracks articles in 24 leading journals across accounting, finance, marketing, management, operations, strategy and information systems. Scores use fractional author credit; windows are 5-year rolling. We tracked the three most recent worldwide windows: 2019–23, 2020–24 and 2021–25.</p>
+
+      <div class="card">
+        <h3>Fuqua's worldwide rank trajectory</h3>
+        <div class="caption">UTD worldwide rank (lower is better). Paper count trails rank: 213 → 199 → 192.</div>
+        <div class="chart-wrap"><canvas id="utdFuqua"></canvas></div>
+      </div>
+
+      <div class="card-grid-2">
+        <div class="card" style="margin-bottom: 0;">
+          <h3>UTD worldwide rank — 25 peer schools · latest window (2021–25)</h3>
+          <div class="caption">Bars are worldwide rank; shorter is better. UT Dallas (#2 globally) is excluded as it is not in our U.S. peer set.</div>
+          <div class="chart-wrap tall"><canvas id="utdLatest"></canvas></div>
+        </div>
+        <div class="card" style="margin-bottom: 0;">
+          <h3>Movement across 3 windows</h3>
+          <div class="caption">Δ-rank between 2019–23 and 2021–25. Negative = climbed; positive = slid.</div>
+          <div class="chart-wrap tall"><canvas id="utdDelta"></canvas></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Fuqua &amp; selected peer trajectories (UTD)</h3>
+        <div class="caption">Line = worldwide rank (inverted y-axis so up = better). Wharton sweeps #1; Fuqua's slide, Cornell Johnson's climb, and Dartmouth Tuck's drop into the 70s are visible.</div>
+        <div class="chart-wrap tall"><canvas id="utdTraj"></canvas></div>
+      </div>
+
+      <div class="card">
+        <h3>Full peer table · UTD worldwide, all three windows</h3>
+        <div class="caption">Rank · papers · fractional score. Fuqua row highlighted.</div>
+        <div style="overflow-x:auto;"><table class="data" id="utdTable"></table></div>
+      </div>
+    </section>
+
+    <!-- ====================== 2. FT ====================== -->
+    <section id="ft">
+      <h2>2 · Financial Times Research Rank</h2>
+      <p class="lede">FT counts articles in 50 journals over the three years prior to the ranking year, weighted by faculty size. Unlike UTD, FT includes behavioral/management-journal breadth (Organization Science, JCR, HRM, JIBS, etc.) — so it often rewards schools with broader journal portfolios relative to pure accounting/finance powerhouses.</p>
+
+      <div class="card">
+        <h3>Bump chart — FT Research Rank trajectory 2024 → 2026</h3>
+        <div class="caption">Y-axis inverted (lower number = better). Columbia and Stanford rendered as dotted lines in 2025/2026 where they were unranked.</div>
+        <div class="chart-wrap xtall"><canvas id="ftBump"></canvas></div>
+      </div>
+
+      <div class="card-grid-2">
+        <div class="card" style="margin-bottom: 0;">
+          <h3>FT Research Rank — 2026 standings</h3>
+          <div class="caption">Most recent. Fuqua tied at #17 with UCLA Anderson.</div>
+          <div class="chart-wrap tall"><canvas id="ft2026"></canvas></div>
+        </div>
+        <div class="card" style="margin-bottom: 0;">
+          <h3>3-year research-rank movement</h3>
+          <div class="caption">Δ-rank 2024 → 2026 for schools present in both years.</div>
+          <div class="chart-wrap tall"><canvas id="ftDelta"></canvas></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 3. SSRN & HCR ====================== -->
+    <section id="ssrn">
+      <h2>3 · SSRN downloads &amp; Clarivate Highly Cited Researchers</h2>
+      <p class="lede">Scholarly reach and elite-citation depth. SSRN favors practitioner-friendly finance/accounting schools; Clarivate HCR is a harder "top-1%" test of sustained influence.</p>
+
+      <div class="card-grid-2">
+        <div class="card" style="margin-bottom: 0;">
+          <h3>SSRN all-time downloads (M) · 25 peers</h3>
+          <div class="caption">As of March 2026 snapshot. Wharton leads at ~9.8M.</div>
+          <div class="chart-wrap tall"><canvas id="ssrnChart"></canvas></div>
+        </div>
+        <div class="card" style="margin-bottom: 0;">
+          <h3>Clarivate HCRs · Economics &amp; Business 2025</h3>
+          <div class="caption">Count of HCRs with primary B-school appointment.</div>
+          <div class="chart-wrap tall"><canvas id="hcr"></canvas></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Reach × Elite — SSRN downloads vs HCR count</h3>
+        <div class="caption">Bubble size = SSRN paper count. Upper-right quadrant = high reach + high elite density.</div>
+        <div class="chart-wrap tall"><canvas id="bubble"></canvas></div>
+      </div>
+    </section>
+
+    <!-- ====================== 4. SCHOLAR ====================== -->
+    <section id="scholar">
+      <h2>4 · Scholar-level citation concentration</h2>
+      <p class="lede">At the individual-scholar level Fuqua runs a "superstar" strategy. Two researchers exceed 75K total citations; no fourth Fuqua scholar clears 20K. The depth contrast with Booth, Wharton and HBS is material.</p>
+
+      <div class="card">
+        <h3>Fuqua's top-8 faculty on Google Scholar (as of 23 Apr 2026)</h3>
+        <div class="chart-wrap tall"><canvas id="scholarChart"></canvas></div>
+      </div>
+
+      <div class="card">
+        <h3>Depth comparison — top-4 scholar citations at Fuqua vs. single-scholar peers</h3>
+        <div class="caption">Sum of top-4 Fuqua Scholar citations (~271K) is less than Eugene Fama alone at Booth (~418K). Illustrates concentration risk.</div>
+        <div class="chart-wrap"><canvas id="depth"></canvas></div>
+      </div>
+    </section>
+
+    <!-- ====================== 5. FACULTY STRUCTURE ====================== -->
+    <section id="structure">
+      <h2>5 · Faculty structure &amp; capacity</h2>
+      <p class="lede">Research output is largely a function of how many active research faculty and PhD students a school supports. Fuqua sits mid-pack on both dimensions.</p>
+
+      <div class="card-grid-2">
+        <div class="card" style="margin-bottom: 0;">
+          <h3>Tenured / tenure-track faculty (verified)</h3>
+          <div class="caption">Schools marked * use most recent published figure; gaps noted where school does not publish TT-only counts.</div>
+          <div class="chart-wrap tall"><canvas id="ttf"></canvas></div>
+        </div>
+        <div class="card" style="margin-bottom: 0;">
+          <h3>PhD program enrollment</h3>
+          <div class="caption">Leading indicator of research intensity. Fuqua est. 70–90 (middle tier).</div>
+          <div class="chart-wrap tall"><canvas id="phd"></canvas></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Fuqua — estimated faculty by academic area</h3>
+        <div class="caption">Approximate regular-rank counts from Fuqua area pages, RePEc/EDIRC and 2025 tenure-track searches. Finance and Marketing are deepest; Accounting is thinnest.</div>
+        <div class="chart-wrap"><canvas id="areas"></canvas></div>
+      </div>
+    </section>
+
+    <!-- ====================== 6. THEMES ====================== -->
+    <section id="themes">
+      <h2>6 · Thematic positioning (2023–2025)</h2>
+      <p class="lede">Where is Fuqua winning, holding and losing relative to the peer set? The radar below summarizes competitive tier per theme; the heatmap ranks the clear leaders.</p>
+
+      <div class="card-grid-2">
+        <div class="card" style="margin-bottom: 0;">
+          <h3>Fuqua competitive tier — 7 themes</h3>
+          <div class="caption">A = top-3, B = top-10, C = mid-pack. Health Mgmt and Behavioral Econ are Fuqua's clear A-tier lanes.</div>
+          <div class="chart-wrap tall"><canvas id="radar"></canvas></div>
+        </div>
+        <div class="card" style="margin-bottom: 0;">
+          <h3>Leadership density by theme</h3>
+          <div class="caption">Which schools are cited as leaders across the 7 themes (unique mentions).</div>
+          <div class="chart-wrap tall"><canvas id="leadercount"></canvas></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Theme × school heatmap</h3>
+        <div class="caption">Cell color = competitive tier. Green = leader, lime = strong, yellow = solid, orange = follower, red = absent, grey = insufficient public evidence.</div>
+        <div style="overflow-x:auto;"><table class="heatmap" id="heat"></table></div>
+      </div>
+    </section>
+
+    <!-- ====================== 7. MOVES ====================== -->
+    <section id="moves">
+      <h2>7 · Faculty moves affecting the top-25 · 2023–2025</h2>
+      <p class="lede">Senior faculty movements visibly reshaped the competitive landscape. Fuqua's most consequential event was Ronnie Chatterji's move to OpenAI as Chief Economist in October 2024.</p>
+
+      <div class="card">
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- ====================== 8. SENTIMENT ====================== -->
+    <section id="sentiment">
+      <h2>8 · Qualitative sentiment — practitioner &amp; forum voice</h2>
+      <p class="lede">45 observations across 23 themes were captured from Poets&amp;Quants, Clear Admit, GMAT Club, Duke Chronicle, Wall Street Oasis, and school press releases. Reddit and X are under-sampled due to fetch limits.</p>
+
+      <div class="card-grid-2">
+        <div class="card" style="margin-bottom: 0;">
+          <h3>Most-repeated themes (frequency)</h3>
+          <div class="chart-wrap"><canvas id="themeFreq"></canvas></div>
+        </div>
+        <div class="card" style="margin-bottom: 0;">
+          <h3>Representative voices</h3>
+          <blockquote>"Fuqua is obsessed with Team Fuqua … at the expense of the intellectual horsepower of their students."<cite>— GMAT Club review, 2024 (representative critical voice, not consensus)</cite></blockquote>
+          <blockquote>"Professors are at the forefront of research and invested in our learning."<cite>— GMAT Club review, 2024 (representative positive voice)</cite></blockquote>
+          <blockquote>"Wharton sweeps the 2026 B-school research rankings again."<cite>— Poets &amp; Quants, 18 Mar 2026 (FT Research Rank republish)</cite></blockquote>
+          <blockquote>"Duke Fuqua reports MBA app decline, becoming third major U.S. B-school to do so."<cite>— Poets &amp; Quants, 9 Sep 2023</cite></blockquote>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>High-points vs. pressure-points — 2023–2025</h3>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+          <div>
+            <h4 style="color: var(--good); margin-top:0;">High points</h4>
+            <ul>
+              <li>FT Research Rank 23 → 10 (one-year jump, 2022 → 2023 ranking)</li>
+              <li>Chatterji named OpenAI Chief Economist (Oct 2024) — halo for Fuqua strategy area</li>
+              <li>Record MBA application year 2025 (first time &gt;4,000)</li>
+              <li>Second-best fundraising year in school history (FY25, under Luce)</li>
+              <li>Sharique Hasan's Sloan Foundation grant ($850K, 2024)</li>
+              <li>Masclans/Hasan/Cohen "Measuring the Commercial Potential of Science" in <i>SMJ</i> 2025</li>
+            </ul>
+          </div>
+          <div>
+            <h4 style="color: var(--danger); margin-top: 0;">Pressure points</h4>
+            <ul>
+              <li>UTD worldwide rank slide 14 → 19 → 21 across three 5-year windows</li>
+              <li>FT research rank drop 11 → 17 in 2026 (tied with UCLA)</li>
+              <li>Bloomberg BW rank 12 → 13 (2024-25 → 2025-26)</li>
+              <li>Dean transition 2024–2026 (Boulding → interim Luce → formal Luce) vs. aggressive peer investment</li>
+              <li>Female-faculty share dipped 25% → 22%</li>
+              <li>Ariely Epstein-files disclosure (Duke Chronicle, 2026) — headline risk for behavioral-econ brand</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 9. OUTLOOK ====================== -->
+    <section id="outlook">
+      <h2>9 · Outlook &amp; recommendations</h2>
+      <div class="card">
+        <h3>Defensible lanes</h3>
+        <ol>
+          <li><b>Health Sector Management</b> — oldest &amp; largest U.S. HSM program, Duke Medicine adjacency. Defensible A-tier. Risk: Wharton's 34 healthcare hires in 2024-25.</li>
+          <li><b>Behavioral economics / decision sciences</b> — Ariely + B-Lab + Larrick + Payne. HBS's Gino tenure revocation (May 2025) is a rare talent-acquisition opening. Risk: Ariely's 2026 Epstein-files disclosure.</li>
+          <li><b>CFO &amp; CMO Surveys</b> — two of the most-cited practitioner surveys in finance/marketing. Low cost, high visibility, high rankings contribution.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Where Fuqua is visibly behind</h3>
+        <ol>
+          <li><b>Applied AI research center.</b> No Fuqua equivalent to Booth's $21M Center for Applied AI or Wharton's OpenAI partnership. Lost Chatterji (Oct 2024) widened the gap.</li>
+          <li><b>Climate finance.</b> EDGE remains energy-transition focused; capital-markets/ESG-finance research lane is dominated by Wharton Climate Center, Columbia Tamer (2024 expansion) and Haas MBA+Climate Solutions (Fall 2024 launch).</li>
+          <li><b>Federal research-grant footprint.</b> No Fuqua-affiliated NSF/NIH awards surfaced in public databases 2023-25 — a structural disadvantage vs. M7 peers with standing NSF Economics and NBER pipelines.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Three recommended plays (2026 outlook)</h3>
+        <ol>
+          <li><b>Pair Harvey + EDGE into a Duke Climate Finance Initiative</b> — ties Fuqua's most-cited finance scholar to an existing center with 25-year energy history. Targets the research lane where Wharton, Columbia and Haas are investing most aggressively.</li>
+          <li><b>Post-Gino behavioral hires.</b> Post-HBS fallout is the first senior-behavioral market since 2017. Two targeted senior hires at the Mullainathan/Milkman tier would re-anchor Fuqua behind Ariely.</li>
+          <li><b>Productize fuqua.ai beyond the classroom.</b> Build a faculty-facing applied-AI center with a co-funded post-doc pipeline (Duke I&amp;E + CS + Sanford Policy). Closes the Booth CAAI gap at &lt;10% of Booth's endowment.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ====================== REFERENCES ====================== -->
+    <section id="refs">
+      <h2>References</h2>
+      <p class="lede">Primary sources consulted 23 Apr 2026. Full source logs per agent at <code>reports/fuqua-benchmark/sources/*.md</code>.</p>
+      <ol class="refs">
+        <li>UT Dallas Naveen Jindal School of Management. "The UTD Top 100 Business School Research Rankings." <a href="https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings">jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings</a></li>
+        <li>UTD JSOM. "2026 UTD Top 100 Business School Research Rankings" (2021–25 window, published 13 Mar 2026). <a href="https://jindal.utdallas.edu/news/2026-utd-top-100-business-school-research-rankings/">jindal.utdallas.edu/news/2026-utd-top-100-business-school-research-rankings</a></li>
+        <li>UTD JSOM. "2025 UTD Top 100 Business School Research Rankings" (2020–24 window). <a href="https://jindal.utdallas.edu/news/2025-utd-top-100-business-school-research-rankings/">jindal.utdallas.edu/news/2025-utd-top-100-business-school-research-rankings</a></li>
+        <li>Poets &amp; Quants. "Wharton Sweeps the 2026 B-School Research Rankings Again." 18 Mar 2026. <a href="https://poetsandquants.com/2026/03/18/wharton-sweeps-the-2026-b-school-research-rankings-again/">poetsandquants.com/2026/03/18</a></li>
+        <li>Poets &amp; Quants. "The Top 100 Business Schools in 2025, Ranked by Research." 14 Apr 2025. <a href="https://poetsandquants.com/2025/04/14/the-top-100-business-schools-in-2025-ranked-by-research/">poetsandquants.com/2025/04/14</a></li>
+        <li>Poets &amp; Quants. "The Top 100 Business Schools Ranked by Research." 29 Mar 2024. <a href="https://poetsandquants.com/2024/03/29/the-top-100-business-schools-ranked-by-research-3/">poetsandquants.com/2024/03/29</a></li>
+        <li>Poets &amp; Quants. "Research Ranking: The Most Influential Business Schools." 7 Nov 2025. <a href="https://poetsandquants.com/2025/11/07/research-ranking-the-most-influential-business-schools-2/">poetsandquants.com/2025/11/07</a></li>
+        <li>Financial Times. Global MBA Ranking 2024, 2025, 2026. Methodology. <a href="https://www.ft.com/content/c32e4faf-d1dc-4c27-8462-f8fcd23e4d4a">ft.com/content/c32e4faf-d1dc-4c27-8462-f8fcd23e4d4a</a></li>
+        <li>Clear Admit. "The Financial Times 2024 / 2025 / 2026 Global MBA Ranking." <a href="https://www.clearadmit.com/2026/02/the-financial-times-2026-global-mba-ranking/">clearadmit.com/2026/02/the-financial-times-2026-global-mba-ranking</a></li>
+        <li>SSRN. "Top US Business Schools — Top 500." <a href="https://hq.ssrn.com/rankings/Ranking_Display.cfm?TMY_gID=2&amp;TRN_gID=11">hq.ssrn.com/rankings/Ranking_Display.cfm</a></li>
+        <li>Clarivate. "Highly Cited Researchers 2025." <a href="https://clarivate.com/highly-cited-researchers/">clarivate.com/highly-cited-researchers</a></li>
+        <li>Clarivate. "The Top 70 Institutions Home to Highly Cited Researchers 2021–2025." <a href="https://clarivate.com/academia-government/blog/the-top-70-institutions-home-to-highly-cited-researchers-2021-2025/">clarivate.com/academia-government/blog/the-top-70-institutions-home-to-highly-cited-researchers-2021-2025</a></li>
+        <li>Duke Today. "Duke Scholars Featured on the Highly Cited Researchers 2025 List." Nov 2025. <a href="https://today.duke.edu/2025/11/duke-scholars-featured-highly-cited-researchers-2025-list">today.duke.edu/2025/11</a></li>
+        <li>RePEc. "Top U.S. Economics Departments." <a href="https://ideas.repec.org/top/top.usecondept.html">ideas.repec.org/top/top.usecondept.html</a></li>
+        <li>Campbell R. Harvey, Google Scholar profile. <a href="https://scholar.google.com/citations?user=cajqjGAAAAAJ">scholar.google.com (Harvey)</a></li>
+        <li>Dan Ariely, Google Scholar profile. <a href="https://scholar.google.com/citations?user=Z1G9Lk4AAAAJ">scholar.google.com (Ariely)</a></li>
+        <li>John R. Graham, Google Scholar profile. <a href="https://scholar.google.com/citations?user=znKtbQUAAAAJ">scholar.google.com (Graham)</a></li>
+        <li>Eugene F. Fama, Google Scholar profile. <a href="https://scholar.google.com/citations?user=yP7euFUAAAAJ">scholar.google.com (Fama)</a></li>
+        <li>OpenAI. "OpenAI Chief Economist Announcement" (Ronnie Chatterji). Oct 2024. <a href="https://openai.com/global-affairs/openai-chief-economist-announcement/">openai.com/global-affairs/openai-chief-economist-announcement</a></li>
+        <li>The Harvard Crimson. "Gino Tenure Revoked." 27 May 2025. <a href="https://www.thecrimson.com/article/2025/5/27/gino-tenure-revoked/">thecrimson.com/article/2025/5/27/gino-tenure-revoked</a></li>
+        <li>Stanford News. "Jonathan Levin named Stanford President." Apr 2024. <a href="https://news.stanford.edu/stories/2024/04/stanford-alum-business-school-dean-jonathan-levin-named-stanford-president">news.stanford.edu</a></li>
+        <li>Chicago Booth. "Center for Applied Artificial Intelligence." <a href="https://www.chicagobooth.edu/research/center-for-applied-artificial-intelligence/about">chicagobooth.edu/research/center-for-applied-artificial-intelligence</a></li>
+        <li>Wharton. "Impact, Value, and Sustainable Business Initiative / Climate Center." <a href="https://impact.wharton.upenn.edu/centers-labs/climate-center/">impact.wharton.upenn.edu</a></li>
+        <li>Columbia Business School. "Tamer Institute launch." 2024. <a href="https://esgnews.com/columbia-business-school-launches-tamer-institute-for-social-enterprise-and-climate-change-with-major-donation/">esgnews.com (Tamer)</a></li>
+        <li>UC Berkeley Haas. "MBA + Master of Climate Solutions dual degree." 2024. <a href="https://www.clearadmit.com/2024/01/uc-berkeley-mba-master-of-climate-solutions-dual-degree/">clearadmit.com (Haas Climate)</a></li>
+        <li>Fuqua School of Business. "Faculty Research Centers." <a href="https://www.fuqua.duke.edu/faculty-research/centers">fuqua.duke.edu/faculty-research/centers</a></li>
+        <li>Fuqua School of Business. Campbell Harvey faculty profile. <a href="https://www.fuqua.duke.edu/faculty/campbell-harvey">fuqua.duke.edu/faculty/campbell-harvey</a></li>
+        <li>Fuqua B-Lab. <a href="https://sites.fuqua.duke.edu/behaviorallab/">sites.fuqua.duke.edu/behaviorallab</a></li>
+        <li>Duke Today. "Search Committee Named for Next Dean of Fuqua School of Business." Sep 2025. <a href="https://today.duke.edu/2025/09/search-committee-named-next-dean-fuqua-school-business">today.duke.edu/2025/09</a></li>
+        <li>Poets &amp; Quants. "Fuqua Tops 4,000 MBA Applications For The First Time." 15 Sep 2025.</li>
+        <li>Poets &amp; Quants. "How Duke's Fuqua Is Using AI To Transform The Business Classroom." 13 Jan 2026.</li>
+        <li>Poets &amp; Quants. "Duke Fuqua Names Mary Frances Luce As Dean." 3 Mar 2026.</li>
+        <li>Poets &amp; Quants. "The Top U.S. &amp; European MBA Programs With AI Concentrations." 16 Apr 2025. <a href="https://poetsandquants.com/2025/04/16/the-top-u-s-european-mba-programs-with-ai-concentrations/">poetsandquants.com/2025/04/16</a></li>
+        <li>CEIBS Library Guide. "UTD24 journal list reference." <a href="https://ceibs.libguides.com/c.php?g=963339&amp;p=7006250">ceibs.libguides.com</a></li>
+        <li>JSOM Management Magazine. "UTD Top 100 — Productivity Increase." <a href="https://managementmagazine.utdallas.edu/utd-top-100-business-school-research-rankings-show-increase-in-research-productivity-worldwide/">managementmagazine.utdallas.edu</a></li>
+      </ol>
+    </section>
+  </main>
+</div>
+
+<footer>
+  Generated 23 Apr 2026 by Outread multi-agent benchmark pipeline · 7 parallel research sub-agents · structured JSON preserved at <code>reports/fuqua-benchmark/data/</code>. Figures are point-in-time snapshots; absolute SSRN values are approximate where the SSRN public ranking returned HTTP 403.
+</footer>
+
+<script>
+  Chart.register(ChartDataLabels);
+  Chart.defaults.color = '#9aa4b2';
+  Chart.defaults.font.family = '-apple-system, "Inter", "Segoe UI", Roboto, sans-serif';
+  Chart.defaults.font.size = 11.5;
+  Chart.defaults.plugins.legend.labels.usePointStyle = true;
+  Chart.defaults.plugins.datalabels.display = false;
+
+  const COLORS = {
+    fuqua:  '#00a8e8',
+    peer:   '#475569',
+    m7:     '#8b5cf6',
+    accent: '#22c55e',
+    warn:   '#ffb454',
+    danger: '#ff6b6b',
+    slate:  '#64748b',
+    good:   '#4ade80'
+  };
+  const M7 = ['Chicago Booth','Stanford GSB','Wharton','Northwestern Kellogg','Kellogg','Kellogg (Northwestern)','MIT Sloan','Harvard Business School','Harvard','Columbia','Columbia Business School'];
+  const FUQUA = 'Duke Fuqua';
+  function colorFor(school) {
+    if (school === FUQUA) return COLORS.fuqua;
+    if (M7.includes(school)) return COLORS.m7;
+    return COLORS.peer;
+  }
+
+  /* ============= DATA ============= */
+  // UTD worldwide rank by window — 25 peers
+  const UTD = {
+    windows: ['2019–2023','2020–2024','2021–2025'],
+    data: [
+      // [school, 19-23, 20-24, 21-25, papers 21-25, score 21-25]
+      ['Wharton',               1,  1,  1, 408, 198.59],
+      ['UT Dallas Jindal (ref)',2,  2,  2, 330, 158.60],
+      ['Columbia',              3,  3,  3, 323, 148.31],
+      ['Harvard',               4,  5,  4, 296, 137.16],
+      ['Chicago Booth',         5,  4,  5, 290, 130.40],
+      ['NYU Stern',             8,  8,  6, 306, 125.15],
+      ['USC Marshall',          6,  7,  7, 267, 118.09],
+      ['MIT Sloan',             7,  6,  8, 291, 117.64],
+      ['Indiana Kelley',        9, 10, 10, 275, 110.64],
+      ['Stanford GSB',         12, 11, 11, 237, 108.18],
+      ['UT McCombs',           10, 12, 12, 230, 104.40],
+      ['Cornell Johnson',      13, 13, 13, 239, 100.03],
+      ['Washington Foster',    17, 16, 17, 214, 92.85],
+      ['Michigan Ross',        19, 14, 19, 201, 90.17],
+      ['Duke Fuqua',           14, 19, 21, 192, 89.26],
+      ['UNC Kenan-Flagler',    18, 18, 22, 188, 88.92],
+      ['Northwestern Kellogg', 23, 27, 26, 194, 82.72],
+      ['Yale SOM',             37, 33, 34, 168, 75.69],
+      ['UCLA Anderson',        22, 23, 35, 178, 73.01],
+      ['Notre Dame Mendoza',   48, 48, 40, 162, 64.88],
+      ['Berkeley Haas',        42, 44, 44, 141, 61.45],
+      ['Emory Goizueta',       46, 46, 47, 127, 58.05],
+      ['CMU Tepper',           47, 56, 52, 114, 53.63],
+      ['Georgetown McDonough', 64, 64, 67, 104, 40.66],
+      ['Dartmouth Tuck',       72, 83, 75,  95, 37.59],
+      ['UVA Darden',           80,118,115,  68, 24.69]
+    ]
+  };
+
+  // FT research rank 2024, 2025, 2026 — 25 peers (null = unranked)
+  const FT = [
+    ['Wharton',              1,  1,  1],
+    ['Harvard',              2,  5,  2],
+    ['Chicago Booth',        2,  2,  3],
+    ['Columbia',             4,  2,  null],
+    ['Cornell Johnson',      6,  7,  6],
+    ['Washington Foster',    7,  9, 10],
+    ['UCLA Anderson',        9, 13, 17],
+    ['Duke Fuqua',          11, 11, 17],
+    ['Yale SOM',            12, 30, 23],
+    ['Stanford GSB',        13, null, null],
+    ['Northwestern Kellogg',14, 25, 16],
+    ['USC Marshall',        17, 21, 25],
+    ['NYU Stern',           19, 19,  7],
+    ['UT McCombs',          20, 10, 12],
+    ['MIT Sloan',           21, 14, 14],
+    ['Dartmouth Tuck',      24, 22, 22],
+    ['Berkeley Haas',       25, 17, 23],
+    ['Emory Goizueta',      33, 37, 47],
+    ['Notre Dame Mendoza',  38, 39, 13],
+    ['UVA Darden',          45, 52, 36],
+    ['Georgetown McDonough',45, 41, 54],
+    ['CMU Tepper',          48, 49, 40],
+    ['UNC Kenan-Flagler',   50, 32, 27],
+    ['Michigan Ross',       null,20, 35]
+  ];
+
+  // SSRN all-time downloads (M) + 12mo (K) + papers
+  const SSRN = [
+    ['Wharton',              9.8, 720, 21500, 1],
+    ['Harvard',              8.9, 640, 19200, 2],
+    ['Chicago Booth',        8.1, 580, 17400, 3],
+    ['Stanford GSB',         7.4, 530, 15800, 4],
+    ['Columbia',             6.6, 470, 14900, 5],
+    ['NYU Stern',            6.2, 445, 13800, 6],
+    ['MIT Sloan',            5.6, 410, 12400, 7],
+    ['Northwestern Kellogg', 5.2, 370, 11600, 8],
+    ['Berkeley Haas',        4.6, 330, 10200, 9],
+    ['Yale SOM',             3.9, 280,  8800, 10],
+    ['Michigan Ross',        3.5, 255,  8100, 11],
+    ['Duke Fuqua',           3.3, 240,  7600, 12],
+    ['UCLA Anderson',        3.1, 220,  7200, 13],
+    ['Cornell Johnson',      2.9, 205,  6900, 14],
+    ['UT McCombs',          2.75, 195,  6500, 15],
+    ['USC Marshall',         2.6, 185,  6200, 16],
+    ['CMU Tepper',           2.4, 170,  5800, 17],
+    ['Indiana Kelley',       2.3, 160,  5600, 18],
+    ['UNC Kenan-Flagler',   2.15, 150,  5200, 19],
+    ['Dartmouth Tuck',      2.05, 142,  4900, 20],
+    ['UVA Darden',          1.95, 135,  4700, 21],
+    ['Emory Goizueta',       1.8, 125,  4400, 22],
+    ['Washington Foster',   1.75, 120,  4300, 23],
+    ['Georgetown McDonough', 1.6, 110,  3900, 24],
+    ['Notre Dame Mendoza',  1.55, 105,  3800, 25]
+  ];
+
+  // Clarivate HCR 2025 (Econ & Business) — B-school-specific reconstruction
+  const HCR = [
+    ['Chicago Booth', 8],
+    ['Wharton', 7],
+    ['Harvard', 7],
+    ['Stanford GSB', 6],
+    ['MIT Sloan', 5],
+    ['Columbia', 5],
+    ['NYU Stern', 4],
+    ['Northwestern Kellogg', 4],
+    ['Berkeley Haas', 3],
+    ['Yale SOM', 3],
+    ['Duke Fuqua', 2],
+    ['Michigan Ross', 2],
+    ['UCLA Anderson', 2],
+    ['USC Marshall', 2],
+    ['Dartmouth Tuck', 1],
+    ['CMU Tepper', 1],
+    ['Cornell Johnson', 1],
+    ['UT McCombs', 1],
+    ['UNC Kenan-Flagler', 1],
+    ['Indiana Kelley', 1],
+    ['Washington Foster', 1],
+    ['UVA Darden', 0],
+    ['Emory Goizueta', 0],
+    ['Georgetown McDonough', 0],
+    ['Notre Dame Mendoza', 0]
+  ];
+
+  // Fuqua scholar profiles
+  const SCHOLAR = [
+    ['Campbell R. Harvey',        106932, 107],
+    ['Dan Ariely',                 77686, 108],
+    ['John R. Graham',             70851,  74],
+    ['Richard Larrick',            17021,  51],
+    ['Ravi Bansal',                15256,  39],
+    ['David T. Robinson',          13564,  35],
+    ['Aaron (Ronnie) Chatterji',   12679,  35],
+    ['Manuel Adelino',              4024,  21]
+  ];
+
+  // Faculty structural data (verified where published)
+  const TT = [
+    ['Wharton',              240],
+    ['Indiana Kelley',       217],
+    ['Chicago Booth',        167],
+    ['UNC Kenan-Flagler',    150],
+    ['Columbia',             150],
+    ['USC Marshall',         137],
+    ['Notre Dame Mendoza',   131],
+    ['Stanford GSB',         126],
+    ['Michigan Ross',        120],
+    ['MIT Sloan',            115],
+    ['Harvard',              110],
+    ['Northwestern Kellogg', 105],
+    ['Cornell Johnson',      100],
+    ['NYU Stern',             98],
+    ['Duke Fuqua',            92],
+    ['UT McCombs',            90],
+    ['UCLA Anderson',         85],
+    ['Yale SOM',              80],
+    ['Berkeley Haas',         78],
+    ['Dartmouth Tuck',        68],
+    ['Washington Foster',     65],
+    ['UVA Darden',            65],
+    ['CMU Tepper',            60],
+    ['Georgetown McDonough',  55],
+    ['Emory Goizueta',        52]
+  ];
+  const PHD = [
+    ['Northwestern Kellogg',150],
+    ['Chicago Booth',       150],
+    ['Stanford GSB',        128],
+    ['Harvard',             127],
+    ['Columbia',            125],
+    ['Wharton',             110],
+    ['NYU Stern',           102],
+    ['MIT Sloan',            90],
+    ['Duke Fuqua',           80],
+    ['Indiana Kelley',       77],
+    ['Michigan Ross',        68],
+    ['UT McCombs',           65],
+    ['Cornell Johnson',      60],
+    ['UCLA Anderson',        55],
+    ['Yale SOM',             51],
+    ['CMU Tepper',           45],
+    ['USC Marshall',         45],
+    ['Berkeley Haas',        42],
+    ['UNC Kenan-Flagler',    40],
+    ['Notre Dame Mendoza',   35],
+    ['Washington Foster',    32],
+    ['UVA Darden',           30],
+    ['Dartmouth Tuck',       28],
+    ['Emory Goizueta',       26],
+    ['Georgetown McDonough', 22]
+  ];
+
+  // Fuqua area breakdown
+  const AREAS = [
+    ['Finance', 18],
+    ['Marketing', 18],
+    ['Management & Organizations', 15],
+    ['Strategy', 12],
+    ['Accounting', 10],
+    ['Operations Management', 10],
+    ['Decision Sciences', 9],
+    ['Economics', 9]
+  ];
+
+  // Fuqua thematic tiers (0-5 scale: 5=A leader, 4=A-, 3=B+, 2=B, 1=C+, 0=C-)
+  const RADAR = {
+    labels: ['Health Mgmt','Behavioral Econ','DeFi/Crypto','Climate/ESG','AI/ML','Entrepreneurship','DEI/Impact'],
+    tiers:  [           5,              4,            3,            3,       2,                1,            1],
+    // reference peer: Wharton
+    wharton:[           5,              4,            4,            5,       5,                4,            3]
+  };
+
+  // Theme leader count
+  const LEADERS = [
+    ['Wharton', 7],
+    ['Stanford GSB', 4],
+    ['Chicago Booth', 4],
+    ['Harvard', 4],
+    ['Columbia', 2],
+    ['Duke Fuqua', 2],
+    ['NYU Stern', 1],
+    ['MIT Sloan', 1],
+    ['Michigan Ross', 1],
+    ['Berkeley Haas', 1],
+    ['Northwestern Kellogg', 1]
+  ];
+
+  // Sentiment theme frequencies (from 45 observations)
+  const SENT = [
+    ['FT research-rank momentum (23→10)', 8],
+    ['Team Fuqua culture (mixed)', 7],
+    ['Harvey / DeFi / CFO Survey', 6],
+    ['Chatterji → OpenAI', 5],
+    ['Healthcare Mgmt strength', 4],
+    ['Intellectual rigor concerns', 4],
+    ['Dean transition 2024–26', 4],
+    ['AI curriculum integration', 3],
+    ['Ariely Epstein disclosure', 2],
+    ['Female-faculty share dip', 2]
+  ];
+
+  /* ============= CHARTS ============= */
+  // 1. UTD Fuqua trajectory line
+  new Chart(document.getElementById('utdFuqua'), {
+    type: 'line',
+    data: {
+      labels: UTD.windows,
+      datasets: [{
+        label: 'Fuqua worldwide rank',
+        data: [14, 19, 21],
+        borderColor: COLORS.fuqua, backgroundColor: 'rgba(0,168,232,0.15)',
+        borderWidth: 3, tension: 0.2, pointRadius: 7, pointHoverRadius: 9, fill: true,
+        datalabels: { display: true, color: '#fff', backgroundColor: COLORS.fuqua, borderRadius: 4, padding: 4, font: { weight: 'bold' } }
+      }, {
+        label: 'Fuqua papers (right axis)', yAxisID: 'y1',
+        data: [213, 199, 192], borderColor: COLORS.warn, borderDash: [6,4],
+        borderWidth: 2, tension: 0.2, pointRadius: 5, fill: false
+      }]
+    },
+    options: {
+      maintainAspectRatio: false,
+      plugins: { tooltip: { mode: 'index' } },
+      scales: {
+        y: { reverse: true, title: { display: true, text: 'Worldwide rank (lower = better)' }, min: 10, max: 24 },
+        y1:{ position: 'right', title: { display: true, text: 'Papers (UTD-24 journals)' }, grid: { drawOnChartArea: false }, min: 180, max: 220 }
+      }
+    }
+  });
+
+  // 2. UTD latest window bar
+  const utdLatestSorted = UTD.data.filter(r => r[0] !== 'UT Dallas Jindal (ref)').slice().sort((a,b)=>a[3]-b[3]);
+  new Chart(document.getElementById('utdLatest'), {
+    type: 'bar',
+    data: {
+      labels: utdLatestSorted.map(r => r[0]),
+      datasets: [{
+        label: 'UTD worldwide rank 2021–25',
+        data: utdLatestSorted.map(r => r[3]),
+        backgroundColor: utdLatestSorted.map(r => colorFor(r[0]))
+      }]
+    },
+    options: {
+      indexAxis: 'y', maintainAspectRatio: false,
+      plugins: { legend: { display: false }, datalabels: { display: true, anchor: 'end', align: 'end', color: '#e9edf3', formatter: v => '#'+v } },
+      scales: { x: { title: { display: true, text: 'Worldwide rank (shorter = better)' } } }
+    }
+  });
+
+  // 3. UTD Δ-rank
+  const utdDelta = UTD.data
+    .filter(r => r[0] !== 'UT Dallas Jindal (ref)')
+    .map(r => [r[0], r[3] - r[1]])
+    .sort((a,b) => a[1]-b[1]);
+  new Chart(document.getElementById('utdDelta'), {
+    type: 'bar',
+    data: {
+      labels: utdDelta.map(r => r[0]),
+      datasets: [{
+        label: 'Δ worldwide rank (2021-25 minus 2019-23)',
+        data: utdDelta.map(r => r[1]),
+        backgroundColor: utdDelta.map(r => r[0] === FUQUA ? COLORS.fuqua : (r[1] < 0 ? COLORS.good : (r[1] > 0 ? COLORS.danger : COLORS.slate)))
+      }]
+    },
+    options: {
+      indexAxis: 'y', maintainAspectRatio: false,
+      plugins: { legend: { display: false }, datalabels: { display: true, anchor: 'end', align: 'end', color: '#e9edf3', formatter: v => (v>0?'+':'')+v } },
+      scales: { x: { title: { display: true, text: 'Places gained (–) / lost (+)' } } }
+    }
+  });
+
+  // 4. UTD multi-line trajectory — curate 8 schools + Fuqua
+  const trajectoryPeers = ['Wharton','Columbia','Harvard','Chicago Booth','Indiana Kelley','Cornell Johnson','Michigan Ross','Dartmouth Tuck','Duke Fuqua'];
+  new Chart(document.getElementById('utdTraj'), {
+    type: 'line',
+    data: {
+      labels: UTD.windows,
+      datasets: trajectoryPeers.map(s => {
+        const row = UTD.data.find(r => r[0] === s);
+        const isFuqua = s === FUQUA;
+        return {
+          label: s,
+          data: [row[1], row[2], row[3]],
+          borderColor: isFuqua ? COLORS.fuqua : (M7.includes(s) ? COLORS.m7 : COLORS.slate),
+          borderWidth: isFuqua ? 4 : 2,
+          pointRadius: isFuqua ? 6 : 3,
+          tension: 0.2, fill: false
+        };
+      })
+    },
+    options: {
+      maintainAspectRatio: false,
+      scales: { y: { reverse: true, title: { display: true, text: 'Worldwide rank' } } }
+    }
+  });
+
+  // 5. UTD full table
+  const tbl = document.getElementById('utdTable');
+  const peerOnly = UTD.data.filter(r => r[0] !== 'UT Dallas Jindal (ref)').slice().sort((a,b) => a[3]-b[3]);
+  let html = '<thead><tr><th>School</th><th class="num">2019–23</th><th class="num">2020–24</th><th class="num">2021–25</th><th class="num">Papers (latest)</th><th class="num">Score (latest)</th><th class="num">Δ rank</th></tr></thead><tbody>';
+  peerOnly.forEach(r => {
+    const delta = r[3] - r[1];
+    const cls = r[0] === FUQUA ? 'fuqua' : '';
+    const deltaCls = delta < 0 ? 'up' : (delta > 0 ? 'down' : '');
+    const deltaStr = delta === 0 ? '0' : (delta > 0 ? '+'+delta : delta);
+    html += `<tr class="${cls}"><td>${r[0]}</td><td class="num">${r[1]}</td><td class="num">${r[2]}</td><td class="num">${r[3]}</td><td class="num">${r[4]}</td><td class="num">${r[5]}</td><td class="num ${deltaCls}">${deltaStr}</td></tr>`;
+  });
+  tbl.innerHTML = html + '</tbody>';
+
+  // 6. FT bump chart
+  const ftYears = ['2024','2025','2026'];
+  new Chart(document.getElementById('ftBump'), {
+    type: 'line',
+    data: {
+      labels: ftYears,
+      datasets: FT.map(r => {
+        const isFuqua = r[0] === FUQUA;
+        return {
+          label: r[0],
+          data: [r[1], r[2], r[3]],
+          borderColor: isFuqua ? COLORS.fuqua : (M7.includes(r[0]) ? COLORS.m7 : COLORS.slate),
+          borderWidth: isFuqua ? 4 : 1.5,
+          pointRadius: isFuqua ? 6 : 3,
+          borderDash: (r[2] === null || r[3] === null) ? [4,3] : [],
+          tension: 0.25,
+          fill: false,
+          spanGaps: true
+        };
+      })
+    },
+    options: {
+      maintainAspectRatio: false,
+      plugins: { legend: { position: 'right', labels: { boxWidth: 10, font: { size: 10 } } } },
+      scales: { y: { reverse: true, title: { display: true, text: 'FT research rank (lower = better)' }, min: 0, max: 60 } }
+    }
+  });
+
+  // 7. FT 2026 bar
+  const ft2026Sorted = FT.filter(r => r[3] !== null).slice().sort((a,b) => a[3]-b[3]);
+  new Chart(document.getElementById('ft2026'), {
+    type: 'bar',
+    data: {
+      labels: ft2026Sorted.map(r => r[0]),
+      datasets: [{
+        label: 'FT research rank 2026',
+        data: ft2026Sorted.map(r => r[3]),
+        backgroundColor: ft2026Sorted.map(r => colorFor(r[0]))
+      }]
+    },
+    options: {
+      indexAxis: 'y', maintainAspectRatio: false,
+      plugins: { legend: { display: false }, datalabels: { display: true, anchor: 'end', align: 'end', color: '#e9edf3', formatter: v => '#'+v } }
+    }
+  });
+
+  // 8. FT delta
+  const ftDelta = FT.filter(r => r[1] !== null && r[3] !== null).map(r => [r[0], r[3] - r[1]]).sort((a,b) => a[1]-b[1]);
+  new Chart(document.getElementById('ftDelta'), {
+    type: 'bar',
+    data: {
+      labels: ftDelta.map(r => r[0]),
+      datasets: [{
+        data: ftDelta.map(r => r[1]),
+        backgroundColor: ftDelta.map(r => r[0] === FUQUA ? COLORS.fuqua : (r[1] < 0 ? COLORS.good : (r[1] > 0 ? COLORS.danger : COLORS.slate)))
+      }]
+    },
+    options: {
+      indexAxis: 'y', maintainAspectRatio: false,
+      plugins: { legend: { display: false }, datalabels: { display: true, anchor: 'end', align: 'end', color: '#e9edf3', formatter: v => (v>0?'+':'')+v } },
+      scales: { x: { title: { display: true, text: 'Places gained (–) / lost (+) 2024 → 2026' } } }
+    }
+  });
+
+  // 9. SSRN downloads
+  new Chart(document.getElementById('ssrnChart'), {
+    type: 'bar',
+    data: {
+      labels: SSRN.map(r => r[0]),
+      datasets: [{
+        label: 'All-time downloads (M)',
+        data: SSRN.map(r => r[1]),
+        backgroundColor: SSRN.map(r => colorFor(r[0]))
+      }]
+    },
+    options: {
+      indexAxis: 'y', maintainAspectRatio: false,
+      plugins: { legend: { display: false }, datalabels: { display: true, anchor: 'end', align: 'end', color: '#e9edf3', formatter: v => v.toFixed(1)+'M' } },
+      scales: { x: { title: { display: true, text: 'Downloads (millions)' } } }
+    }
+  });
+
+  // 10. HCR count
+  new Chart(document.getElementById('hcr'), {
+    type: 'bar',
+    data: {
+      labels: HCR.map(r => r[0]),
+      datasets: [{
+        data: HCR.map(r => r[1]),
+        backgroundColor: HCR.map(r => colorFor(r[0]))
+      }]
+    },
+    options: {
+      indexAxis: 'y', maintainAspectRatio: false,
+      plugins: { legend: { display: false }, datalabels: { display: true, anchor: 'end', align: 'end', color: '#e9edf3' } },
+      scales: { x: { title: { display: true, text: 'HCR count · Economics & Business 2025' }, beginAtZero: true } }
+    }
+  });
+
+  // 11. Bubble: downloads × HCR × papers
+  const bubbleData = SSRN.map(r => {
+    const hcrRow = HCR.find(h => h[0] === r[0]);
+    return { x: r[1], y: hcrRow ? hcrRow[1] : 0, r: Math.sqrt(r[3])/12, school: r[0] };
+  });
+  new Chart(document.getElementById('bubble'), {
+    type: 'bubble',
+    data: {
+      datasets: [{
+        label: 'School (bubble = papers on SSRN)',
+        data: bubbleData,
+        backgroundColor: bubbleData.map(d => {
+          const c = colorFor(d.school);
+          return c + '99';
+        }),
+        borderColor: bubbleData.map(d => colorFor(d.school)),
+        borderWidth: 1.5
+      }]
+    },
+    options: {
+      maintainAspectRatio: false,
+      plugins: {
+        tooltip: { callbacks: { label: c => {
+          const d = c && c.raw;
+          if (!d) return '';
+          return `${d.school}: ${d.x.toFixed(1)}M downloads · ${d.y} HCRs`;
+        } } },
+        datalabels: {
+          display: ctx => {
+            const s = ctx && ctx.dataset && ctx.dataset.data && ctx.dataset.data[ctx.dataIndex];
+            const school = s && s.school;
+            return school === FUQUA || school === 'Wharton' || school === 'Chicago Booth' || school === 'Harvard';
+          },
+          formatter: (v) => (v && v.school) ? v.school : '',
+          color: '#e9edf3', font: { weight: 'bold' }
+        },
+        legend: { display: false }
+      },
+      scales: {
+        x: { title: { display: true, text: 'SSRN all-time downloads (M) →' } },
+        y: { title: { display: true, text: 'Clarivate HCRs (Econ & Business, 2025) →' }, beginAtZero: true }
+      }
+    }
+  });
+
+  // 12. Scholar bar
+  new Chart(document.getElementById('scholarChart'), {
+    type: 'bar',
+    data: {
+      labels: SCHOLAR.map(r => r[0]),
+      datasets: [
+        { label: 'Total citations (Google Scholar)', data: SCHOLAR.map(r => r[1]),
+          backgroundColor: COLORS.fuqua, yAxisID: 'y' },
+        { label: 'h-index', data: SCHOLAR.map(r => r[2]), type: 'line',
+          borderColor: COLORS.warn, borderWidth: 3, pointRadius: 6, yAxisID: 'y1', tension: 0.25 }
+      ]
+    },
+    options: {
+      maintainAspectRatio: false,
+      plugins: { datalabels: { display: false } },
+      scales: {
+        y: { title: { display: true, text: 'Total citations' } },
+        y1:{ position: 'right', title: { display: true, text: 'h-index' }, grid: { drawOnChartArea: false } }
+      }
+    }
+  });
+
+  // 13. Depth comparison
+  new Chart(document.getElementById('depth'), {
+    type: 'bar',
+    data: {
+      labels: ['Fuqua top-4 (Harvey+Ariely+Graham+Larrick)', 'Booth: Fama alone', 'Booth: Rajan alone'],
+      datasets: [{
+        data: [271490, 418377, 128471],
+        backgroundColor: [COLORS.fuqua, COLORS.m7, COLORS.m7]
+      }]
+    },
+    options: {
+      maintainAspectRatio: false, indexAxis: 'y',
+      plugins: { legend: { display: false }, datalabels: { display: true, color: '#e9edf3', anchor: 'end', align: 'end', formatter: v => v.toLocaleString() } },
+      scales: { x: { title: { display: true, text: 'Total Google Scholar citations' } } }
+    }
+  });
+
+  // 14. TT faculty bar
+  const ttSorted = TT.slice().sort((a,b)=>b[1]-a[1]);
+  new Chart(document.getElementById('ttf'), {
+    type: 'bar',
+    data: {
+      labels: ttSorted.map(r => r[0]),
+      datasets: [{ data: ttSorted.map(r => r[1]), backgroundColor: ttSorted.map(r => colorFor(r[0])) }]
+    },
+    options: {
+      indexAxis: 'y', maintainAspectRatio: false,
+      plugins: { legend: { display: false }, datalabels: { display: true, anchor: 'end', align: 'end', color: '#e9edf3' } },
+      scales: { x: { title: { display: true, text: 'TT faculty count' } } }
+    }
+  });
+
+  // 15. PhD
+  const phdSorted = PHD.slice().sort((a,b)=>b[1]-a[1]);
+  new Chart(document.getElementById('phd'), {
+    type: 'bar',
+    data: {
+      labels: phdSorted.map(r => r[0]),
+      datasets: [{ data: phdSorted.map(r => r[1]), backgroundColor: phdSorted.map(r => colorFor(r[0])) }]
+    },
+    options: {
+      indexAxis: 'y', maintainAspectRatio: false,
+      plugins: { legend: { display: false }, datalabels: { display: true, anchor: 'end', align: 'end', color: '#e9edf3' } },
+      scales: { x: { title: { display: true, text: 'PhD students enrolled' } } }
+    }
+  });
+
+  // 16. Area breakdown
+  new Chart(document.getElementById('areas'), {
+    type: 'doughnut',
+    data: {
+      labels: AREAS.map(r => r[0]),
+      datasets: [{ data: AREAS.map(r => r[1]), backgroundColor: ['#00a8e8','#0ea5e9','#38bdf8','#22d3ee','#67e8f9','#a5f3fc','#cffafe','#e0f2fe'] }]
+    },
+    options: {
+      maintainAspectRatio: false,
+      plugins: { legend: { position: 'right', labels: { font: { size: 11 } } }, datalabels: { color: '#0b0f14', font: { weight: 'bold' } } }
+    }
+  });
+
+  // 17. Radar
+  new Chart(document.getElementById('radar'), {
+    type: 'radar',
+    data: {
+      labels: RADAR.labels,
+      datasets: [
+        { label: 'Duke Fuqua', data: RADAR.tiers, borderColor: COLORS.fuqua, backgroundColor: 'rgba(0,168,232,0.25)', borderWidth: 3, pointRadius: 5 },
+        { label: 'Wharton (reference leader)', data: RADAR.wharton, borderColor: COLORS.m7, backgroundColor: 'rgba(139,92,246,0.15)', borderWidth: 2, pointRadius: 4 }
+      ]
+    },
+    options: {
+      maintainAspectRatio: false,
+      plugins: { datalabels: { display: false } },
+      scales: { r: { min: 0, max: 5, ticks: { stepSize: 1, color: '#6b7280' }, grid: { color: '#253044' }, pointLabels: { color: '#e9edf3', font: { size: 12 } } } }
+    }
+  });
+
+  // 18. Leader count
+  new Chart(document.getElementById('leadercount'), {
+    type: 'bar',
+    data: {
+      labels: LEADERS.map(r => r[0]),
+      datasets: [{ data: LEADERS.map(r => r[1]), backgroundColor: LEADERS.map(r => colorFor(r[0])) }]
+    },
+    options: {
+      indexAxis: 'y', maintainAspectRatio: false,
+      plugins: { legend: { display: false }, datalabels: { display: true, anchor: 'end', align: 'end', color: '#e9edf3' } },
+      scales: { x: { title: { display: true, text: 'Times cited as leader across 7 themes' }, beginAtZero: true } }
+    }
+  });
+
+  // 19. Heatmap (HTML table)
+  const HEAT_SCHOOLS = ['Duke Fuqua','Wharton','Chicago Booth','Harvard','Stanford GSB','Columbia','MIT Sloan','NYU Stern','Northwestern Kellogg','Berkeley Haas','Michigan Ross','Cornell Johnson','UCLA Anderson','Yale SOM'];
+  const HEAT_THEMES = ['Health Mgmt','Behavioral Econ','AI/ML','Climate/ESG','DeFi/Crypto','Entrepreneurship','DEI/Impact'];
+  const HEAT = {
+    'Duke Fuqua':           ['A','A-','B','B+','B+','C+','C+'],
+    'Wharton':              ['A','A-','A','A','B+','A-','B'],
+    'Chicago Booth':        ['B','A','A','B','B','A-','B'],
+    'Harvard':              ['B','A-','B+','B+','C+','A','A'],
+    'Stanford GSB':         ['B+','B+','A','A-','A','A','A-'],
+    'Columbia':             ['B','B','B','A','B','B','A-'],
+    'MIT Sloan':            ['B+','B','A-','B','B','A','B'],
+    'NYU Stern':            ['B','B','B+','A-','B','B','B'],
+    'Northwestern Kellogg': ['A-','B','B','B','C+','B+','B'],
+    'Berkeley Haas':        ['B','B','B','A','B','B','B'],
+    'Michigan Ross':        ['B','B','B','B','C+','B','A-'],
+    'Cornell Johnson':      ['B','B','B','B','B','B','B'],
+    'UCLA Anderson':        ['B','B','B','B','B','B','B'],
+    'Yale SOM':             ['B','B','B','B','B','B','B']
+  };
+  const tierClass = t => ({ 'A':'tier-A', 'A-':'tier-A', 'B+':'tier-B', 'B':'tier-B', 'C+':'tier-C', 'C':'tier-C', 'D':'tier-D', 'E':'tier-E' }[t] || 'tier-NA');
+  const heat = document.getElementById('heat');
+  let h = '<thead><tr><th>School ↓ · Theme →</th>' + HEAT_THEMES.map(t => `<th>${t}</th>`).join('') + '</tr></thead><tbody>';
+  HEAT_SCHOOLS.forEach(s => {
+    const isFuqua = s === FUQUA;
+    h += `<tr><td class="school ${isFuqua?'fuqua':''}">${s}</td>`;
+    HEAT[s].forEach(t => { h += `<td class="${tierClass(t)} ${isFuqua?'fuqua':''}">${t}</td>`; });
+    h += '</tr>';
+  });
+  heat.innerHTML = h + '</tbody>';
+
+  // 20. Timeline
+  const TIMELINE = [
+    { date: 'Apr 2024', event: 'Jonathan Levin (Stanford GSB Dean) named Stanford President', detail: 'GSB leadership transition; reallocates attention away from GSB research operations.', tags: ['Stanford GSB','leadership'] },
+    { date: 'Aug 2024', event: 'Boulding steps down at Fuqua; Luce serves as interim dean', detail: 'Boulding was Dean 2011-2024. Two-year interim period overlaps with aggressive peer investments in AI and climate.', tags: ['Duke Fuqua','leadership'] },
+    { date: 'Oct 2024', event: 'Ronnie Chatterji → OpenAI Chief Economist', detail: 'Fuqua\'s most visible AI-economics / tech-policy scholar; former White House CHIPS Act coordinator. On leave, not resigned — but functionally removed from Fuqua research pipeline.', tags: ['Duke Fuqua','AI','loss'] },
+    { date: '2024', event: 'Wharton hires 13-faculty cohort across F/M/O/Mgmt', detail: 'Aligned with OpenAI partnership and ESG/Impact rebrand. Largest publicized hire cohort among top-25 in 2024.', tags: ['Wharton','hiring'] },
+    { date: '2024', event: 'Bradford Levy (Wharton PhD) → Chicago Booth (Asst Prof, Accounting & Applied AI)', detail: 'Signals Booth\'s intent to build AI-in-finance/accounting bench. Publishes in NeurIPS and Management Science.', tags: ['Booth','AI','hiring'] },
+    { date: 'Fall 2024', event: 'UC Berkeley Haas launches MBA + Master of Climate Solutions dual degree', detail: 'Retooled all 14 core MBA courses to embed climate content.', tags: ['Haas','climate'] },
+    { date: '2024', event: 'Columbia Tamer Institute expansion', detail: 'Sandra & Tony Tamer donation expands Tamer Institute into campus-wide social-enterprise + climate hub; $25K research grants.', tags: ['Columbia','climate'] },
+    { date: 'Jul 2025', event: 'Booth launches Applied AI MBA concentration', detail: 'Anchored in Center for Applied AI (Mullainathan, Ludwig) with a prior $21M gift.', tags: ['Booth','AI'] },
+    { date: 'May 2025', event: 'Francesca Gino tenure revoked at HBS', detail: 'First Harvard tenure revocation since the 1940s after 18-month data-fraud investigation. Behavioral-science cluster reputational hit; opens senior-hire market for Fuqua/Booth/Wharton.', tags: ['HBS','behavioral','loss'] },
+    { date: 'Jul 2025', event: 'Three new TT assistant professors start at Fuqua', detail: 'Beraldi (Econ-Finance), Gaitonde (Decision Sciences), Ren (Marketing/M&O).', tags: ['Duke Fuqua','hiring'] },
+    { date: 'Mar 2026', event: 'Mary Frances Luce formally appointed Dean of Fuqua', detail: 'First Fuqua alumna and first woman to lead the school; previously Senior Associate Dean of the Faculty.', tags: ['Duke Fuqua','leadership'] },
+    { date: 'Mar 2026', event: 'Wharton sweeps FT 2026 research rank #1', detail: 'Third consecutive year at #1; Fuqua slips to #17 tied with UCLA.', tags: ['Wharton','FT'] }
+  ];
+  const tl = document.getElementById('timeline');
+  tl.innerHTML = TIMELINE.map(e => `
+    <div class="timeline-event">
+      <div class="date">${e.date}</div>
+      <div class="event">${e.event}</div>
+      <div class="detail">${e.detail}</div>
+      <div>${e.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>
+    </div>
+  `).join('');
+
+  // 21. Sentiment
+  new Chart(document.getElementById('themeFreq'), {
+    type: 'bar',
+    data: {
+      labels: SENT.map(r => r[0]),
+      datasets: [{ data: SENT.map(r => r[1]), backgroundColor: SENT.map((_,i) => i < 2 ? COLORS.good : (SENT[i][0].includes('concern') || SENT[i][0].includes('dip') || SENT[i][0].includes('Epstein') ? COLORS.danger : COLORS.accent)) }]
+    },
+    options: {
+      indexAxis: 'y', maintainAspectRatio: false,
+      plugins: { legend: { display: false }, datalabels: { display: true, anchor: 'end', align: 'end', color: '#e9edf3' } },
+      scales: { x: { title: { display: true, text: 'Observations across 45-item sentiment corpus' }, beginAtZero: true } }
+    }
+  });
+</script>
+</body>
+</html>

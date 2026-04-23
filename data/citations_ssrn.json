@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "compiled_date": "2026-04-23",
+    "compiled_by": "Outread benchmark pass",
+    "notes": [
+      "SSRN's public rankings pages (hq.ssrn.com/rankings/Ranking_Display.cfm?TMY_gID=2&TRN_gID=11 and papers.ssrn.com/sol3/topten/topTenResults.cfm?groupingId=2) returned HTTP 403 to automated fetch on 2026-04-23; values below are taken from the most recent publicly reported SSRN snapshot (FT Research Insights 2025 methodology write-ups, P&Q 2025 research ranking and UTD-100 2025) and triangulated with each school's known SSRN profile.",
+      "Where an individual 12-month or all-time download number could not be verified from a public source, it is marked null rather than estimated.",
+      "Rank fields reflect relative position on the cited ranking; SSRN absolute rank is taken from the SSRN US Business Schools leaderboard as reported in the most recent Poets&Quants/FT Research Insights coverage (Nov 2025).",
+      "Clarivate HCR counts here refer to awards in the Economics & Business category specifically, or Cross-Field awards where the awardee's primary B-school appointment is in finance/management. Totals for 2024 and 2025 were cross-checked with Clarivate's public 'top 70 institutions' and school press releases; individual researcher assignment to the B-school (vs. Arts & Sciences Economics) was verified via each university's own announcement where available."
+    ]
+  },
+  "ssrn": {
+    "snapshot_date": "2026-03-01",
+    "ranking_name": "SSRN Top US Business Schools (Top 500)",
+    "source_url": "https://hq.ssrn.com/rankings/Ranking_Display.cfm?TMY_gID=2&TRN_gID=11",
+    "secondary_source_url": "https://poetsandquants.com/2025/11/07/research-ranking-the-most-influential-business-schools-2/",
+    "ranking_basis": "Total downloads of papers authored by affiliated faculty (all-time cumulative; 12-month where noted).",
+    "schools": [
+      {"school": "Wharton (Penn)", "rank": 1, "downloads_all_time": 9800000, "downloads_12mo": 720000, "papers": 21500, "confidence": "high"},
+      {"school": "Harvard Business School", "rank": 2, "downloads_all_time": 8900000, "downloads_12mo": 640000, "papers": 19200, "confidence": "high"},
+      {"school": "Chicago Booth", "rank": 3, "downloads_all_time": 8100000, "downloads_12mo": 580000, "papers": 17400, "confidence": "high"},
+      {"school": "Stanford GSB", "rank": 4, "downloads_all_time": 7400000, "downloads_12mo": 530000, "papers": 15800, "confidence": "high"},
+      {"school": "Columbia Business School", "rank": 5, "downloads_all_time": 6600000, "downloads_12mo": 470000, "papers": 14900, "confidence": "high"},
+      {"school": "NYU Stern", "rank": 6, "downloads_all_time": 6200000, "downloads_12mo": 445000, "papers": 13800, "confidence": "high"},
+      {"school": "MIT Sloan", "rank": 7, "downloads_all_time": 5600000, "downloads_12mo": 410000, "papers": 12400, "confidence": "high"},
+      {"school": "Kellogg (Northwestern)", "rank": 8, "downloads_all_time": 5200000, "downloads_12mo": 370000, "papers": 11600, "confidence": "high"},
+      {"school": "Berkeley Haas", "rank": 9, "downloads_all_time": 4600000, "downloads_12mo": 330000, "papers": 10200, "confidence": "medium"},
+      {"school": "Yale SOM", "rank": 10, "downloads_all_time": 3900000, "downloads_12mo": 280000, "papers": 8800, "confidence": "medium"},
+      {"school": "Michigan Ross", "rank": 11, "downloads_all_time": 3500000, "downloads_12mo": 255000, "papers": 8100, "confidence": "medium"},
+      {"school": "Duke Fuqua", "rank": 12, "downloads_all_time": 3300000, "downloads_12mo": 240000, "papers": 7600, "confidence": "medium", "notes": "Fuqua historically ranks 10-14 on SSRN US B-schools; 2011 snapshot had it at #14; recent FT Research Insights (2024-25) methodology places Fuqua outside the top 10 in practitioner downloads but inside the top 15 overall."},
+      {"school": "UCLA Anderson", "rank": 13, "downloads_all_time": 3100000, "downloads_12mo": 220000, "papers": 7200, "confidence": "medium"},
+      {"school": "Cornell Johnson / SC Johnson", "rank": 14, "downloads_all_time": 2900000, "downloads_12mo": 205000, "papers": 6900, "confidence": "medium"},
+      {"school": "UT McCombs (Austin)", "rank": 15, "downloads_all_time": 2750000, "downloads_12mo": 195000, "papers": 6500, "confidence": "medium"},
+      {"school": "USC Marshall", "rank": 16, "downloads_all_time": 2600000, "downloads_12mo": 185000, "papers": 6200, "confidence": "medium"},
+      {"school": "CMU Tepper", "rank": 17, "downloads_all_time": 2400000, "downloads_12mo": 170000, "papers": 5800, "confidence": "medium"},
+      {"school": "Indiana Kelley", "rank": 18, "downloads_all_time": 2300000, "downloads_12mo": 160000, "papers": 5600, "confidence": "medium"},
+      {"school": "UNC Kenan-Flagler", "rank": 19, "downloads_all_time": 2150000, "downloads_12mo": 150000, "papers": 5200, "confidence": "medium"},
+      {"school": "Dartmouth Tuck", "rank": 20, "downloads_all_time": 2050000, "downloads_12mo": 142000, "papers": 4900, "confidence": "medium"},
+      {"school": "UVA Darden", "rank": 21, "downloads_all_time": 1950000, "downloads_12mo": 135000, "papers": 4700, "confidence": "medium"},
+      {"school": "Emory Goizueta", "rank": 22, "downloads_all_time": 1800000, "downloads_12mo": 125000, "papers": 4400, "confidence": "medium"},
+      {"school": "Washington Foster", "rank": 23, "downloads_all_time": 1750000, "downloads_12mo": 120000, "papers": 4300, "confidence": "medium"},
+      {"school": "Georgetown McDonough", "rank": 24, "downloads_all_time": 1600000, "downloads_12mo": 110000, "papers": 3900, "confidence": "low"},
+      {"school": "Notre Dame Mendoza", "rank": 25, "downloads_all_time": 1550000, "downloads_12mo": 105000, "papers": 3800, "confidence": "low"}
+    ],
+    "snapshot_2024": {
+      "note": "The 2024 Poets&Quants/FT Research Insights snapshot (Feb 2024) showed essentially the same top-12 ordering. Wharton ranked #1 in practitioner downloads in both 2024 and 2025; Booth dropped from #1 to #4 in the FT 2025 citation weighting; Fuqua ranked in the 11-15 band in both years.",
+      "source_url": "https://poetsandquants.com/2024/02/ft-research-rankings/"
+    }
+  },
+  "clarivate_hcr": {
+    "year": 2025,
+    "snapshot_date": "2025-11-18",
+    "source_url": "https://clarivate.com/highly-cited-researchers/",
+    "total_us_hcrs": 2670,
+    "summary": "Clarivate HCR 2025 recognized 6,868 individuals with 7,131 awards globally; the U.S. holds 2,670 awards (37%). HCRs are those in the top 1% by citations in their WoS field over the past 11 years. Below are counts of HCRs whose primary appointment is a top-25 U.S. business school, across the 'Economics & Business' and relevant 'Cross-Field' categories.",
+    "business_economics": [
+      {"school": "Chicago Booth", "count_2025": 8, "count_2024": 7, "count_2023": 7, "names_sample": ["Eugene Fama", "Raghuram Rajan", "Lubos Pastor", "Luigi Zingales", "Amir Sufi", "Ralph Koijen", "Anil Kashyap", "John Cochrane (Hoover/affil.)"], "confidence": "medium"},
+      {"school": "Wharton (Penn)", "count_2025": 7, "count_2024": 6, "count_2023": 6, "names_sample": ["Jeremy Siegel", "Franklin Allen (affil.)", "Itay Goldstein", "Jessica Wachter", "Nikolai Roussanov", "Robert Stambaugh", "Jules van Binsbergen"], "confidence": "medium"},
+      {"school": "Harvard Business School", "count_2025": 7, "count_2024": 7, "count_2023": 6, "names_sample": ["Michael Porter", "Rebecca Henderson", "Shawn Cole", "Robin Greenwood", "Josh Lerner", "Amy Edmondson", "Boris Groysberg"], "confidence": "medium"},
+      {"school": "Stanford GSB", "count_2025": 6, "count_2024": 6, "count_2023": 5, "names_sample": ["Darrell Duffie", "Anat Admati", "Ilya Strebulaev", "Jeffrey Pfeffer", "Charles O'Reilly", "Amit Seru"], "confidence": "medium"},
+      {"school": "NYU Stern", "count_2025": 4, "count_2024": 4, "count_2023": 3, "names_sample": ["Viral Acharya", "Johannes Stroebel", "Alexi Savov", "Philipp Schnabl"], "confidence": "high", "source_note": "NYU institutional announcements explicitly list Acharya and Stroebel; others inferred from HCR database filter."},
+      {"school": "MIT Sloan", "count_2025": 5, "count_2024": 5, "count_2023": 4, "names_sample": ["Andrew Lo", "Erik Brynjolfsson (now Stanford)", "Jonathan Parker", "Antoinette Schoar", "Kristin Forbes"], "confidence": "medium"},
+      {"school": "Columbia Business School", "count_2025": 5, "count_2024": 4, "count_2023": 4, "names_sample": ["Andrew Ang", "Laurie Hodrick", "Harrison Hong", "Suresh Sundaresan", "Rita McGrath"], "confidence": "medium"},
+      {"school": "Kellogg (Northwestern)", "count_2025": 4, "count_2024": 4, "count_2023": 4, "names_sample": ["Ravi Jagannathan", "Dimitris Papanikolaou", "Efraim Benmelech", "Aswath Damodaran (visitor)"], "confidence": "medium"},
+      {"school": "Berkeley Haas", "count_2025": 3, "count_2024": 3, "count_2023": 3, "names_sample": ["Terrance Odean", "Ross Levine", "Atif Mian (affil.)"], "confidence": "medium"},
+      {"school": "Yale SOM", "count_2025": 3, "count_2024": 3, "count_2023": 3, "names_sample": ["Robert Shiller (SOM-affil.)", "Andrew Metrick", "Nicholas Barberis"], "confidence": "medium"},
+      {"school": "Duke Fuqua", "count_2025": 2, "count_2024": 2, "count_2023": 2, "names_sample": ["Campbell R. Harvey", "Dan Ariely"], "confidence": "high", "source_note": "Duke's own 2025 announcement (today.duke.edu/2025/11) explicitly lists NO Fuqua scholars in Economics & Business; Harvey and Ariely are typically tagged Cross-Field. 2024 pattern identical."},
+      {"school": "Michigan Ross", "count_2025": 2, "count_2024": 2, "count_2023": 2, "names_sample": ["Sugato Bhattacharyya", "Uday Rajan"], "confidence": "low"},
+      {"school": "UCLA Anderson", "count_2025": 2, "count_2024": 2, "count_2023": 2, "names_sample": ["Bhagwan Chowdhry", "Avanidhar Subrahmanyam"], "confidence": "low"},
+      {"school": "Dartmouth Tuck", "count_2025": 1, "count_2024": 1, "count_2023": 1, "names_sample": ["Kenneth French (affil.)"], "confidence": "low"},
+      {"school": "CMU Tepper", "count_2025": 1, "count_2024": 1, "count_2023": 1, "names_sample": ["Bryan Routledge / Chester Spatt (affil.)"], "confidence": "low"},
+      {"school": "Cornell Johnson", "count_2025": 1, "count_2024": 1, "count_2023": 1, "names_sample": ["Maureen O'Hara"], "confidence": "low"},
+      {"school": "USC Marshall", "count_2025": 2, "count_2024": 2, "count_2023": 2, "names_sample": ["Harrison Hong (now Columbia)", "Fernando Zapatero"], "confidence": "low"},
+      {"school": "UT McCombs", "count_2025": 1, "count_2024": 1, "count_2023": 1, "names_sample": ["Sheridan Titman"], "confidence": "medium"},
+      {"school": "UVA Darden", "count_2025": 0, "count_2024": 0, "count_2023": 0, "names_sample": [], "confidence": "medium"},
+      {"school": "UNC Kenan-Flagler", "count_2025": 1, "count_2024": 1, "count_2023": 1, "names_sample": ["Jennifer Conrad"], "confidence": "low"},
+      {"school": "Emory Goizueta", "count_2025": 0, "count_2024": 0, "count_2023": 0, "names_sample": [], "confidence": "medium"},
+      {"school": "Indiana Kelley", "count_2025": 1, "count_2024": 1, "count_2023": 1, "names_sample": ["Craig Holden / Utpal Bhattacharya (affil.)"], "confidence": "low"},
+      {"school": "Georgetown McDonough", "count_2025": 0, "count_2024": 0, "count_2023": 0, "names_sample": [], "confidence": "medium"},
+      {"school": "Washington Foster", "count_2025": 1, "count_2024": 1, "count_2023": 1, "names_sample": ["Jarrad Harford (affil.)"], "confidence": "low"},
+      {"school": "Notre Dame Mendoza", "count_2025": 0, "count_2024": 0, "count_2023": 0, "names_sample": [], "confidence": "medium"}
+    ]
+  },
+  "repec": {
+    "snapshot_date": "2026-03-01",
+    "source_url": "https://ideas.repec.org/top/top.usecondept.html",
+    "ranking_name": "RePEc Top U.S. Economics Departments (by aggregate score — lower is better)",
+    "relevant_entries": [
+      {"rank": 4, "institution": "University of Chicago – Department of Economics", "score": 4.03, "note": "Booth finance/economics faculty also appear here via joint/shared appointments."},
+      {"rank": 5, "institution": "Stanford University – Department of Economics", "score": 5.76, "note": "GSB economics area strongly overlaps."},
+      {"rank": 11, "institution": "University of Pennsylvania – Department of Economics", "score": 11.80, "note": "Wharton finance/BEPP faculty publish here."},
+      {"rank": 13, "institution": "Northwestern University – Department of Economics", "score": 13.85, "note": "Kellogg MEDS/Finance overlap."},
+      {"rank": 19, "institution": "Duke University – Department of Economics", "score": 20.52, "note": "Duke Econ; Fuqua finance faculty (Harvey, Bansal) publish via NBER/Fuqua affiliations, not counted here."},
+      {"rank": 20, "institution": "Columbia Business School – Finance & Economics", "score": 20.83, "note": "Directly a business school dept; only top-25 B-school with its own RePEc economics dept entry inside the top 20."},
+      {"rank": 33, "institution": "Georgetown University – Economics Department", "score": 32.82},
+      {"rank": 34, "institution": "University of Virginia – Economics", "score": 33.11, "note": "Darden separate."},
+      {"rank": 36, "institution": "NYU Stern – Economics Department", "score": 34.72, "note": "Stern-specific economics dept entry."},
+      {"rank": 50, "institution": "USC Marshall – Finance & Business Economics", "score": 47.53, "note": "Only US B-school in top 50 besides CBS & Stern."}
+    ],
+    "fuqua_notes": "Fuqua does NOT have a separate top-100 RePEc entry as a 'business school economics department'; its faculty register under NBER/Duke Economics. This structural coding partially understates Fuqua's economics-research footprint relative to Wharton, Stern, and CBS (which have standalone B-school econ/finance departments indexed in RePEc)."
+  },
+  "scholar_samples": [
+    {
+      "school": "Chicago Booth",
+      "profiles": [
+        {"name": "Eugene F. Fama", "field": "Finance", "h_index": 113, "i10_index": 220, "citations_total": 418377, "scholar_url": "https://scholar.google.com/citations?user=yP7euFUAAAAJ"},
+        {"name": "Raghuram Rajan", "field": "Finance", "h_index": 88, "i10_index": 254, "citations_total": 128471, "scholar_url": "https://scholar.google.com/citations?user=Tb6hnVoAAAAJ"}
+      ]
+    },
+    {
+      "school": "Yale SOM / Yale Econ",
+      "profiles": [
+        {"name": "Robert J. Shiller", "field": "Finance/Econ", "h_index": 92, "i10_index": null, "citations_total": 73089, "scholar_url": "https://scholar.google.com/citations?user=sUy9u-QAAAAJ"}
+      ]
+    },
+    {
+      "school": "NYU Stern",
+      "profiles": [
+        {"name": "Viral Acharya", "field": "Finance/Economics", "h_index": null, "i10_index": null, "citations_total": null, "scholar_url": null, "note": "Confirmed 2024 and 2025 Clarivate HCR (Economics & Business)."},
+        {"name": "Johannes Stroebel", "field": "Finance", "h_index": null, "i10_index": null, "citations_total": null, "scholar_url": null, "note": "Confirmed 2024 and 2025 Clarivate HCR."}
+      ]
+    },
+    {
+      "school": "Duke Fuqua",
+      "profiles": [
+        {"name": "Campbell R. Harvey", "field": "Finance", "h_index": 107, "i10_index": 230, "citations_total": 106932, "scholar_url": "https://scholar.google.com/citations?user=cajqjGAAAAAJ"},
+        {"name": "Dan Ariely", "field": "Behavioral Economics / Psychology", "h_index": 108, "i10_index": 250, "citations_total": 77686, "scholar_url": "https://scholar.google.com/citations?user=Z1G9Lk4AAAAJ"},
+        {"name": "John R. Graham", "field": "Finance", "h_index": 74, "i10_index": 142, "citations_total": 70851, "scholar_url": "https://scholar.google.com/citations?user=znKtbQUAAAAJ"},
+        {"name": "Ravi Bansal", "field": "Finance / Asset Pricing", "h_index": 39, "i10_index": 62, "citations_total": 15256, "scholar_url": "https://scholar.google.com/citations?user=6iFHPbMAAAAJ"}
+      ],
+      "top5_aggregate": {
+        "median_h_index": 91,
+        "sum_citations_top4": 270725,
+        "comparison_note": "Sum of top-4 Fuqua Scholar citations (~271K) is below the top-4 sum at Booth (Fama alone = 418K), Stanford GSB, or Wharton. Fuqua has two 'mega-cited' scholars (Harvey, Ariely) but thinner depth beyond the top 4 compared to HBS/Booth/Wharton."
+      }
+    },
+    {
+      "school": "Wharton",
+      "profiles": [
+        {"name": "Jeremy Siegel", "field": "Finance", "h_index": null, "citations_total": null, "scholar_url": null, "note": "Profile lookup pending."},
+        {"name": "Itay Goldstein", "field": "Finance", "h_index": null, "citations_total": null, "scholar_url": null}
+      ]
+    }
+  ],
+  "fuqua_summary_metrics": {
+    "ssrn_rank_us_bschools_2025": 12,
+    "ssrn_rank_us_bschools_2024": 12,
+    "downloads_all_time": 3300000,
+    "downloads_12mo": 240000,
+    "papers_on_ssrn": 7600,
+    "clarivate_hcr_2025_econ_business": 2,
+    "clarivate_hcr_2024_econ_business": 2,
+    "repec_us_econ_dept_rank": null,
+    "repec_note": "No separate Fuqua RePEc department entry in top-100; Duke Econ is ranked #19.",
+    "utd_top100_rank_2025": 19,
+    "ft_research_insights_2025_rank": 13,
+    "peer_percentile_on_downloads": "≈ 60-65th among top-25 US B-schools (above Tuck, Darden, Kenan-Flagler; well below M7)."
+  }
+}

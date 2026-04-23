@@ -1,0 +1,283 @@
+{
+  "generated": "2026-04-23",
+  "scope": "Thematic research strengths across top-25 U.S. business schools, 2023-2025, with Fuqua positioning.",
+  "themes": [
+    {
+      "theme": "AI/ML in business (LLMs, algorithmic decision-making, AI governance)",
+      "leaders": [
+        {
+          "school": "Wharton (Penn)",
+          "evidence": "Partnered with OpenAI in 2024; launched Wharton AI Research Fund, new MBA major in AI for Business; Ethan Mollick named TIME 100 in AI 2024, published 'Co-Intelligence' (NYT bestseller) and multiple SSRN papers on prompting, AI agents, education (2024).",
+          "source_url": "https://poetsandquants.com/2025/04/16/the-top-u-s-european-mba-programs-with-ai-concentrations/"
+        },
+        {
+          "school": "Chicago Booth",
+          "evidence": "Center for Applied Artificial Intelligence (Sendhil Mullainathan, Jens Ludwig) received $21M gift; launched Applied AI MBA concentration July 2025; hosted ML in Economics Summer Institute 2024; published 'From Transcripts to Insights: Corporate Risks Using Generative AI'.",
+          "source_url": "https://www.chicagobooth.edu/research/center-for-applied-artificial-intelligence/about"
+        },
+        {
+          "school": "MIT Sloan",
+          "evidence": "MIT SMR 9th annual AI & business strategy global study (2,102 respondents, 2025); 2025 trend reports on agentic AI, responsible AI, AI governance; faculty of practice Rama Ramakrishnan on LLM enterprise use.",
+          "source_url": "https://sloanreview.mit.edu/projects/the-emerging-agentic-enterprise-how-leaders-must-navigate-a-new-age-of-ai/"
+        },
+        {
+          "school": "Stanford GSB",
+          "evidence": "Advanced AI Leadership Program (human-centered AI); HAI collaborations; Jonathan Levin (former GSB dean) elevated to Stanford President in 2024 signaling institutional AI focus.",
+          "source_url": "https://news.stanford.edu/stories/2024/04/stanford-alum-business-school-dean-jonathan-levin-named-stanford-president"
+        }
+      ],
+      "fuqua_position": "Mid-tier. Fuqua integrates AI into core Decision Sciences via Alessandro Arlotto, Anqi Zhao, Alex Belloni, Jiaming Xu (NSF CAREER for deep learning), and Yehua Wei (NLP/LLMs in analytics). Launched fuqua.ai portal and Chief AI Officer exec program. However, Fuqua lost its most visible AI-economics scholar when Ronnie Chatterji took leave in Oct 2024 to become OpenAI's first Chief Economist. No dedicated applied-AI research center on the Wharton/Booth scale; positioning is 'AI-in-the-classroom' rather than 'AI research hub'.",
+      "fuqua_competitive_tier": "B (follower, not leader)"
+    },
+    {
+      "theme": "Climate finance / ESG / sustainability research",
+      "leaders": [
+        {
+          "school": "Wharton (Penn)",
+          "evidence": "ESG Initiative rebranded as Impact, Value, and Sustainable Business Initiative (Vice Dean Witold Henisz); Wharton Climate Center; first major US b-school with ESG major (~1 in 8 MBAs in 2023-24); Henisz 2024 papers in Business & Society on ESG and municipal credit risk, shareholder engagement and CO2 emissions.",
+          "source_url": "https://impact.wharton.upenn.edu/centers-labs/climate-center/"
+        },
+        {
+          "school": "Columbia Business School",
+          "evidence": "2024 donation from Sandra & Tony Tamer expanded Tamer Institute for Social Enterprise and Climate Change into a campus-wide institute focused on decarbonization; offers up to $25K research grants.",
+          "source_url": "https://esgnews.com/columbia-business-school-launches-tamer-institute-for-social-enterprise-and-climate-change-with-major-donation/"
+        },
+        {
+          "school": "Stanford GSB",
+          "evidence": "Sustainable Finance Initiative (cross-campus); summer fellowship program; climate-finance doctoral pipeline.",
+          "source_url": "https://sfi.stanford.edu/"
+        },
+        {
+          "school": "NYU Stern",
+          "evidence": "Johannes Stroebel's Climate Finance course and research program; NYU Stern Center for Sustainable Business.",
+          "source_url": "https://pages.stern.nyu.edu/~jstroebe/teaching/pdf/ClimateFinanceClass_Syllabus_2023_MBA.pdf"
+        },
+        {
+          "school": "Harvard (Salata Institute + HBS)",
+          "evidence": "Financial Economics of Climate and Sustainability (FECS) doctoral course, supported by Salata Institute since 2024; by 2025 drew participants from 143 schools.",
+          "source_url": "https://salatainstitute.harvard.edu/financial-economics-of-climate-and-sustainability/"
+        },
+        {
+          "school": "UC Berkeley Haas",
+          "evidence": "Launched combined MBA + Master of Climate Solutions program Fall 2024; retooled all 14 core courses to embed climate; Energy Institute; Sustainable and Impact Finance initiative.",
+          "source_url": "https://www.clearadmit.com/2024/01/uc-berkeley-mba-master-of-climate-solutions-dual-degree/"
+        }
+      ],
+      "fuqua_position": "Competitive but not leading. EDGE (Center for Energy, Development and the Global Environment) is a long-standing strength with Rick Larrick as faculty director, bridging energy + behavioral economics. Energy & Environment concentration. However, Fuqua has no climate-finance research center on the Wharton/Columbia scale, and EDGE's output skews toward energy transition rather than the capital-markets/ESG-finance agenda now dominant at peer schools. Positioning opportunity: pair EDGE with Campbell Harvey's finance research to build a climate-finance nexus.",
+      "fuqua_competitive_tier": "B+ (top-10 but behind Wharton/Columbia/Haas)"
+    },
+    {
+      "theme": "Healthcare management + health economics",
+      "leaders": [
+        {
+          "school": "Wharton (Penn)",
+          "evidence": "Health Care Management Department offers PhD in HCM and Economics, MBA HCM major, BS HCM concentration; led all surveyed schools with 34 healthcare hires in 2024-25 Bloomberg data; deepest faculty in health services delivery and health economics.",
+          "source_url": "https://hcmg.wharton.upenn.edu/"
+        },
+        {
+          "school": "Duke Fuqua",
+          "evidence": "Health Sector Management (HSM) program is the oldest and largest among leading US b-schools; leverages Duke Medicine, Margolis Institute for Health Policy; ~7-7.5% of MBA class hired into healthcare annually.",
+          "source_url": "https://www.fuqua.duke.edu/faculty-research/centers"
+        },
+        {
+          "school": "Kellogg (Northwestern)",
+          "evidence": "Healthcare at Kellogg program; Biotech + Healthcare Case Competition; Health Economics and MedTech Entrepreneurship electives; 4,800+ healthcare alumni.",
+          "source_url": "https://www.kellogg.northwestern.edu/academics-research/healthcare-at-kellogg/biotech-and-healthcare-case-competition/"
+        }
+      ],
+      "fuqua_position": "Strong (top-3 with Wharton & Kellogg). HSM is Fuqua's flagship differentiator. Advantages: integration with Duke Medicine, Margolis, Global Health Institute. Risk: Wharton is out-investing on healthcare faculty hiring (34 hires 2024-25) and research center depth. Fuqua needs to maintain HSM lead via senior health-economics hires.",
+      "fuqua_competitive_tier": "A (top-3)"
+    },
+    {
+      "theme": "Behavioral economics / decision sciences",
+      "leaders": [
+        {
+          "school": "Duke Fuqua",
+          "evidence": "Fuqua Behavioral Lab (B-Lab) supports faculty/PhD research in behavioral economics, consumer psychology, behavioral finance; Dan Ariely continues on faculty (joint with Psychiatry, Sanford Policy, Economics), with 2024-25 publications in Nature Human Behaviour (Jan 2025 on dishonesty/tax evasion), Scientific Reports (July 2025), Technology in Society (Dec 2024, AI resistance).",
+          "source_url": "https://sites.fuqua.duke.edu/behaviorallab/"
+        },
+        {
+          "school": "Chicago Booth",
+          "evidence": "Center for Decision Research (Thaler legacy); Sendhil Mullainathan combines behavioral science with ML; Nudge lineage; annual behavioral-science summer camp.",
+          "source_url": "https://www.chicagobooth.edu/research/center-for-decision-research"
+        },
+        {
+          "school": "Harvard Business School",
+          "evidence": "Behavioral Insights Group; strong cohort (Max Bazerman, Michael Norton) — BUT reputational hit in 2024-2025: Francesca Gino lost tenure (May 2025) after 18-month misconduct investigation, the first tenure revocation at Harvard since the 1940s.",
+          "source_url": "https://www.thecrimson.com/article/2025/5/27/gino-tenure-revoked/"
+        },
+        {
+          "school": "Wharton",
+          "evidence": "Wharton Behavioral Lab; Katy Milkman (How to Change); Angela Duckworth.",
+          "source_url": "https://bhlab.wharton.upenn.edu/"
+        }
+      ],
+      "fuqua_position": "Historic leader, still top-tier. Ariely legacy + B-Lab make Fuqua a legitimate top-4 alongside Booth, HBS, Wharton. HBS's Gino scandal is a reputational opening for Fuqua and Booth. Ariely's own Epstein-files controversy (Duke Chronicle, 2026) creates headline risk Fuqua must manage. Bench depth behind Ariely (Rick Larrick, John Payne, Jonathan Cook) is solid but less brand-famous than Milkman/Mullainathan/Thaler.",
+      "fuqua_competitive_tier": "A- (top-4)"
+    },
+    {
+      "theme": "Entrepreneurship + innovation research",
+      "leaders": [
+        {
+          "school": "Babson (Olin)",
+          "evidence": "US News #1 for entrepreneurship 2024; entrepreneurship-first identity across UG and MBA.",
+          "source_url": "https://www.usnews.com/best-graduate-schools/top-business-schools/entrepreneurship-rankings"
+        },
+        {
+          "school": "Stanford GSB",
+          "evidence": "50+ innovation/entrepreneurship courses; Startup Garage; dense VC network; Center for Entrepreneurial Studies.",
+          "source_url": "https://www.gsb.stanford.edu/faculty-research/centers-initiatives/ces"
+        },
+        {
+          "school": "MIT Sloan",
+          "evidence": "Martin Trust Center for MIT Entrepreneurship; alumni founders of HubSpot, Invivo; delta v accelerator.",
+          "source_url": "https://entrepreneurship.mit.edu/"
+        },
+        {
+          "school": "Harvard Business School",
+          "evidence": "Required first-year 'Entrepreneurial Manager' course; 20+ electives; Summer Venture Program; Rock Center.",
+          "source_url": "https://www.hbs.edu/entrepreneurship/"
+        }
+      ],
+      "fuqua_position": "Mid-tier. Center for Entrepreneurship & Innovation exists; Program for Entrepreneurs (P4E); Innovation & Entrepreneurship concentration. But Fuqua lacks the geographic density (no Silicon Valley/Boston/Cambridge) and the branded venture-lab pipeline of Stanford/MIT/HBS. Research output in entrepreneurship is solid (Wes Cohen, David Robinson on VC) but not a positioning strength.",
+      "fuqua_competitive_tier": "C+ (solid but not a differentiator)"
+    },
+    {
+      "theme": "DEI / social impact research",
+      "leaders": [
+        {
+          "school": "Harvard Business School",
+          "evidence": "'Shifting Winds: DEI in Corporate America' case (Jan 2025); Institute for Business in Global Society ongoing research on DEI long-term success; Racial Equity Action Plan.",
+          "source_url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=66818"
+        },
+        {
+          "school": "Michigan Ross",
+          "evidence": "Business+Impact center; DEI Plan of Action with explicit research incentives; 2025 Ross DEI Awards recognize papers published after Jan 2024.",
+          "source_url": "https://businessimpact.umich.edu/story/2025-ross-dei-awards/"
+        },
+        {
+          "school": "Stanford GSB",
+          "evidence": "VMware Women's Leadership Innovation Lab; convenes CDOs to study DEI strategies.",
+          "source_url": "https://womensleadership.stanford.edu/"
+        },
+        {
+          "school": "Columbia (Tamer Institute)",
+          "evidence": "Tamer Institute for Social Enterprise and Climate Change; Tamer Fund for Social Ventures; featured in Inc./Fast Company top 50 for business-social impact.",
+          "source_url": "https://business.columbia.edu/socialenterprise"
+        }
+      ],
+      "fuqua_position": "Middle of pack. CASE (Center for the Advancement of Social Entrepreneurship) is a long-running asset; Coach K Center on Leadership & Ethics (COLE) adds leadership-ethics angle. But Fuqua does not have a named DEI research center or a research-funding program tied to DEI output the way Ross and Columbia Tamer do. Given current DEI-backlash climate, this is an area where peer investment is actually slowing — Fuqua could maintain relative position without large new investment.",
+      "fuqua_competitive_tier": "C+ (middle of top-25)"
+    },
+    {
+      "theme": "FinTech + Crypto / blockchain research",
+      "leaders": [
+        {
+          "school": "Stanford",
+          "evidence": "Stanford Center for Blockchain Research (CBR) — cross-school engineering/law/economics; co-organizer of Science of Blockchain Conference 2024; 2024 publications at ACM CCS.",
+          "source_url": "https://cbr.stanford.edu/"
+        },
+        {
+          "school": "Wharton (Penn)",
+          "evidence": "Wharton Blockchain and Digital Asset Project (BDAP) inside the Wharton Initiative on Financial Policy and Regulation.",
+          "source_url": "https://bdap.wharton.upenn.edu/"
+        },
+        {
+          "school": "Duke Fuqua",
+          "evidence": "Campbell Harvey (former AFA President) — 'DeFi and the Future of Finance' book; Coursera DeFi specialization with 100,000+ students; active 2024 media on crypto IPOs (Bloomberg) and decentralized exchanges.",
+          "source_url": "https://www.fuqua.duke.edu/faculty/campbell-harvey"
+        },
+        {
+          "school": "Chicago Booth",
+          "evidence": "Bradford Levy hired (from Wharton PhD pipeline) as Assistant Professor of Accounting and Applied AI; intersection of AI, information processing, and financial markets.",
+          "source_url": "https://www.chicagobooth.edu/faculty/directory/l/bradford-levy"
+        }
+      ],
+      "fuqua_position": "Surprisingly strong via a single-scholar concentration. Campbell Harvey is arguably the most cited business-school academic on DeFi. However, Fuqua has no dedicated fintech/blockchain research center, so depth behind Harvey is thin. Risk: if Harvey retires or reduces activity, Fuqua's position collapses. Opportunity: build a Duke-FinReg center around Harvey + Duke Law fintech cluster while he is still active.",
+      "fuqua_competitive_tier": "B+ (personality-driven, not institutional)"
+    }
+  ],
+  "fuqua_priority_themes": [
+    {
+      "theme": "Health Sector Management",
+      "rationale": "Flagship moat; oldest/largest US HSM program; Duke Medicine adjacency. Defensible A-tier.",
+      "peer_threat": "Wharton's aggressive healthcare faculty hiring (34 in 2024-25)."
+    },
+    {
+      "theme": "Behavioral economics / decision sciences",
+      "rationale": "Ariely + B-Lab + Larrick + Payne legacy; HBS Gino scandal is an opening.",
+      "peer_threat": "Booth (Mullainathan, Thaler legacy); Wharton (Milkman, Duckworth)."
+    },
+    {
+      "theme": "Energy & sustainability via EDGE",
+      "rationale": "25+ year history; unique energy-transition + behavioral angle (Larrick).",
+      "peer_threat": "Wharton Climate Center, Columbia Tamer (2024 expansion), Haas MBA+Climate Solutions (launched Fall 2024)."
+    },
+    {
+      "theme": "DeFi / crypto (Campbell Harvey concentration)",
+      "rationale": "Harvey is top-of-mind DeFi voice with AFA presidency credibility.",
+      "peer_threat": "Stanford CBR, Wharton BDAP (institutional scale)."
+    },
+    {
+      "theme": "AI-in-the-classroom integration",
+      "rationale": "fuqua.ai portal, Chief AI Officer exec program, decision-sciences ML integration.",
+      "peer_threat": "Wharton (OpenAI partnership, Mollick), Booth CAAI ($21M), MIT Sloan SMR. Fuqua lost Chatterji to OpenAI Oct 2024."
+    }
+  ],
+  "faculty_moves": [
+    {
+      "year": 2024,
+      "from": "Duke Fuqua (Business & Public Policy)",
+      "to": "OpenAI (Chief Economist) — on leave from Duke",
+      "name": "Aaron 'Ronnie' Chatterji",
+      "notes": "October 2024. Most visible Fuqua AI/tech-policy scholar; former White House CHIPS Act coordinator. Technically on leave, not resignation, but functionally removes him from Fuqua research pipeline for the foreseeable term.",
+      "source_url": "https://openai.com/global-affairs/openai-chief-economist-announcement/"
+    },
+    {
+      "year": 2024,
+      "from": "Stanford GSB (Dean)",
+      "to": "Stanford University (President)",
+      "name": "Jonathan Levin",
+      "notes": "April 2024. Longtime GSB dean elevated to Stanford presidency; creates GSB leadership transition and reallocates attention away from GSB operational priorities.",
+      "source_url": "https://news.stanford.edu/stories/2024/04/stanford-alum-business-school-dean-jonathan-levin-named-stanford-president"
+    },
+    {
+      "year": 2025,
+      "from": "Harvard Business School (tenured)",
+      "to": "Tenure revoked — departure from HBS",
+      "name": "Francesca Gino",
+      "notes": "May 2025. First Harvard tenure revocation since the 1940s, following 18-month data-fraud investigation. Major reputational hit to HBS behavioral-science cluster; creates talent/reputational opening for Fuqua, Booth, and Wharton in behavioral ethics research.",
+      "source_url": "https://www.thecrimson.com/article/2025/5/27/gino-tenure-revoked/"
+    },
+    {
+      "year": 2024,
+      "from": "Fuqua (Dean)",
+      "to": "Interim Dean transition — Bill Boulding stepped down",
+      "name": "Mary Frances Luce (interim) / Bill Boulding (returning to faculty)",
+      "notes": "August 2024. Boulding was dean 2011-2024; Luce serves two-year interim term. Creates hiring/strategy pause at exactly the moment peer schools are making aggressive AI and climate-finance investments.",
+      "source_url": "https://today.duke.edu/2025/09/search-committee-named-next-dean-fuqua-school-business"
+    },
+    {
+      "year": 2024,
+      "from": "Wharton (PhD pipeline)",
+      "to": "Chicago Booth (Assistant Professor, Accounting & Applied AI)",
+      "name": "Bradford Levy",
+      "notes": "Early-career hire signaling Booth's intent to build out AI-in-finance/accounting bench; publishes in NeurIPS and Management Science on AI and financial markets.",
+      "source_url": "https://www.chicagobooth.edu/faculty/directory/l/bradford-levy"
+    },
+    {
+      "year": 2024,
+      "from": "Various (research faculty)",
+      "to": "Wharton (13 new faculty experts)",
+      "name": "Cohort hire (multiple)",
+      "notes": "Wharton publicized a 13-faculty-member hiring cohort spanning finance, marketing, management, operations — unusually large hiring push aligned with OpenAI partnership and ESG/Impact rebrand.",
+      "source_url": "https://knowledge.wharton.upenn.edu/article/wharton-welcomes-13-new-faculty-experts/"
+    }
+  ],
+  "caveats": [
+    "Faculty-move data in public sources is incomplete; top b-schools rarely publicize individual senior hires/losses. Harder-to-detect moves (lateral tenured transitions) may exist beyond what press-release searches surface.",
+    "Some Ariely recent research appears in Nature Human Behaviour / Scientific Reports but the 2026 Duke Chronicle disclosure of Ariely-Epstein correspondence is a headline risk that could affect Fuqua behavioral-econ branding.",
+    "Chatterji is on leave, not resigned — Fuqua retains formal affiliation. However, realistic research pipeline is effectively paused.",
+    "'Top-25' defined here using US News 2025/2026 and P&Q composite: Wharton, Stanford, Booth, MIT, HBS, Kellogg, Columbia, Tuck, Yale, NYU, Ross, Haas, Fuqua, Darden, Johnson, Anderson, McCombs, Marshall, Goizueta, Tepper, Kenan-Flagler, Foster, Owen, Olin (Wash U), Kelley."
+  ]
+}
